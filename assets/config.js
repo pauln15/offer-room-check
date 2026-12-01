@@ -12,15 +12,15 @@ window.SITE_CONFIG = {
   //      Email, Offer summary, Decision deadline, Anything else
   //   2. Get the "formResponse" URL and the entry IDs (README, "Wire the form").
   //   3. Paste them below. Leave FORM_ACTION_URL empty to turn the embedded form off.
-  FORM_ACTION_URL: "", // e.g. "https://docs.google.com/forms/d/e/XXXXXXXX/formResponse"
+  FORM_ACTION_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfc5si9xCgt0-I-jTmFjKJf3CQCyUAYSn0df5sdQcjkMTnSJg/formResponse", // e.g. "https://docs.google.com/forms/d/e/XXXXXXXX/formResponse"
   FORM_FIELDS: {
-    email: "entry.1111111111",
-    summary: "entry.2222222222",
-    deadline: "entry.3333333333",
-    notes: "entry.4444444444"
+    email: "entry.1330911960",
+    summary: "entry.199649692",
+    deadline: "entry.1679038280",
+    notes: "entry.808993128"
   },
   // Option B: a plain link to any form (Google Form, Tally, etc.). Used when FORM_ACTION_URL is empty.
-  REQUEST_FORM_URL: "", // e.g. "https://forms.gle/XXXXXXXX"
+  REQUEST_FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfc5si9xCgt0-I-jTmFjKJf3CQCyUAYSn0df5sdQcjkMTnSJg/viewform", // e.g. "https://forms.gle/XXXXXXXX"
 
   // What people are told after they send the form.
   REPLY_TIME: "within 24 hours",
