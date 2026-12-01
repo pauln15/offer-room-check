@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /research/
+Disallow: /tests/
+Disallow: /tools/
+Disallow: /screenshots-review/

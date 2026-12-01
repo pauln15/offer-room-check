@@ -1,0 +1,1737 @@
+{
+ "generated": "2026-11-30",
+ "caps": {
+  "low": 0.06,
+  "high": 0.2,
+  "highCompeting": 0.3,
+  "src": "Observed before/after negotiation deltas in Blind/Reddit posts, see data-plan.md"
+ },
+ "note": "Typical ranges, not guarantees. US software engineer data. See sources.md.",
+ "companies": [
+  {
+   "id": "meta",
+   "name": "Meta",
+   "vest": "25% per year (quarterly)",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "Stock is the main lever at Meta. Base sits in a tight band, so push the RSU grant first, then ask for a sign-on to close any gap.",
+   "vestYear1Pct": 25,
+   "bonusPct": {
+    "mid": 15,
+    "senior": 15,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     0,
+     35000
+    ],
+    "senior": [
+     0,
+     35000
+    ],
+    "stretch": 75000,
+    "confidence": "medium"
+   },
+   "levels": {
+    "mid": {
+     "label": "E4",
+     "available": true,
+     "n": 20,
+     "base": {
+      "p25": 180000,
+      "p50": 186000,
+      "p75": 192000,
+      "p90": 200000
+     },
+     "stockYr": {
+      "p25": 50000,
+      "p50": 75000,
+      "p75": 105000,
+      "p90": 120000
+     },
+     "tc": {
+      "p25": 260000,
+      "p50": 298000,
+      "p75": 312000,
+      "p90": 338000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/meta/salaries/software-engineer/levels/e4",
+      "fetched": "2026-11-30T22:47 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 0.94,
+      "nyc": 1.06
+     },
+     "secondaryChecked": 2,
+     "secondaryAgree": 2,
+     "confidence": "high",
+     "flags": []
+    },
+    "senior": {
+     "label": "E5",
+     "available": true,
+     "n": 33,
+     "base": {
+      "p25": 222000,
+      "p50": 230000,
+      "p75": 235000,
+      "p90": 250000
+     },
+     "stockYr": {
+      "p25": 150000,
+      "p50": 200000,
+      "p75": 238000,
+      "p90": 275000
+     },
+     "tc": {
+      "p25": 405000,
+      "p50": 434000,
+      "p75": 486000,
+      "p90": 504000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/meta/salaries/software-engineer/levels/e5",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 0.94,
+      "sea": 1.04,
+      "nyc": 1.06
+     },
+     "secondaryChecked": 4,
+     "secondaryAgree": 4,
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  },
+  {
+   "id": "google",
+   "name": "Google",
+   "vest": "38/32/20/10 (front-loaded)",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "Base is capped per level at Google. The GSU grant has the most room, then sign-on. Ask for equity with a reason they can forward to the comp team.",
+   "vestYear1Pct": 38,
+   "bonusPct": {
+    "mid": 15,
+    "senior": 15,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     20000,
+     50000
+    ],
+    "senior": [
+     30000,
+     50000
+    ],
+    "stretch": 75000,
+    "confidence": "medium"
+   },
+   "levels": {
+    "mid": {
+     "label": "L4",
+     "available": true,
+     "n": 40,
+     "base": {
+      "p25": 190000,
+      "p50": 200000,
+      "p75": 202000,
+      "p90": 205000
+     },
+     "stockYr": {
+      "p25": 60000,
+      "p50": 90000,
+      "p75": 120000,
+      "p90": 140000
+     },
+     "tc": {
+      "p25": 280000,
+      "p50": 314000,
+      "p75": 347000,
+      "p90": 380000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/google/salaries/software-engineer/levels/l4/locations/united-states",
+      "fetched": "2026-11-30T22:54 PT"
+     },
+     "metroFactor": {
+      "sf": 1.03,
+      "sea": 0.91,
+      "nyc": 0.91
+     },
+     "secondaryChecked": 3,
+     "secondaryAgree": 3,
+     "confidence": "high",
+     "flags": []
+    },
+    "senior": {
+     "label": "L5",
+     "available": true,
+     "n": 46,
+     "base": {
+      "p25": 213000,
+      "p50": 235000,
+      "p75": 240000,
+      "p90": 250000
+     },
+     "stockYr": {
+      "p25": 120000,
+      "p50": 150000,
+      "p75": 200000,
+      "p90": 250000
+     },
+     "tc": {
+      "p25": 372000,
+      "p50": 422000,
+      "p75": 471000,
+      "p90": 510000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/google/salaries/software-engineer/levels/l5",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 1.01,
+      "sea": 1.07,
+      "nyc": 1.03
+     },
+     "secondaryChecked": 2,
+     "secondaryAgree": 2,
+     "confidence": "high",
+     "flags": [
+      "year-1 stock 334400 (grant 880000) outside levels stock p10-p90 87000-250000 (https://www.teamblind.com/post/google-swe-l5-offer-ykuxf1cz)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "vest": "5/15/40/40 (back-loaded)",
+   "neg": "medium",
+   "levers": [
+    "signon",
+    "stock",
+    "base"
+   ],
+   "tip": "Amazon plans first-year pay as one number. Year 1 is mostly base plus sign-on because stock vests 5% then 15%. Push sign-on and RSUs; base is the hardest part to move.",
+   "vestYear1Pct": 5,
+   "bonusPct": {
+    "mid": 0,
+    "senior": 0,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     75000,
+     90000
+    ],
+    "senior": [
+     175000,
+     180000
+    ],
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "SDE II (L5)",
+     "available": true,
+     "n": 116,
+     "base": {
+      "p25": 162000,
+      "p50": 178000,
+      "p75": 190000,
+      "p90": 200000
+     },
+     "stockYr": {
+      "p25": 78000,
+      "p50": 90000,
+      "p75": 100000,
+      "p90": 120000
+     },
+     "tc": {
+      "p25": 250000,
+      "p50": 268000,
+      "p75": 295000,
+      "p90": 325000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-ii",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 1.12,
+      "sea": 0.96,
+      "nyc": 1.07
+     },
+     "secondaryChecked": 2,
+     "secondaryAgree": 2,
+     "confidence": "high",
+     "flags": []
+    },
+    "senior": {
+     "label": "SDE III (L6)",
+     "available": true,
+     "n": 54,
+     "base": {
+      "p25": 204000,
+      "p50": 215000,
+      "p75": 225000,
+      "p90": 240000
+     },
+     "stockYr": {
+      "p25": 140000,
+      "p50": 160000,
+      "p75": 200000,
+      "p90": 250000
+     },
+     "tc": {
+      "p25": 350000,
+      "p50": 371000,
+      "p75": 418000,
+      "p90": 475000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-iii",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 1.13,
+      "sea": 0.97,
+      "nyc": 1.06
+     },
+     "secondaryChecked": 2,
+     "secondaryAgree": 2,
+     "confidence": "high",
+     "flags": [
+      "year-1 stock 17250 (grant 345000) outside levels stock p10-p90 120000-250000 (https://www.teamblind.com/post/amazon-l6-offer-a70ecd52)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "vest": "25% per year (Apple also vests semiannually)",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "At Apple the RSU grant is where offers move most. Replies to recent ICT4 offers called low RSUs the main thing to fix.",
+   "vestYear1Pct": 25,
+   "bonusPct": {
+    "mid": 8,
+    "senior": 9,
+    "estimate": true
+   },
+   "signon": {
+    "mid": [
+     25000,
+     40000
+    ],
+    "senior": [
+     25000,
+     40000
+    ],
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "ICT3",
+     "available": true,
+     "n": 12,
+     "base": {
+      "p25": 165000,
+      "p50": 178000,
+      "p75": 182000,
+      "p90": 190000
+     },
+     "stockYr": {
+      "p25": 41000,
+      "p50": 55000,
+      "p75": 80000,
+      "p90": 105000
+     },
+     "tc": {
+      "p25": 230000,
+      "p50": 238000,
+      "p75": 267000,
+      "p90": 302000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/apple/salaries/software-engineer/levels/ict3",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 1.09,
+      "sea": 1.07,
+      "nyc": 0.96
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "medium",
+     "flags": []
+    },
+    "senior": {
+     "label": "ICT4",
+     "available": true,
+     "n": 30,
+     "base": {
+      "p25": 195000,
+      "p50": 215000,
+      "p75": 225000,
+      "p90": 230000
+     },
+     "stockYr": {
+      "p25": 90000,
+      "p50": 100000,
+      "p75": 125000,
+      "p90": 180000
+     },
+     "tc": {
+      "p25": 306000,
+      "p50": 340000,
+      "p75": 370000,
+      "p90": 445000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/apple/salaries/software-engineer/levels/ict4",
+      "fetched": "2026-11-30T22:56 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 1.09,
+      "nyc": 1.12
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "high",
+     "flags": [
+      "year-1 stock 40000 (grant 160000) outside levels stock p10-p90 70000-180000 (https://www.teamblind.com/post/apple-offer-evaluation-k5cpylk1)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft",
+   "vest": "25% per year",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "Microsoft moves RSUs and sign-on more than base. One recent L62 offer went from 80k to 140k RSUs and 12k to 45k sign-on after two asks.",
+   "vestYear1Pct": 25,
+   "bonusPct": {
+    "mid": 10,
+    "senior": 15,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     12000,
+     45000
+    ],
+    "senior": [
+     20000,
+     90000
+    ],
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "SDE II (61/62)",
+     "available": true,
+     "n": 15,
+     "base": {
+      "p25": 148000,
+      "p50": 160000,
+      "p75": 165000,
+      "p90": 167000
+     },
+     "stockYr": {
+      "p25": 25000,
+      "p50": 25000,
+      "p75": 30000,
+      "p90": 40000
+     },
+     "tc": {
+      "p25": 186000,
+      "p50": 193000,
+      "p75": 207000,
+      "p90": 215000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/microsoft/salaries/software-engineer/levels/sde-ii",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 1.12,
+      "sea": 1.0,
+      "nyc": 1.04
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 0,
+     "confidence": "low",
+     "flags": [
+      "base 180000 outside levels p10-p90 146000-167000 (https://www.teamblind.com/post/microsoft-sde2-l62-offer-o7usf4ht)",
+      "level mapping approximate"
+     ]
+    },
+    "senior": {
+     "label": "Senior SDE (63/64)",
+     "available": true,
+     "n": 26,
+     "base": {
+      "p25": 172000,
+      "p50": 180000,
+      "p75": 185000,
+      "p90": 196000
+     },
+     "stockYr": {
+      "p25": 30000,
+      "p50": 32000,
+      "p75": 40000,
+      "p90": 44000
+     },
+     "tc": {
+      "p25": 219000,
+      "p50": 238000,
+      "p75": 248000,
+      "p90": 260000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/microsoft/salaries/software-engineer/levels/senior-sde",
+      "fetched": "2026-11-30T22:55 PT"
+     },
+     "metroFactor": {
+      "sf": 1.08,
+      "sea": 1.02,
+      "nyc": 1.08
+     },
+     "secondaryChecked": 2,
+     "secondaryAgree": 1,
+     "confidence": "low",
+     "flags": [
+      "base 213000 outside levels p10-p90 155300-196000 (https://www.teamblind.com/post/microsoft-senior-sde-level-64-offer-ljzbjoqf)",
+      "year-1 stock 115000 (grant 460000) outside levels stock p10-p90 25000-44000 (https://www.teamblind.com/post/microsoft-senior-sde-level-64-offer-ljzbjoqf)",
+      "level mapping approximate"
+     ]
+    }
+   }
+  },
+  {
+   "id": "netflix",
+   "name": "Netflix",
+   "vest": "All cash (no default stock)",
+   "neg": "low",
+   "levers": [
+    "level",
+    "base"
+   ],
+   "tip": "Netflix pays almost all cash and often calls the first number final. Your real levers are the level and a strong competing offer on total pay.",
+   "vestYear1Pct": 100,
+   "bonusPct": {
+    "mid": 0,
+    "senior": 0,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     0,
+     0
+    ],
+    "senior": [
+     0,
+     0
+    ],
+    "stretch": null,
+    "confidence": "medium"
+   },
+   "levels": {
+    "mid": {
+     "label": "L4",
+     "available": true,
+     "n": 31,
+     "base": {
+      "p25": 290000,
+      "p50": 344000,
+      "p75": 360000,
+      "p90": 372000
+     },
+     "stockYr": {
+      "p25": 0,
+      "p50": 0,
+      "p75": 0,
+      "p90": 0
+     },
+     "tc": {
+      "p25": 290000,
+      "p50": 344000,
+      "p75": 360000,
+      "p90": 372000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/netflix/salaries/software-engineer/levels/l4",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 0.87,
+      "sea": 1.02,
+      "nyc": 1.02
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "medium",
+     "flags": []
+    },
+    "senior": {
+     "label": "L5",
+     "available": true,
+     "n": 12,
+     "base": {
+      "p25": 430000,
+      "p50": 500000,
+      "p75": 550000,
+      "p90": 600000
+     },
+     "stockYr": {
+      "p25": 0,
+      "p50": 0,
+      "p75": 0,
+      "p90": 0
+     },
+     "tc": {
+      "p25": 430000,
+      "p50": 500000,
+      "p75": 550000,
+      "p90": 600000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/netflix/salaries/software-engineer/levels/l5",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 1.05,
+      "sea": 1.0,
+      "nyc": 1.04
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  },
+  {
+   "id": "doordash",
+   "name": "DoorDash",
+   "vest": "40/30/20/10 (front-loaded)",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "DoorDash has no yearly bonus, so every dollar sits in base, stock, and sign-on. Ask for a sign-on if there is none, and push stock with a competing offer.",
+   "vestYear1Pct": 40,
+   "bonusPct": {
+    "mid": 0,
+    "senior": 0,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     15000,
+     25000
+    ],
+    "senior": [
+     15000,
+     25000
+    ],
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "E4",
+     "available": true,
+     "n": 15,
+     "base": {
+      "p25": 166000,
+      "p50": 185000,
+      "p75": 190000,
+      "p90": 192000
+     },
+     "stockYr": {
+      "p25": 59000,
+      "p50": 90000,
+      "p75": 100000,
+      "p90": 145000
+     },
+     "tc": {
+      "p25": 253000,
+      "p50": 266000,
+      "p75": 290000,
+      "p90": 320000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/doordash/salaries/software-engineer/levels/e4",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 1.1,
+      "sea": 1.04,
+      "nyc": 1.02
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "medium",
+     "flags": []
+    },
+    "senior": {
+     "label": "E5",
+     "available": true,
+     "n": 13,
+     "base": {
+      "p25": 200000,
+      "p50": 220000,
+      "p75": 230000,
+      "p90": 249000
+     },
+     "stockYr": {
+      "p25": 150000,
+      "p50": 184000,
+      "p75": 300000,
+      "p90": 340000
+     },
+     "tc": {
+      "p25": 375000,
+      "p50": 400000,
+      "p75": 497000,
+      "p90": 589000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/doordash/salaries/software-engineer/levels/e5",
+      "fetched": "2026-11-30T22:48 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 1.0,
+      "nyc": 0.97
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  },
+  {
+   "id": "uber",
+   "name": "Uber",
+   "vest": "35/28/22/15 (front-loaded)",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "Uber has more room on equity than base. One recent L5 offer moved from a 350k to a 400k grant with a competing offer.",
+   "vestYear1Pct": 35,
+   "bonusPct": {
+    "mid": 15,
+    "senior": 15,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     0,
+     35000
+    ],
+    "senior": [
+     0,
+     35000
+    ],
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "L4 (SWE II)",
+     "available": true,
+     "n": 10,
+     "base": {
+      "p25": 171000,
+      "p50": 177000,
+      "p75": 180000,
+      "p90": 200000
+     },
+     "stockYr": {
+      "p25": 65000,
+      "p50": 89000,
+      "p75": 112000,
+      "p90": 150000
+     },
+     "tc": {
+      "p25": 248000,
+      "p50": 265000,
+      "p75": 312000,
+      "p90": 330000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/uber/salaries/software-engineer/levels/software-engineer-ii",
+      "fetched": "2026-11-30T22:55 PT"
+     },
+     "metroFactor": {
+      "sf": 1.06,
+      "sea": 1.03,
+      "nyc": 0.98
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "medium",
+     "flags": []
+    },
+    "senior": {
+     "label": "L5a (Senior)",
+     "available": true,
+     "n": 20,
+     "base": {
+      "p25": 210000,
+      "p50": 220000,
+      "p75": 230000,
+      "p90": 230000
+     },
+     "stockYr": {
+      "p25": 150000,
+      "p50": 180000,
+      "p75": 200000,
+      "p90": 220000
+     },
+     "tc": {
+      "p25": 396000,
+      "p50": 410000,
+      "p75": 435000,
+      "p90": 455000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/uber/salaries/software-engineer/levels/senior-software-engineer",
+      "fetched": "2026-11-30T22:51 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 1.06,
+      "nyc": 1.1
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "high",
+     "flags": []
+    }
+   }
+  },
+  {
+   "id": "airbnb",
+   "name": "Airbnb",
+   "vest": "35/30/20/15 (front-loaded)",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "RSUs are the most negotiable part at Airbnb. Sign-on needs leverage, and base usually moves a little.",
+   "vestYear1Pct": 35,
+   "bonusPct": {
+    "mid": 15,
+    "senior": 20,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     0,
+     20000
+    ],
+    "senior": [
+     0,
+     50000
+    ],
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "G8",
+     "available": true,
+     "n": 13,
+     "base": {
+      "p25": 180000,
+      "p50": 185000,
+      "p75": 192000,
+      "p90": 195000
+     },
+     "stockYr": {
+      "p25": 75000,
+      "p50": 90000,
+      "p75": 92000,
+      "p90": 99000
+     },
+     "tc": {
+      "p25": 268000,
+      "p50": 300000,
+      "p75": 317000,
+      "p90": 323000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/airbnb/salaries/software-engineer/levels/g8",
+      "fetched": "2026-11-30T22:55 PT"
+     },
+     "metroFactor": {
+      "sf": 1.02,
+      "sea": 1.0
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "medium",
+     "flags": []
+    },
+    "senior": {
+     "label": "G9",
+     "available": true,
+     "n": 10,
+     "base": {
+      "p25": 223000,
+      "p50": 240000,
+      "p75": 252000,
+      "p90": 270000
+     },
+     "stockYr": {
+      "p25": 185000,
+      "p50": 200000,
+      "p75": 240000,
+      "p90": 250000
+     },
+     "tc": {
+      "p25": 448000,
+      "p50": 470000,
+      "p75": 503000,
+      "p90": 548000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/airbnb/salaries/software-engineer/levels/g9",
+      "fetched": "2026-11-30T22:51 PT"
+     },
+     "metroFactor": {
+      "sf": 0.98,
+      "sea": 1.02,
+      "nyc": 0.95
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 0,
+     "confidence": "low",
+     "flags": [
+      "base 207500 outside levels p10-p90 220000-270000 (https://www.teamblind.com/post/negotiation-tips-for-airbnb-g9-offer-w7i4vr25)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "stripe",
+   "name": "Stripe",
+   "vest": "Yearly grants (vest over 1 year)",
+   "neg": "medium",
+   "levers": [
+    "signon",
+    "stock",
+    "base"
+   ],
+   "tip": "At Stripe the sign-on is the easiest win. Employees say recruiters can approve up to about 15% of base on their own. Then ask about the equity grant.",
+   "vestYear1Pct": 100,
+   "bonusPct": {
+    "mid": 10,
+    "senior": 15,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     0,
+     28000
+    ],
+    "senior": [
+     0,
+     34000
+    ],
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "L2",
+     "available": true,
+     "n": 54,
+     "base": {
+      "p25": 176000,
+      "p50": 185000,
+      "p75": 194000,
+      "p90": 200000
+     },
+     "stockYr": {
+      "p25": 70000,
+      "p50": 76000,
+      "p75": 80000,
+      "p90": 115000
+     },
+     "tc": {
+      "p25": 268000,
+      "p50": 274000,
+      "p75": 298000,
+      "p90": 330000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/stripe/salaries/software-engineer/levels/l2",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {
+      "sf": 1.01,
+      "sea": 0.99,
+      "nyc": 1.06
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "medium",
+     "flags": []
+    },
+    "senior": {
+     "label": "L3",
+     "available": true,
+     "n": 14,
+     "base": {
+      "p25": 205000,
+      "p50": 225000,
+      "p75": 230000,
+      "p90": 250000
+     },
+     "stockYr": {
+      "p25": 125000,
+      "p50": 190000,
+      "p75": 300000,
+      "p90": 346000
+     },
+     "tc": {
+      "p25": 380000,
+      "p50": 420000,
+      "p75": 565000,
+      "p90": 608000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/stripe/salaries/software-engineer/levels/l3",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 0.97,
+      "nyc": 1.08
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  },
+  {
+   "id": "databricks",
+   "name": "Databricks",
+   "vest": "40/30/20/10 (front-loaded, private company RSUs)",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "Databricks has wide equity bands, so the grant is where to push. Remember the shares are private until an IPO or tender.",
+   "vestYear1Pct": 40,
+   "bonusPct": {
+    "mid": 12,
+    "senior": 15,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     0,
+     10000
+    ],
+    "senior": null,
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "L4",
+     "available": true,
+     "n": 31,
+     "base": {
+      "p25": 160000,
+      "p50": 180000,
+      "p75": 200000,
+      "p90": 200000
+     },
+     "stockYr": {
+      "p25": 145000,
+      "p50": 200000,
+      "p75": 280000,
+      "p90": 335000
+     },
+     "tc": {
+      "p25": 332000,
+      "p50": 392000,
+      "p75": 468000,
+      "p90": 519000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/databricks/salaries/software-engineer/levels/l4",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {
+      "sf": 0.99,
+      "sea": 1.03
+     },
+     "secondaryChecked": 2,
+     "secondaryAgree": 2,
+     "confidence": "high",
+     "flags": []
+    },
+    "senior": {
+     "label": "L5",
+     "available": true,
+     "n": 29,
+     "base": {
+      "p25": 200000,
+      "p50": 217000,
+      "p75": 235000,
+      "p90": 250000
+     },
+     "stockYr": {
+      "p25": 225000,
+      "p50": 373000,
+      "p75": 500000,
+      "p90": 650000
+     },
+     "tc": {
+      "p25": 478000,
+      "p50": 588000,
+      "p75": 776000,
+      "p90": 880000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/databricks/salaries/software-engineer/levels/l5",
+      "fetched": "2026-11-30T22:52 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 0.99
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "vest": "25% per year (private company RSUs)",
+   "neg": "low",
+   "levers": [
+    "level",
+    "stock"
+   ],
+   "tip": "OpenAI keeps base bands tight. Equity and the level are what move. Level mapping here is approximate.",
+   "vestYear1Pct": 25,
+   "bonusPct": {
+    "mid": 0,
+    "senior": 0,
+    "estimate": false
+   },
+   "signon": {
+    "mid": null,
+    "senior": null,
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "L3",
+     "available": true,
+     "n": 15,
+     "base": {
+      "p25": 205000,
+      "p50": 210000,
+      "p75": 250000,
+      "p90": 270000
+     },
+     "stockYr": {
+      "p25": 125000,
+      "p50": 135000,
+      "p75": 175000,
+      "p90": 200000
+     },
+     "tc": {
+      "p25": 335000,
+      "p50": 340000,
+      "p75": 380000,
+      "p90": 388000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/openai/salaries/software-engineer/levels/l3",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {},
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "low",
+     "flags": [
+      "level mapping approximate"
+     ]
+    },
+    "senior": {
+     "label": "L4",
+     "available": true,
+     "n": 12,
+     "base": {
+      "p25": 266000,
+      "p50": 295000,
+      "p75": 310000,
+      "p90": 380000
+     },
+     "stockYr": {
+      "p25": 300000,
+      "p50": 341000,
+      "p75": 425000,
+      "p90": 500000
+     },
+     "tc": {
+      "p25": 595000,
+      "p50": 636000,
+      "p75": 720000,
+      "p90": 800000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/openai/salaries/software-engineer/levels/l4",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {
+      "sf": 1.05
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "low",
+     "flags": [
+      "level mapping approximate"
+     ]
+    }
+   }
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "vest": "25% per year",
+   "neg": "none",
+   "levers": [
+    "level"
+   ],
+   "tip": "Anthropic uses one fixed offer per level and says it does not negotiate. The lever is your level, decided during the interviews.",
+   "vestYear1Pct": 25,
+   "bonusPct": {
+    "mid": 0,
+    "senior": 0,
+    "estimate": false
+   },
+   "signon": {
+    "mid": [
+     0,
+     0
+    ],
+    "senior": [
+     0,
+     0
+    ],
+    "stretch": null,
+    "confidence": "medium"
+   },
+   "levels": {
+    "mid": {
+     "label": "Software Engineer",
+     "available": false,
+     "n": 4,
+     "flags": [
+      "too few public data points (n<5)"
+     ]
+    },
+    "senior": {
+     "label": "Senior SWE",
+     "available": true,
+     "n": 11,
+     "base": {
+      "p25": 320000,
+      "p50": 320000,
+      "p75": 320000,
+      "p90": 320000
+     },
+     "stockYr": {
+      "p25": 240000,
+      "p50": 250000,
+      "p75": 390000,
+      "p90": 562000
+     },
+     "tc": {
+      "p25": 560000,
+      "p50": 570000,
+      "p75": 710000,
+      "p90": 882000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/anthropic/salaries/software-engineer/levels/senior-software-engineer",
+      "fetched": "2026-11-30T22:52 PT"
+     },
+     "metroFactor": {},
+     "secondaryChecked": 2,
+     "secondaryAgree": 2,
+     "confidence": "low",
+     "flags": [
+      "level mapping approximate"
+     ]
+    }
+   }
+  },
+  {
+   "id": "coinbase",
+   "name": "Coinbase",
+   "vest": "Yearly grants (vest over 1 year)",
+   "neg": "none",
+   "levers": [
+    "level"
+   ],
+   "tip": "Coinbase pays a fixed amount per level and region. Push on the level before the offer, not on the numbers after.",
+   "vestYear1Pct": 100,
+   "bonusPct": {
+    "mid": 5,
+    "senior": 9,
+    "estimate": true
+   },
+   "signon": {
+    "mid": [
+     0,
+     0
+    ],
+    "senior": [
+     0,
+     0
+    ],
+    "stretch": null,
+    "confidence": "medium"
+   },
+   "levels": {
+    "mid": {
+     "label": "IC4",
+     "available": true,
+     "n": 35,
+     "base": {
+      "p25": 175000,
+      "p50": 179000,
+      "p75": 179000,
+      "p90": 180000
+     },
+     "stockYr": {
+      "p25": 75000,
+      "p50": 75000,
+      "p75": 78000,
+      "p90": 112000
+     },
+     "tc": {
+      "p25": 254000,
+      "p50": 263000,
+      "p75": 272000,
+      "p90": 294000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/coinbase/salaries/software-engineer/levels/ic4",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "nyc": 1.0
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "medium",
+     "flags": []
+    },
+    "senior": {
+     "label": "IC5",
+     "available": true,
+     "n": 35,
+     "base": {
+      "p25": 191000,
+      "p50": 210000,
+      "p75": 219000,
+      "p90": 220000
+     },
+     "stockYr": {
+      "p25": 175000,
+      "p50": 175000,
+      "p75": 175000,
+      "p90": 200000
+     },
+     "tc": {
+      "p25": 378000,
+      "p50": 395000,
+      "p75": 416000,
+      "p90": 430000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/coinbase/salaries/software-engineer/levels/ic5",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {
+      "sf": 1.02,
+      "sea": 1.01
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "medium",
+     "flags": []
+    }
+   }
+  },
+  {
+   "id": "snowflake",
+   "name": "Snowflake",
+   "vest": "25% per year",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "base",
+    "signon"
+   ],
+   "tip": "Snowflake rarely leads with a sign-on, so the RSU grant is the main thing to push. A sign-on can still be worth asking about if you leave stock behind.",
+   "vestYear1Pct": 25,
+   "bonusPct": {
+    "mid": 9,
+    "senior": 14,
+    "estimate": true
+   },
+   "signon": {
+    "mid": [
+     0,
+     0
+    ],
+    "senior": null,
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "IC2",
+     "available": true,
+     "n": 35,
+     "base": {
+      "p25": 180000,
+      "p50": 200000,
+      "p75": 215000,
+      "p90": 220000
+     },
+     "stockYr": {
+      "p25": 100000,
+      "p50": 125000,
+      "p75": 150000,
+      "p90": 200000
+     },
+     "tc": {
+      "p25": 318000,
+      "p50": 336000,
+      "p75": 367000,
+      "p90": 400000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/snowflake/salaries/software-engineer/levels/ic2",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 0.99
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "medium",
+     "flags": [
+      "level mapping approximate"
+     ]
+    },
+    "senior": {
+     "label": "IC3",
+     "available": true,
+     "n": 31,
+     "base": {
+      "p25": 220000,
+      "p50": 247000,
+      "p75": 260000,
+      "p90": 270000
+     },
+     "stockYr": {
+      "p25": 210000,
+      "p50": 250000,
+      "p75": 350000,
+      "p90": 400000
+     },
+     "tc": {
+      "p25": 492000,
+      "p50": 523000,
+      "p75": 590000,
+      "p90": 664000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/snowflake/salaries/software-engineer/levels/ic3",
+      "fetched": "2026-11-30T22:49 PT"
+     },
+     "metroFactor": {
+      "sf": 1.05,
+      "sea": 0.98
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "low",
+     "flags": [
+      "level mapping approximate"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pinterest",
+   "name": "Pinterest",
+   "vest": "50/33/17 over 3 years",
+   "neg": "medium",
+   "levers": [
+    "level",
+    "stock",
+    "signon"
+   ],
+   "tip": "Pinterest vests half the grant in year 1, so the grant size matters a lot for first-year pay. If you are close, ask about IC15.",
+   "vestYear1Pct": 50,
+   "bonusPct": {
+    "mid": 0,
+    "senior": 0,
+    "estimate": true
+   },
+   "signon": {
+    "mid": null,
+    "senior": null,
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "IC14 (L4)",
+     "available": true,
+     "n": 45,
+     "base": {
+      "p25": 195000,
+      "p50": 200000,
+      "p75": 210000,
+      "p90": 218000
+     },
+     "stockYr": {
+      "p25": 84000,
+      "p50": 100000,
+      "p75": 146000,
+      "p90": 180000
+     },
+     "tc": {
+      "p25": 287000,
+      "p50": 300000,
+      "p75": 340000,
+      "p90": 390000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/pinterest/salaries/software-engineer/levels/ic14",
+      "fetched": "2026-11-30T22:52 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 0.93,
+      "nyc": 1.15
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "medium",
+     "flags": [
+      "level mapping approximate"
+     ]
+    },
+    "senior": {
+     "label": "IC15 (L5)",
+     "available": true,
+     "n": 14,
+     "base": {
+      "p25": 240000,
+      "p50": 250000,
+      "p75": 260000,
+      "p90": 267000
+     },
+     "stockYr": {
+      "p25": 150000,
+      "p50": 180000,
+      "p75": 217000,
+      "p90": 300000
+     },
+     "tc": {
+      "p25": 410000,
+      "p50": 420000,
+      "p75": 552000,
+      "p90": 560000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/pinterest/salaries/software-engineer/levels/ic15",
+      "fetched": "2026-11-30T22:53 PT"
+     },
+     "metroFactor": {
+      "sf": 1.01,
+      "sea": 0.98
+     },
+     "secondaryChecked": 1,
+     "secondaryAgree": 1,
+     "confidence": "low",
+     "flags": [
+      "level mapping approximate"
+     ]
+    }
+   }
+  },
+  {
+   "id": "linkedin",
+   "name": "LinkedIn",
+   "vest": "25% per year (Microsoft stock)",
+   "neg": "medium",
+   "levers": [
+    "stock",
+    "signon",
+    "base"
+   ],
+   "tip": "LinkedIn's base band is fairly narrow, so push the RSU grant and a sign-on.",
+   "vestYear1Pct": 25,
+   "bonusPct": {
+    "mid": 10,
+    "senior": 10,
+    "estimate": true
+   },
+   "signon": {
+    "mid": null,
+    "senior": null,
+    "stretch": null,
+    "confidence": "low"
+   },
+   "levels": {
+    "mid": {
+     "label": "Software Engineer",
+     "available": true,
+     "n": 12,
+     "base": {
+      "p25": 149000,
+      "p50": 170000,
+      "p75": 180000,
+      "p90": 185000
+     },
+     "stockYr": {
+      "p25": 44000,
+      "p50": 56000,
+      "p75": 60000,
+      "p90": 80000
+     },
+     "tc": {
+      "p25": 211000,
+      "p50": 240000,
+      "p75": 262000,
+      "p90": 289000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/linkedin/salaries/software-engineer/levels/software-engineer",
+      "fetched": "2026-11-30T22:50 PT"
+     },
+     "metroFactor": {
+      "sf": 1.0,
+      "sea": 0.97,
+      "nyc": 0.89
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "low",
+     "flags": [
+      "level mapping approximate"
+     ]
+    },
+    "senior": {
+     "label": "Senior SWE",
+     "available": true,
+     "n": 46,
+     "base": {
+      "p25": 200000,
+      "p50": 210000,
+      "p75": 220000,
+      "p90": 240000
+     },
+     "stockYr": {
+      "p25": 53000,
+      "p50": 90000,
+      "p75": 120000,
+      "p90": 135000
+     },
+     "tc": {
+      "p25": 280000,
+      "p50": 311000,
+      "p75": 345000,
+      "p90": 381000
+     },
+     "source": {
+      "url": "https://www.levels.fyi/companies/linkedin/salaries/software-engineer/levels/senior-software-engineer",
+      "fetched": "2026-11-30T22:53 PT"
+     },
+     "metroFactor": {
+      "sf": 0.96,
+      "sea": 0.97,
+      "nyc": 1.03
+     },
+     "secondaryChecked": 0,
+     "secondaryAgree": 0,
+     "confidence": "low",
+     "flags": [
+      "level mapping approximate"
+     ]
+    }
+   }
+  }
+ ]
+}
