@@ -67,11 +67,18 @@
     var c = company($("company").value);
     var sel = $("level");
     var prev = sel.value;
-    if (!c) { sel.innerHTML = '<option value="mid">Mid level</option><option value="senior">Senior</option>'; return; }
-    sel.innerHTML = '<option value="mid">Mid (' + esc(c.levels.mid.label) + ')</option><option value="senior">Senior (' + esc(c.levels.senior.label) + ")</option>";
-    if (prev) sel.value = prev;
-    $("bonus").value = c.bonusPct[sel.value || "mid"];
+    if (!c) { sel.disabled = true; sel.innerHTML = '<option value="">Pick a company first</option>'; return; }
+    sel.disabled = false;
+    sel.innerHTML = '<option value="mid">' + esc(c.levels.mid.label) + ' (mid level)</option><option value="senior">' + esc(c.levels.senior.label) + " (senior)</option>";
+    if (prev === "mid" || prev === "senior") sel.value = prev;
+    setBonus(c, sel.value);
     $("stock-echo").textContent = stockEcho();
+  }
+  function setBonus(c, lv) {
+    $("bonus").value = c.bonusPct[lv];
+    $("bonus-echo").textContent = c.bonusPct[lv]
+      ? "Usual target for " + c.name + " " + c.levels[lv].label + (c.bonusPct.estimate ? " (estimate)" : "") + ". Change it if your offer says otherwise."
+      : c.name + " usually has no yearly cash bonus, so this is 0. Change it if your offer has one.";
   }
   function stockEcho() {
     var c = company($("company").value);
@@ -96,7 +103,9 @@
     var c = company($("company").value);
     var lv = $("level").value || "mid";
     var base = parseMoney($("base").value);
-    var stockRaw = parseMoney($("stock").value) || 0;
+    var stockParsed = parseMoney($("stock").value);
+    var stockBlank = stockParsed === null;
+    var stockRaw = stockParsed || 0;
     var signon = parseMoney($("signon").value) || 0;
     var bonusPct = parseFloat(String($("bonus").value).replace("%", ""));
     var compTotal = parseMoney($("comp-total").value);
@@ -108,7 +117,17 @@
     if (!isFinite(bonusPct) || bonusPct < 0 || bonusPct > 60) bonusPct = c ? c.bonusPct[lv] : 0;
     if (errs.length) return { errors: errs };
     var stockYr = stockMode === "total" ? stockRaw * c.vestYear1Pct / 100 : stockRaw;
+    var stockAssumed = false;
+    var cellF = c.levels[lv];
+    if (stockBlank && c.id !== "netflix" && cellF.available) {
+      // Blank stock: assume the typical (median) year-one stock instead of $0, and say so on the page.
+      var mf = (cellF.metroFactor && cellF.metroFactor[$("metro").value]) || 1;
+      stockYr = Math.round(cellF.stockYr.p50 * mf / 1000) * 1000;
+      stockRaw = stockMode === "total" && c.vestYear1Pct < 100 ? Math.round(stockYr / (c.vestYear1Pct / 100) / 1000) * 1000 : stockYr;
+      stockAssumed = true;
+    }
     return {
+      stockAssumed: stockAssumed, stockBlank: stockBlank, signonBlank: parseMoney($("signon").value) === null,
       c: c, lv: lv, metro: $("metro").value, base: base, stockRaw: stockRaw, stockYr: stockYr, signon: signon,
       bonusPct: bonusPct, compCompany: $("comp-company").value.trim(), compTotal: compTotal && !isNaN(compTotal) ? compTotal : null
     };
@@ -171,7 +190,8 @@
     var sc = function (cur, t) { return { lo: cur + (t.lo - cur) * kLo, hi: cur + (t.hi - cur) * kHi }; };
     tb = sc(f.base, tb); ts = sc(f.stockYr, ts);
     var tso = sc(f.signon, { lo: tsoLo, hi: tsoHi }); tsoLo = tso.lo; tsoHi = tso.hi;
-    res.wellBelow = offerY1 < T.p25 * 0.85;
+    var belowParts = [f.base < B.p25 * 0.98, !f.stockAssumed && f.c.id !== "netflix" && f.stockYr < S.p25 * 0.98].filter(Boolean).length;
+    res.wellBelow = offerY1 < T.p25 * 0.85 && belowParts >= 1;
     res.B = B; res.S = S; res.T = T;
     res.comps = [
       { key: "base", name: "Base salary", cur: f.base, band: B, tgt: tb },
@@ -212,11 +232,17 @@
         if (x.tgt.hi - x.cur >= 2000) {
           var t = Math.round(((x.tgt.lo + x.tgt.hi) / 2) / 1000) * 1000;
           if (x.key === "base") asks.push({ k: "base", txt: "base salary to " + fmtK(t) });
+          if (x.key === "stock" && f.stockAssumed) { asks.push({ k: "stock", txt: "the stock grant toward the upper end of the usual range for this level" }); return; }
+          if (x.key === "stock" && t < x.band.p25 * 0.9) { asks.push({ k: "stock", txt: "the stock grant closer to the usual range for this level" }); return; }
           if (x.key === "stock") {
             var grant = stockMode === "total" && c.vestYear1Pct < 100 ? Math.round(t / (c.vestYear1Pct / 100) / 5000) * 5000 : null;
             asks.push({ k: "stock", txt: grant ? "the stock grant to about " + fmtK(grant) + " total" : "stock to about " + fmtK(t) + " per year" });
           }
-          if (x.key === "signon") asks.push({ k: "signon", txt: (f.signon ? "the sign-on bonus to " : "a sign-on bonus of ") + fmtK(t) });
+          if (x.key === "signon") {
+            // Never ask for less than the low end of what recent offers here show.
+            if (!f.signon && x.so && x.so[0] > t) t = Math.round(x.so[0] / 1000) * 1000;
+            asks.push({ k: "signon", txt: (f.signon ? "the sign-on bonus to " : "a sign-on bonus of ") + fmtK(t) });
+          }
         }
       });
       var order = c.levers;
@@ -278,11 +304,12 @@
     if (cell.available) meta.push(cell.n + " data points");
     meta.push(r.metroUsed ? "adjusted for this area" : "US-wide numbers");
     html += '<p style="margin:14px 0 0;display:flex;gap:8px;flex-wrap:wrap"><span class="pill ' + (cell.available ? conf : "low") + '">' + (cell.available ? confTxt : "Not enough data") + '</span><span class="pill">' + esc(c.name) + " " + esc(cell.label) + '</span><span class="pill">' + meta.join(" · ") + "</span></p>";
-    if (r.wellBelow) html += '<div class="tip" style="background:#FFF7E6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><div><b>Double-check the level.</b> Your first year is well below what most ' + esc(c.name) + " " + esc(cell.label) + " offers show (" + fmtK(r.T.p25) + " and up). That can be a lowball, or the offer may really be for a lower level. Either way it's worth a careful conversation, not just a bigger ask.</div></div>";
+    if (r.wellBelow) html += '<div class="tip warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><div><b>Double-check the level.</b> Your first year (' + fmtK(r.offerY1) + ') is well below most ' + esc(c.name) + " " + esc(cell.label) + " offers (" + fmtK(r.T.p25) + " and up), and the parts marked \"Below typical\" below show where. That can be a lowball, or the offer may really be for a lower level. Worth a careful conversation, not just a bigger ask.</div></div>";
     html += "</div>";
 
     // 2. Components
-    html += '<div class="card"><h2>Where each part stands</h2><p class="sub">The pink bar is the typical range. The dot is you.</p>';
+    html += '<div class="results-grid">';
+    html += '<div class="card parts-card"><h2>Where each part stands</h2><p class="sub">The pink bar is the typical range. The dot is you.</p>';
     if (r.noData) {
       html += "<p>There isn't enough public data for " + esc(c.name) + " " + esc(cell.label) + " to show ranges safely, so this result only uses the company's known pay rules.</p>";
     } else {
@@ -291,7 +318,7 @@
           var so = x.so;
           var tag = !so ? { cls: "na", txt: "Varies" } : (so[1] === 0 ? { cls: "na", txt: "Usually none" } : x.cur >= so[1] ? { cls: "strong", txt: "Upper end" } : x.cur >= so[0] && x.cur > 0 ? { cls: "typical", txt: "Typical" } : { cls: "below", txt: "Room to ask" });
           html += '<div class="comp"><div class="comp-head"><h3>Sign-on bonus</h3><span class="tag ' + tag.cls + '">' + tag.txt + "</span></div>";
-          if (so && so[1] > 0) html += "<p>Recent offers here show about <b>" + fmtK(so[0]) + " to " + fmtK(so[1]) + "</b> in year one" + (c.signon.stretch ? ", and up to about " + fmtK(c.signon.stretch) + " with a competing offer" : "") + ". You have " + fmtK(x.cur) + ".</p>";
+          if (so && so[1] > 0) html += "<p>Recent offers here show about <b>" + fmtK(so[0]) + " to " + fmtK(so[1]) + "</b> in year one" + (c.signon.stretch ? ", and up to about " + fmtK(c.signon.stretch) + " with a competing offer" : "") + ". " + (x.cur ? "You have " + fmtK(x.cur) + "." : "Your offer doesn't list one yet.") + "</p>";
           else if (so) html += "<p>" + esc(c.name) + " doesn't usually include one. It's still fair to ask if you're leaving a bonus or unvested stock behind.</p>";
           else html += "<p>Not enough public data on sign-ons here. Asking is normal, especially if you're leaving stock or a bonus behind.</p>";
           var add = x.tgt.hi - x.cur;
@@ -299,8 +326,9 @@
           html += '<p class="hint">Estimate from offer posts. ' + ({ high: "High", medium: "Medium", low: "Low" }[c.signon.confidence]) + " confidence.</p></div>";
           return;
         }
-        var p = position(x.cur, x.band);
+        var p = x.key === "stock" && f.stockAssumed ? { cls: "na", txt: "Not entered" } : position(x.cur, x.band);
         html += '<div class="comp"><div class="comp-head"><h3>' + x.name + '</h3><span class="tag ' + p.cls + '">' + p.txt + "</span></div>";
+        if (x.key === "stock" && f.stockAssumed) html += '<p class="hint">You left stock blank, so this assumes a typical grant (about ' + fmtK(x.cur) + ' in year one). <a href="#stock" class="fix-stock">Add your number</a> for a sharper read.</p>';
         html += barHTML(x.cur, x.band);
         var addLo = x.tgt.lo - x.cur, addHi = x.tgt.hi - x.cur;
         if (addHi >= 1000) html += '<p class="room">' + roomTxt(addLo, addHi, x.key === "stock" ? " in year one" : " a year") + "</p>";
@@ -313,14 +341,15 @@
     html += "</div>";
 
     // 3. Email
-    html += '<div class="card"><h2>Your starter email</h2><p class="sub">Polite, specific, and ready to edit. Email works better than a call for the first ask.</p>';
+    html += '<div class="card email-card"><h2>Your starter email</h2><p class="sub">Polite, specific, and ready to edit. Email works better than a call for the first ask.</p>';
     html += '<div class="email-box" id="email-text">' + esc(emailText(r)) + "</div>";
     html += '<div class="email-actions"><button class="btn btn-ghost btn-small" type="button" id="copy-email">Copy email</button><span class="copied hidden" id="copied" role="status">Copied</span></div>';
     html += '<p class="hint" style="margin-top:12px">Before you send: fill in the names, check the numbers, and only mention offers you really have.</p>';
-    html += "</div>";
+    html += "</div></div>";
 
     var el = $("results");
     el.innerHTML = html;
+    if (window.__orcObserveEmail) window.__orcObserveEmail();
     el.classList.remove("hidden");
     $("help").classList.remove("hidden");
     var tc = $("top-cta"); tc.textContent = "Get help"; tc.setAttribute("href", "#cta");
@@ -339,17 +368,25 @@
       function fallback() { var ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) {} document.body.removeChild(ta); }
     });
     last = r;
+    var sm = $("h-summary");
+    if (!sm.dataset.edited) sm.value = summaryText(r);
+    var fx = document.querySelector(".fix-stock");
+    if (fx) fx.addEventListener("click", function (e) { e.preventDefault(); $("stock").focus(); $("stock").scrollIntoView({ block: "center" }); });
   }
 
   function summaryText(r) {
-    if (!r) return "(no offer numbers included)";
+    if (!r) return "";
     var f = r.f;
-    return [
-      f.c.name + " " + r.cell.label + " (" + f.lv + "), area: " + f.metro,
-      "Base " + fmt(f.base) + ", bonus " + f.bonusPct + "%, stock " + fmt(f.stockRaw) + (stockMode === "total" ? " total grant" : " per year") + " (year 1 " + fmt(f.stockYr) + "), sign-on " + fmt(f.signon),
-      "First year now " + fmt(r.offerY1) + ", target " + fmt(r.lowY1) + " to " + fmt(r.highY1),
-      f.compTotal ? "Competing: " + (f.compCompany || "unnamed") + " at " + fmt(f.compTotal) : "No competing offer listed"
-    ].join("\n");
+    var stock = f.c.id === "netflix" && !f.stockRaw ? "no stock" :
+      f.stockAssumed ? "stock not entered" :
+      "stock " + fmtK(f.stockRaw) + (stockMode === "total" ? " total grant" : " per year");
+    var lines = [
+      f.c.name + " " + r.cell.label + ", " + { sf: "Bay Area", sea: "Seattle area", nyc: "NYC area", us: "other US or remote" }[f.metro],
+      "Base " + fmtK(f.base) + ", bonus " + f.bonusPct + "%, " + stock + ", sign-on " + (f.signon ? fmtK(f.signon) : "none"),
+      "First year now about " + fmtK(r.offerY1) + "; checker target " + fmtK(r.lowY1) + " to " + fmtK(r.highY1)
+    ];
+    lines.push(f.compTotal ? "Other offer: " + (f.compCompany || "unnamed") + " at about " + fmtK(f.compTotal) + " first year" : "Other offers: none listed");
+    return lines.join("\n");
   }
 
   function onSubmit(e) {
@@ -374,7 +411,7 @@
     err.classList.add("hidden");
     var payload = {
       email: email,
-      summary: $("h-include").checked ? summaryText(last) : "(not shared)",
+      summary: $("h-summary").value.trim() || "(left blank)",
       deadline: $("h-deadline").value.trim(),
       notes: $("h-notes").value.trim()
     };
@@ -386,16 +423,29 @@
       // Google Forms doesn't send CORS headers, so the response is opaque. A network error still rejects.
       fetch(CFG.FORM_ACTION_URL, { method: "POST", mode: "no-cors", body: body })
         .then(function () { showSuccess(); track("help-request"); })
-        .catch(function () { btn.disabled = false; btn.textContent = "Get my number"; err.textContent = "That didn't send. Check your connection and try again."; err.classList.remove("hidden"); });
+        .catch(function () {
+          btn.disabled = false; btn.textContent = "Get my number";
+          if (CFG.REQUEST_FORM_URL) {
+            err.innerHTML = 'That didn\'t send. Check your connection and try again, or <a href="' + esc(prefillLink(payload)) + '" target="_blank" rel="noopener">open the form directly</a>.';
+          } else err.textContent = "That didn't send. Check your connection and try again.";
+          err.classList.remove("hidden");
+        });
     } else if (CFG.REQUEST_FORM_URL) {
       track("help-request-link");
-      window.open(CFG.REQUEST_FORM_URL, "_blank", "noopener");
+      window.open(prefillLink(payload), "_blank", "noopener");
     } else {
-      // Not wired yet: make that obvious during review instead of silently dropping requests.
-      err.innerHTML = "<b>Setup needed:</b> the help form isn't connected yet. Add FORM_ACTION_URL or REQUEST_FORM_URL in assets/config.js (see README).";
+      // Owner hasn't connected a form. Never show setup wording to visitors.
+      if (window.console) console.warn("Offer Room Check: set FORM_ACTION_URL or REQUEST_FORM_URL in assets/config.js");
+      err.textContent = "Sorry, requests aren't open right this minute. Please check back soon.";
       err.classList.remove("hidden");
-      if (window.__TEST_MODE__) showSuccess();
     }
+  }
+  function prefillLink(payload) {
+    var u = CFG.REQUEST_FORM_URL;
+    if (!/docs\.google\.com\/forms/.test(u) || !CFG.FORM_FIELDS) return u;
+    var q = ["usp=pp_url"];
+    Object.keys(CFG.FORM_FIELDS).forEach(function (k) { if (payload[k]) q.push(encodeURIComponent(CFG.FORM_FIELDS[k]) + "=" + encodeURIComponent(payload[k])); });
+    return u + (u.indexOf("?") < 0 ? "?" : "&") + q.join("&");
   }
   function showSuccess() {
     $("help-form").classList.add("hidden");
@@ -422,12 +472,26 @@
   }
 
   function stickyCTA() {
-    var sticky = $("sticky-cta"), cta = $("cta"), results = $("results");
+    var sticky = $("sticky-cta"), results = $("results");
     if (!("IntersectionObserver" in window)) return;
-    var seenResults = false, ctaVisible = false;
-    new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) seenResults = true; }); update(); }).observe(results);
-    new IntersectionObserver(function (es) { es.forEach(function (e) { ctaVisible = e.isIntersecting; }); update(); }).observe(cta);
-    function update() { var on = seenResults && !ctaVisible && !results.classList.contains("hidden") && $("help-success").classList.contains("hidden"); document.body.classList.toggle("has-sticky", on); sticky.classList.toggle("show", seenResults && !ctaVisible && !results.classList.contains("hidden") && $("help-success").classList.contains("hidden")); }
+    var seenResults = false, blockers = new Set(), typing = false;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.target === results) { if (e.isIntersecting) seenResults = true; return; }
+        if (e.isIntersecting) blockers.add(e.target); else blockers.delete(e.target);
+      });
+      update();
+    }, { rootMargin: "0px 0px -60px 0px" });
+    io.observe(results); io.observe($("cta")); io.observe($("help-form"));
+    // The email card is created on each render; observe it then.
+    window.__orcObserveEmail = function () { var em = document.querySelector("#results .email-card"); if (em) io.observe(em); };
+    document.addEventListener("focusin", function (e) { if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) { typing = true; update(); } });
+    document.addEventListener("focusout", function () { typing = false; setTimeout(update, 50); });
+    function update() {
+      var on = seenResults && blockers.size === 0 && !typing && !results.classList.contains("hidden") && $("help-success").classList.contains("hidden");
+      document.body.classList.toggle("has-sticky", !results.classList.contains("hidden"));
+      sticky.classList.toggle("show", on);
+    }
   }
 
   function init(data) {
@@ -439,18 +503,19 @@
     if (!isNaN(d)) $("data-date").textContent = d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
     fillCompanies();
     $("company").addEventListener("change", fillLevels);
-    $("level").addEventListener("change", function () { var c = company($("company").value); if (c) $("bonus").value = c.bonusPct[$("level").value]; });
+    $("level").addEventListener("change", function () { var c = company($("company").value); if (c) setBonus(c, $("level").value); $("stock-echo").textContent = stockEcho(); });
     ["base", "signon"].forEach(function (k) { $(k).addEventListener("input", function () { echo(k, k + "-echo"); }); });
     $("comp-total").addEventListener("input", function () { echo("comp-total", "comp-echo"); });
     $("stock").addEventListener("input", function () { $("stock-echo").textContent = stockEcho(); });
     document.querySelectorAll(".seg button").forEach(function (b) { b.addEventListener("click", function () { setStockMode(b.getAttribute("data-stock")); }); });
     $("offer-form").addEventListener("submit", onSubmit);
     $("help-form").addEventListener("submit", onHelp);
+    $("h-summary").addEventListener("input", function () { this.dataset.edited = "1"; });
     $("try-example").addEventListener("click", example);
     stickyCTA();
   }
 
-  fetch("data/comp.json", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261201b", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

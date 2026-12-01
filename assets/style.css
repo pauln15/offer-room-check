@@ -145,3 +145,22 @@ body.has-sticky{padding-bottom:84px}
 .proof .ex .delta{color:var(--ok);font-weight:700}
 .proof .ex a{font-size:13px;color:var(--ink-2)}
 .trust li{white-space:nowrap}
+
+/* v2: live QA fixes */
+.tip.warn{background:#FFF7E6}
+select:disabled{color:var(--ink-2);background-color:var(--bg-2);cursor:not-allowed}
+.pct{position:relative}
+.pct input{padding-right:40px}
+.pct .suffix{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--ink-2);pointer-events:none;font-weight:600}
+#h-summary{font-size:15px;line-height:1.45}
+.sticky-cta{transition:transform .2s ease,opacity .2s ease}
+@media (min-width:1024px){
+  .wrap{max-width:960px}
+  .hero > *{max-width:760px}
+  .results-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+  .results-grid > .card{margin-top:0}
+  .help-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+  .help-grid > .card{margin-top:0}
+  #cta{max-width:720px;margin-left:auto;margin-right:auto}
+  .faq{max-width:720px;margin-left:auto;margin-right:auto}
+}

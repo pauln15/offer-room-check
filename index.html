@@ -24,7 +24,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261201b">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Offer Room Check","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free offer negotiation checker for software engineers with a live tech offer."}
 </script>
@@ -71,7 +71,7 @@
           </div>
           <div class="field">
             <label for="level">Level</label>
-            <select id="level" name="level" required></select>
+            <select id="level" name="level" required disabled><option value="">Pick a company first</option></select>
           </div>
         </div>
         <div class="field">
@@ -90,13 +90,13 @@
             <div class="echo" id="base-echo" aria-live="polite"></div>
           </div>
           <div class="field">
-            <label for="signon">Sign-on bonus <span class="hint">year 1</span></label>
+            <label for="signon">Sign-on bonus <span class="hint">year 1, 0 if none</span></label>
             <div class="money"><span class="prefix">$</span><input id="signon" name="signon" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="signon-echo"></div>
             <div class="echo" id="signon-echo" aria-live="polite"></div>
           </div>
         </div>
         <div class="field">
-          <label for="stock">Stock</label>
+          <label for="stock">Stock (RSUs) <span class="hint">leave blank if unsure</span></label>
           <div class="seg" role="group" aria-label="How is your stock written?">
             <button type="button" data-stock="total" aria-pressed="true">Total grant</button>
             <button type="button" data-stock="year" aria-pressed="false">Per year</button>
@@ -105,8 +105,9 @@
           <div class="echo" id="stock-echo" aria-live="polite"></div>
         </div>
         <div class="field">
-          <label for="bonus">Target bonus <span class="hint">% of base, filled in for you</span></label>
-          <input id="bonus" name="bonus" inputmode="decimal" autocomplete="off" placeholder="15">
+          <label for="bonus">Yearly target bonus <span class="hint">as a % of base</span></label>
+          <div class="pct"><input id="bonus" name="bonus" inputmode="decimal" autocomplete="off" placeholder="15" aria-describedby="bonus-echo"><span class="suffix">%</span></div>
+          <div class="echo" id="bonus-echo" aria-live="polite">Pick a company and we'll fill in its usual target. Change it if your offer letter says otherwise.</div>
         </div>
         <details class="more" id="competing-wrap">
           <summary>I have another offer too <span class="hint">(optional)</span></summary>
@@ -131,6 +132,7 @@
     <section id="results" class="hidden" aria-live="polite" tabindex="-1"></section>
 
     <section id="help" class="hidden" aria-labelledby="help-title">
+      <div class="help-grid">
       <div class="card reveal">
         <h2>Knowing the number is the easy part</h2>
         <p class="sub">Most of the money is won or lost in the next three conversations.</p>
@@ -149,6 +151,8 @@
           <div class="ex"><b>Meta E4, Bay Area</b>About $275k to about $315k first-year pay after a few rounds of asking. <span class="delta">About +$40k.</span><br><a href="https://www.teamblind.com/post/meta-e4-r26d01ne" target="_blank" rel="noopener nofollow">Blind, Aug 2025</a></div>
           <div class="ex"><b>Uber L5, San Francisco</b>Stock grant $350k to $400k by pointing to a competing offer. Base was already at the top. <span class="delta">+$50k in stock.</span><br><a href="https://primly.io/c/uber/thread/primly-human-uber-l5-swe-comp-june-2026-3" target="_blank" rel="noopener nofollow">Primly, Jun 2026</a></div>
         </div>
+      </div>
+
       </div>
 
       <div class="card cta" id="cta">
@@ -170,14 +174,17 @@
             <div class="hint" style="margin-top:4px">Any email works, even a throwaway one.</div>
           </div>
           <div class="field">
+            <label for="h-summary">Your offer <span class="hint">filled in from your check, edit anything</span></label>
+            <textarea id="h-summary" name="summary" rows="4" placeholder="Company, level, base, stock, sign-on, and any other offers"></textarea>
+          </div>
+          <div class="field">
             <label for="h-deadline">When do you need to decide?</label>
             <input id="h-deadline" name="deadline" autocomplete="off" placeholder="e.g. Friday, or Dec 12">
           </div>
           <div class="field">
             <label for="h-notes">Anything else I should know? <span class="hint">(optional)</span></label>
-            <textarea id="h-notes" name="notes" placeholder="Other interviews, what matters most to you, questions"></textarea>
+            <textarea id="h-notes" name="notes" rows="3" placeholder="Other interviews, what matters most to you, questions"></textarea>
           </div>
-          <label class="consent"><input type="checkbox" id="h-include" checked> Include the offer numbers I entered above so I can prepare.</label>
           <div class="error hidden" id="help-error" role="alert"></div>
           <button class="btn btn-primary btn-block" type="submit" style="margin-top:16px">Get my number</button>
           <p class="privacy-note">This form is the only thing on the page that sends anything. Used only to reply to you.</p>
@@ -222,7 +229,7 @@
 </footer>
 
 <noscript><div class="wrap"><p>This checker needs JavaScript to run in your browser.</p></div></noscript>
-<script src="assets/config.js"></script>
-<script src="assets/app.js"></script>
+<script src="assets/config.js?v=20261201b"></script>
+<script src="assets/app.js?v=20261201b"></script>
 </body>
 </html>
