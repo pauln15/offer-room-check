@@ -24,7 +24,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=20261202e">
+<link rel="stylesheet" href="assets/style.css?v=20261202g">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Offer Room Check","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free offer negotiation checker for software engineers with a live tech offer."}
 </script>
@@ -158,11 +158,25 @@
       </div>
 
       <div class="card cta" id="cta">
-        <h2 id="help-title">Want help closing this gap?</h2>
-        <p class="sub">Seeing the gap is the easy part. Closing it takes the right asks, in the right order, at the right time. I plan every reply with you and tell you exactly what to say. You stay anonymous and you send everything yourself.</p>
+        <h2 id="help-title">Here's what you get</h2>
+        <p class="sub">Seeing the gap is the easy part. Closing it takes the right ask, in the right order, at the right time. I do that with you, and you stay anonymous.</p>
+        <ul class="offer-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Your offer, read straight.</b> Which parts have room, and the realistic ask for each.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>A word-for-word script.</b> What to say to your recruiter, in the right order, by email or on the call.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Coaching your way.</b> Email, a call, or Discord, whatever is most comfortable for you. On a call I walk you through what to say and how it will go.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Help with every reply.</b> Counters and pushback, until you sign.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Built around your deadline.</b> Tell me your date and we plan backwards from it.</span></li>
+        </ul>
+        <h3 class="mini">How it works</h3>
+        <ol class="steps3">
+          <li><b>Send your offer and deadline.</b> One short form, below.</li>
+          <li><b>We agree on the ask.</b> I pick the order and write your script.</li>
+          <li><b>You send it.</b> I help with each reply until you sign.</li>
+        </ol>
         <div class="price">
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>You pay <b><span data-fee-pct>10</span>% of the increase</b>, capped at <b>$<span data-fee-cap>1,500</span></b>.</span></div>
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>$0 if your offer doesn't go up.</b> Nothing up front.</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pay only if your offer improves:</b> <span data-fee-pct>10</span>% of the first-year increase, capped at <b>$<span data-fee-cap>1,500</span></b>.</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>$0 if it doesn't improve.</b> Nothing up front.</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Anonymous.</b> No real name, LinkedIn or employer needed. Your numbers stay in your browser until you send this form.</span></div>
         </div>
         <div class="fee-example" id="fee-example"></div>
 
@@ -181,6 +195,15 @@
             <input id="h-deadline" name="deadline" autocomplete="off" placeholder="e.g. Friday, or Dec 12">
             <div class="hint" style="margin-top:4px">The earlier I see your offer, the more moves we have.</div>
           </div>
+          <fieldset class="field way">
+            <legend>How do you like to work? <span class="hint">(optional)</span></legend>
+            <div class="way-opts">
+              <label><input type="radio" name="way" value="Email" checked><span>Email</span></label>
+              <label><input type="radio" name="way" value="Call (voice or video)"><span>A call</span></label>
+              <label><input type="radio" name="way" value="Discord"><span>Discord</span></label>
+            </div>
+            <div class="hint" style="margin-top:6px">For Discord, add your username in the note below.</div>
+          </fieldset>
           <details class="more note-more">
             <summary>Add a note <span class="hint">(optional)</span></summary>
             <div class="field" style="margin-top:12px">
@@ -193,14 +216,14 @@
           <p class="privacy-note">This form is the only thing on the page that sends anything. Used only to reply to you.</p>
         </form>
         <div class="success hidden" id="help-success" role="status" tabindex="-1">
-          <h3>Got it. You'll hear back <span data-reply-time>within 24 hours</span>.</h3>
+          <h3>Got it. You'll hear back <span data-reply-time>by email</span>.</h3>
           <p>Here's what happens next:</p>
           <ol>
-            <li>I reply with 2 or 3 quick questions about the offer and your timeline.</li>
+            <li>I reply by email with a few questions about the offer and your timeline. If you picked a call or Discord, we set that up there.</li>
             <li>We agree on a target and the order of asks.</li>
-            <li>I write your first message to the recruiter. You send it.</li>
+            <li>I write your script and first message to the recruiter. You send it.</li>
             <li>We handle each reply together until the final offer.</li>
-            <li>You pay only if the final offer is higher. If not, you owe nothing.</li>
+            <li>You pay only if your first-year pay goes up. If not, you owe nothing.</li>
           </ol>
           <p class="hint">Didn't mean to send it, or want to add something? Just reply to my email.</p>
         </div>
@@ -210,14 +233,14 @@
     <section class="faq" aria-labelledby="faq-title">
       <div class="card">
         <h2 id="faq-title">Questions</h2>
-        <details><summary>Where do these numbers come from?</summary><p>Public pay data from Levels.fyi level pages (US software engineers), checked against recent offer posts on Blind and Reddit with real numbers. Each company and level shows how many data points it uses and a confidence label. Ranges are typical, not guarantees, and the date is in the footer.</p></details>
+        <details><summary>Where do these numbers come from?</summary><p>Public pay data from Levels.fyi level pages (US software engineers), checked against recent offer posts on Blind and Reddit with real numbers. Each company and level shows how many data points it uses and a confidence label. Staff levels and smaller companies have fewer reports, so those are marked low confidence, and a level with too few reports is hidden. Ranges are typical, not guarantees, and the date is in the footer.</p></details>
         <details><summary>How is the gap calculated?</summary><p>For each part (base, stock, sign-on) we compare your number with the typical range for your company, level, and area. The target is how far offers like yours usually move when the person asks well, capped by what people have actually won in public before and after posts. The 4-year figure counts base and bonus every year, stock as it vests, and sign-on once. It is a rough estimate.</p></details>
         <details><summary>Is this anonymous?</summary><p>Yes. The checker runs in your browser, so your offer numbers aren't sent anywhere. Nothing is stored. You never need your real name, your LinkedIn, or your employer to get help.</p></details>
         <details><summary>Who are you?</summary><p>A software engineer at a US tech company who has coached engineers on careers before. I stay anonymous so I can help freely and you can talk freely.</p></details>
         <details><summary>Will asking for more get my offer pulled?</summary><p>It's rare at large tech companies when the ask is polite, specific, and backed by data. If you're worried, ask for help before you send anything.</p></details>
-        <details><summary>What if my offer doesn't go up?</summary><p>Then you pay nothing. The fee is <span data-fee-pct>10</span>% of the increase in first-year cash, capped at $<span data-fee-cap>1,500</span>, only after you have the improved offer in writing. I work over email or chat, no video needed.</p></details>
+        <details><summary>What if my offer doesn't improve?</summary><p>Then you pay nothing. The fee is <span data-fee-pct>10</span>% of the first-year increase, capped at $<span data-fee-cap>1,500</span>, only after you have the improved offer in writing. You choose how we work: email, a call, or Discord.</p></details>
         <details><summary>What counts as "first-year cash"?</summary><p>Base salary, target bonus, sign-on, and the stock that vests in year one, all for the first 12 months. It's how this page compares offers, so the fee uses the same math.</p></details>
-        <details><summary>My company or level isn't listed.</summary><p>Pick the closest one for a rough read, or just send the form and tell me the details.</p></details>
+        <details><summary>My company or level isn't listed.</summary><p>The list covers about 40 US tech employers at mid, senior, and staff levels. Pick the closest one for a rough read, or just send the form and tell me the details.</p></details>
       </div>
     </section>
   </div>
@@ -233,7 +256,7 @@
 </footer>
 
 <noscript><div class="wrap"><p>This checker needs JavaScript to run in your browser.</p></div></noscript>
-<script src="assets/config.js?v=20261202e"></script>
-<script src="assets/app.js?v=20261202e"></script>
+<script src="assets/config.js?v=20261202g"></script>
+<script src="assets/app.js?v=20261202g"></script>
 </body>
 </html>

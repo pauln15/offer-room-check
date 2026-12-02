@@ -36,7 +36,7 @@
     document.title = name + ": is there more money in your tech offer?";
     document.querySelectorAll("[data-fee-pct]").forEach(function (el) { el.textContent = CFG.FEE_PERCENT || 10; });
     document.querySelectorAll("[data-fee-cap]").forEach(function (el) { el.textContent = (CFG.FEE_CAP || 1500).toLocaleString("en-US"); });
-    document.querySelectorAll("[data-reply-time]").forEach(function (el) { el.textContent = CFG.REPLY_TIME || "within 24 hours"; });
+    document.querySelectorAll("[data-reply-time]").forEach(function (el) { el.textContent = CFG.REPLY_TIME || "by email"; });
     // Optional privacy-friendly analytics
     if (CFG.GOATCOUNTER_URL) {
       var g = document.createElement("script");
@@ -58,8 +58,16 @@
 
   function fillCompanies() {
     var sel = $("company");
-    sel.innerHTML = '<option value="" disabled selected>Choose</option>' + DATA.companies.map(function (c) {
-      return '<option value="' + c.id + '">' + esc(c.name) + "</option>";
+    var groups = [], by = {};
+    DATA.companies.forEach(function (c) {
+      var g = c.group || "Companies";
+      if (!by[g]) { by[g] = []; groups.push(g); }
+      by[g].push(c);
+    });
+    sel.innerHTML = '<option value="" disabled selected>Choose</option>' + groups.map(function (g) {
+      return '<optgroup label="' + esc(g) + '">' + by[g].map(function (c) {
+        return '<option value="' + c.id + '">' + esc(c.name) + "</option>";
+      }).join("") + "</optgroup>";
     }).join("");
     fillLevels();
   }
@@ -236,7 +244,7 @@
     var pct = CFG.FEE_PERCENT || 10, cap = (CFG.FEE_CAP || 1500).toLocaleString("en-US");
     var h = '<div class="cta-block cta-' + where + '">';
     h += '<a class="btn btn-primary btn-block btn-cta ' + (where === "hero" ? "hero-cta" : "repeat-cta") + '" href="#cta" role="button"><span>' + label + "</span>" + ARROW + "</a>";
-    h += '<ul class="cta-notes hero-why"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pay only if your offer improves:</b> ' + pct + "% of the increase, capped at $" + cap + ". $0 if it doesn't go up.</span></li>";
+    h += '<ul class="cta-notes hero-why"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pay only if your offer improves:</b> ' + pct + "% of the first-year increase, capped at $" + cap + ". $0 if it doesn't improve.</span></li>";
     h += '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Most offers come with a deadline. Ask before you reply to the recruiter.</span></li></ul></div>';
     return h;
   }
@@ -488,7 +496,7 @@
       email: email,
       summary: $("h-summary").value.trim() || "(left blank)",
       deadline: $("h-deadline").value.trim(),
-      notes: $("h-notes").value.trim()
+      notes: ((function () { var w = document.querySelector("input[name=way]:checked"); return w ? "Preferred way to work: " + w.value : ""; })() + ($("h-notes").value.trim() ? "\n" + $("h-notes").value.trim() : "")).trim()
     };
     var btn = e.target.querySelector("button[type=submit]");
     if (CFG.FORM_ACTION_URL) {
@@ -604,7 +612,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202e", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202g", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

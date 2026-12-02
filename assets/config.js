@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   REQUEST_FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfc5si9xCgt0-I-jTmFjKJf3CQCyUAYSn0df5sdQcjkMTnSJg/viewform", // e.g. "https://forms.gle/XXXXXXXX"
 
   // What people are told after they send the form.
-  REPLY_TIME: "within 24 hours",
+  REPLY_TIME: "by email",
 
   // Pricing shown on the page.
   FEE_PERCENT: 10,
