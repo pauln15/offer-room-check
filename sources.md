@@ -1,5 +1,8 @@
 # Sources for every number on the page
 
+
+> **Updated Dec 1, 2026.** The tables below are the Nov 30 build. The live data (data/comp.json) was rebuilt on Dec 1. Changes: Microsoft is now four levels (L61, L62, L63, L64; the old `sde-ii` page was only L61 and `senior-sde` was only L63). The "level mapping approximate" flags were removed for Anthropic, Snowflake, Pinterest and LinkedIn after checking Levels.fyi level titles. OpenAI is still approximate. Only posts from the last 12 months now count toward confidence. Details are in the Dec 1 section at the bottom.
+
 Collected Nov 30, 2026, 10:50 PM to 11:40 PM PT. Primary: Levels.fyi public level pages (US software engineers). Secondary: Blind and Reddit offer posts with explicit numbers, plus a few public negotiation guides. No ChatGPT or Astra was used. Method and outlier rules: `data-plan.md`. Re-check log: `research/verification.md`.
 
 **Legend.** `est` = estimate (derived, not directly reported). Confidence: high = n >= 20 and secondary posts agree; medium = n 10 to 19, or no secondary posts; low = n < 10, approximate level mapping, or secondary posts disagree. Cells with n < 5 are not shown on the site.
@@ -169,3 +172,14 @@ Small sample (8 posts), so the caps are an estimate. Companies marked "low" nego
 - Blind, Coinbase no-negotiation thread (Jan 2026): https://www.teamblind.com/post/no-negotiation-policy-at-coinbase-1zqe81z5
 - Blind, Anthropic comp threads: https://www.teamblind.com/post/anthropic-vs-xai-6eo4r45a , https://www.teamblind.com/post/does-anthropic-or-openai-offer-rsu-refreshers-qpteixys
 - Blind, Netflix L4 negotiation thread (May 2026): https://www.teamblind.com/post/how-to-negotiate-netflix-offer-quvz3lu4
+
+## Dec 1, 2026 refresh
+
+See `research/data-refresh-dec1.md` (kept in the project folder) for the per-cell table, what changed, what is still estimated, and what the Levels.fyi login blocks. New secondary points (marked `"added": "2026-12-01"` in secondary_points.json):
+- Microsoft L63: https://www.teamblind.com/post/microsoft-senior-swe-l63-offer-redmond-is-this-lowball-should-i-push-for-l64-gsv2yqcb (Mar 11, 2026)
+- Microsoft L63: https://www.reddit.com/r/levels_fyi/comments/1s2mrwn/microsoft_offer_evaluation/ (Mar 24, 2026; includes a Levels.fyi staff reply with L63 new-offer percentiles and sign-on median)
+- Microsoft L63: https://www.reddit.com/r/levels_fyi/comments/1whakkg/microsoft_l63_pay_eval/ (Sep 15, 2026)
+- Microsoft L63: https://primly.io/c/microsoft/thread/primly-human-microsoft-x-microsoft-senior-engineer-comp-2026 (2026, lower-trust community post)
+- Airbnb G9: https://www.reddit.com/r/OfferEngineering/comments/1urnqzl/airbnb_jul_2026_sr_swe_offer_556k_firstyear_tc_in/ (Jul 2026)
+- LinkedIn IC3: https://www.teamblind.com/post/linkedin-senior-offer-eval-qjka26iv (Apr 14, 2026; no breakdown, AI/ML outlier)
+Level names confirmed with the Levels.fyi MCP server (https://mcp.levels.fyi/, tool get-salaries-by-company-level), Dec 1, 2026.
