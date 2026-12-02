@@ -215,7 +215,9 @@ body.has-sticky{padding-bottom:84px}
 }
 @media (max-width:420px){
   .row{grid-template-columns:1fr}
-  .row.keep{grid-template-columns:1fr 1fr}
+  .row.keep{grid-template-columns:1fr 1fr;gap:10px}
+  .row.keep label .hint{display:block;margin-top:1px}
+  .row.keep select{padding-left:12px;padding-right:30px}
   .gap-num{font-size:52px}
   .trust{font-size:13px}
 }

@@ -69,7 +69,7 @@
     var prev = sel.value;
     if (!c) { sel.disabled = true; sel.innerHTML = '<option value="">Pick company</option>'; return; }
     sel.disabled = false;
-    sel.innerHTML = '<option value="mid">' + esc(c.levels.mid.label) + ' (mid level)</option><option value="senior">' + esc(c.levels.senior.label) + " (senior)</option>";
+    sel.innerHTML = '<option value="mid">' + esc(c.levels.mid.label) + ' (mid)</option><option value="senior">' + esc(c.levels.senior.label) + " (senior)</option>";
     if (prev === "mid" || prev === "senior") sel.value = prev;
     setBonus(c, sel.value);
     $("stock-echo").textContent = stockEcho();
@@ -567,7 +567,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202a", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202b", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {
