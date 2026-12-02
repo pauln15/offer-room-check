@@ -3,28 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Offer Room Check: is there more money in your tech offer?</title>
-<meta name="description" content="Free 60-second check for software engineers with a live offer. See how much room your base, stock, and sign-on usually have, a realistic first-year target, and a ready-to-send recruiter email.">
-<meta name="theme-color" content="#FFFFFF">
+<title>Offer Room Check: how much is your tech offer leaving on the table?</title>
+<meta name="description" content="Free 60-second check for software engineers with a live offer. See the gap, in dollars, between your offer and where offers like yours usually land, for base, stock, and sign-on.">
+<meta name="theme-color" content="#0B1F33">
 <meta name="robots" content="index,follow">
 <!-- Set this to your live URL after publishing (README, step "After you go live") -->
 <link rel="canonical" href="https://pauln15.github.io/offer-room-check/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Is there more money in your tech offer?">
-<meta property="og:description" content="Free 60-second check: how much room your base, stock, and sign-on usually have, plus a recruiter email you can send today.">
+<meta property="og:title" content="How much is your tech offer leaving on the table?">
+<meta property="og:description" content="Free 60-second check: see the dollar gap between your offer and where offers like yours land, part by part.">
 <meta property="og:url" content="https://pauln15.github.io/offer-room-check/">
-<meta property="og:image" content="https://pauln15.github.io/offer-room-check/assets/og-image.png">
+<meta property="og:image" content="https://pauln15.github.io/offer-room-check/assets/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Is there more money in your tech offer?">
-<meta name="twitter:description" content="Free 60-second offer check for software engineers. Typical ranges, a realistic target, and a starter email.">
-<meta name="twitter:image" content="https://pauln15.github.io/offer-room-check/assets/og-image.png">
+<meta name="twitter:title" content="How much is your tech offer leaving on the table?">
+<meta name="twitter:description" content="Free 60-second offer check for software engineers. See your dollar gap, part by part.">
+<meta name="twitter:image" content="https://pauln15.github.io/offer-room-check/assets/og-image.png?v=2">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=20261201b">
+<link rel="stylesheet" href="assets/style.css?v=20261202a">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Offer Room Check","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free offer negotiation checker for software engineers with a live tech offer."}
 </script>
@@ -45,127 +45,124 @@
   <div class="wrap">
     <section class="hero">
       <span class="eyebrow">Free for software engineers with a live offer</span>
-      <h1>Is there more money in your offer?</h1>
-      <p class="lede">Enter your numbers. In about a minute you'll see how much room your base, stock, and sign-on usually have, a realistic first-year target, and an email you can send your recruiter today.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#check">Check my offer</a>
-        <button class="btn btn-ghost" type="button" id="try-example">See an example</button>
-      </div>
+      <h1>How much is your offer leaving on the table?</h1>
+      <p class="lede">Enter your numbers and see the gap, in dollars, between your offer and where offers like yours usually land. Part by part. Free, instant, no email.</p>
       <ul class="trust" aria-label="Why you can trust this">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>No sign-up, no email to see results</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Runs in your browser, nothing saved</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span id="trust-n">Built from public pay data</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>No sign-up, no email</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Runs in your browser</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span id="trust-n">Built from public pay data</span></li>
       </ul>
     </section>
 
-    <section id="check" aria-labelledby="check-title">
-      <form class="card" id="offer-form" novalidate>
-        <div class="step">Step 1 of 2</div>
-        <h2 id="check-title">Your offer</h2>
-        <p class="sub">Rough numbers are fine. You can type 185k or 185000.</p>
+    <div class="app">
+      <section id="check" aria-labelledby="check-title">
+        <form class="card" id="offer-form" novalidate>
+          <div class="form-head">
+            <h2 id="check-title">Your offer</h2>
+            <button class="link-btn" type="button" id="try-example">Try an example</button>
+          </div>
+          <p class="sub">Rough numbers are fine. Type 185k or 185000. Your gap updates as you type.</p>
 
-        <div class="row">
-          <div class="field">
-            <label for="company">Company</label>
-            <select id="company" name="company" required></select>
-          </div>
-          <div class="field">
-            <label for="level">Level</label>
-            <select id="level" name="level" required disabled><option value="">Pick a company first</option></select>
-          </div>
-        </div>
-        <div class="field">
-          <label for="metro">Where is the job?</label>
-          <select id="metro" name="metro">
-            <option value="sf">San Francisco Bay Area</option>
-            <option value="sea">Seattle area</option>
-            <option value="nyc">New York City area</option>
-            <option value="us">Somewhere else in the US, or remote</option>
-          </select>
-        </div>
-        <div class="row">
-          <div class="field">
-            <label for="base">Base salary <span class="hint">per year</span></label>
-            <div class="money"><span class="prefix">$</span><input id="base" name="base" inputmode="decimal" autocomplete="off" placeholder="185k" required aria-describedby="base-echo"></div>
-            <div class="echo" id="base-echo" aria-live="polite"></div>
-          </div>
-          <div class="field">
-            <label for="signon">Sign-on bonus <span class="hint">year 1, 0 if none</span></label>
-            <div class="money"><span class="prefix">$</span><input id="signon" name="signon" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="signon-echo"></div>
-            <div class="echo" id="signon-echo" aria-live="polite"></div>
-          </div>
-        </div>
-        <div class="field">
-          <label for="stock">Stock (RSUs) <span class="hint">leave blank if unsure</span></label>
-          <div class="seg" role="group" aria-label="How is your stock written?">
-            <button type="button" data-stock="total" aria-pressed="true">Total grant</button>
-            <button type="button" data-stock="year" aria-pressed="false">Per year</button>
-          </div>
-          <div class="money"><span class="prefix">$</span><input id="stock" name="stock" inputmode="decimal" autocomplete="off" placeholder="400k" aria-describedby="stock-echo"></div>
-          <div class="echo" id="stock-echo" aria-live="polite"></div>
-        </div>
-        <div class="field">
-          <label for="bonus">Yearly target bonus <span class="hint">as a % of base</span></label>
-          <div class="pct"><input id="bonus" name="bonus" inputmode="decimal" autocomplete="off" placeholder="15" aria-describedby="bonus-echo"><span class="suffix">%</span></div>
-          <div class="echo" id="bonus-echo" aria-live="polite">Pick a company and we'll fill in its usual target. Change it if your offer letter says otherwise.</div>
-        </div>
-        <details class="more" id="competing-wrap">
-          <summary>I have another offer too <span class="hint">(optional)</span></summary>
-          <div class="row" style="margin-top:12px">
+          <div class="row">
             <div class="field">
-              <label for="comp-company">Other company</label>
-              <input id="comp-company" name="compCompany" autocomplete="off" placeholder="e.g. Google">
+              <label for="company">Company</label>
+              <select id="company" name="company" required></select>
             </div>
             <div class="field">
-              <label for="comp-total">Its first-year total</label>
-              <div class="money"><span class="prefix">$</span><input id="comp-total" name="compTotal" inputmode="decimal" autocomplete="off" placeholder="420k" aria-describedby="comp-echo"></div>
-              <div class="echo" id="comp-echo" aria-live="polite"></div>
+              <label for="level">Level</label>
+              <select id="level" name="level" required disabled><option value="">Pick company</option></select>
             </div>
           </div>
-        </details>
-        <div class="error hidden" id="form-error" role="alert"></div>
-        <button class="btn btn-primary btn-block" type="submit">Show my room</button>
-        <p class="privacy-note">Your numbers never leave this page. Nothing is stored or sent.</p>
-      </form>
-    </section>
+          <div class="field">
+            <label for="metro">Where is the job?</label>
+            <select id="metro" name="metro">
+              <option value="sf">San Francisco Bay Area</option>
+              <option value="sea">Seattle area</option>
+              <option value="nyc">New York City area</option>
+              <option value="us">Somewhere else in the US, or remote</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="base">Base salary <span class="hint">per year</span></label>
+              <div class="money"><span class="prefix">$</span><input id="base" name="base" inputmode="decimal" autocomplete="off" placeholder="185k" required aria-describedby="base-echo"></div>
+              <div class="echo" id="base-echo" aria-live="off"></div>
+            </div>
+            <div class="field">
+              <label for="signon">Sign-on bonus <span class="hint">year 1</span></label>
+              <div class="money"><span class="prefix">$</span><input id="signon" name="signon" inputmode="decimal" autocomplete="off" placeholder="0 if none" aria-describedby="signon-echo"></div>
+              <div class="echo" id="signon-echo" aria-live="off"></div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="stock">Stock (RSUs) <span class="hint">leave blank if unsure</span></label>
+            <div class="seg" role="group" aria-label="How is your stock written?">
+              <button type="button" data-stock="total" aria-pressed="true">Total grant</button>
+              <button type="button" data-stock="year" aria-pressed="false">Per year</button>
+            </div>
+            <div class="money"><span class="prefix">$</span><input id="stock" name="stock" inputmode="decimal" autocomplete="off" placeholder="400k" aria-describedby="stock-echo"></div>
+            <div class="echo" id="stock-echo" aria-live="off"></div>
+          </div>
+          <div class="field">
+            <label for="bonus">Yearly target bonus <span class="hint">as a % of base</span></label>
+            <div class="pct"><input id="bonus" name="bonus" inputmode="decimal" autocomplete="off" placeholder="15" aria-describedby="bonus-echo"><span class="suffix">%</span></div>
+            <div class="echo" id="bonus-echo" aria-live="off">Pick a company and we'll fill in its usual target. Change it if your offer letter says otherwise.</div>
+          </div>
+          <details class="more" id="competing-wrap">
+            <summary>I have another offer too <span class="hint">(optional)</span></summary>
+            <div class="row" style="margin-top:12px">
+              <div class="field">
+                <label for="comp-company">Other company</label>
+                <input id="comp-company" name="compCompany" autocomplete="off" placeholder="e.g. Google">
+              </div>
+              <div class="field">
+                <label for="comp-total">Its first-year total</label>
+                <div class="money"><span class="prefix">$</span><input id="comp-total" name="compTotal" inputmode="decimal" autocomplete="off" placeholder="420k" aria-describedby="comp-echo"></div>
+                <div class="echo" id="comp-echo" aria-live="off"></div>
+              </div>
+            </div>
+          </details>
+          <div class="error hidden" id="form-error" role="alert"></div>
+          <button class="btn btn-primary btn-block" type="submit" id="show-gap">Show my gap</button>
+          <p class="privacy-note">Your numbers never leave this page. Nothing is stored or sent.</p>
+        </form>
+      </section>
 
-    <section id="results" class="hidden" aria-live="polite" tabindex="-1"></section>
+      <div class="results-col">
+        <div class="card empty" id="results-empty" aria-hidden="true">
+          <div class="step">Your gap</div>
+          <h2>Pick a company and enter your base</h2>
+          <p class="sub">Your gap shows up here and updates as you type. It looks like this:</p>
+          <div class="ghost">
+            <div class="ghost-num">~$40k</div>
+            <div class="ghost-bar"><span class="t"></span><span class="g"></span><span class="d"></span><span class="p"></span></div>
+            <div class="ghost-legend"><span><i class="d"></i>You</span><span><i class="p"></i>Could be</span><span><i class="g"></i>Gap</span></div>
+          </div>
+        </div>
+        <section id="results" class="hidden" aria-label="Your gap" tabindex="-1"></section>
+        <div class="sr-only" id="gap-status" role="status" aria-live="polite"></div>
+      </div>
+    </div>
 
     <section id="help" class="hidden" aria-labelledby="help-title">
-      <div class="help-grid">
-      <div class="card reveal">
-        <h2>Knowing the number is the easy part</h2>
-        <p class="sub">Most of the money is won or lost in the next three conversations.</p>
-        <ul>
-          <li><span class="num">1</span><div><b>"This is already the top of the band."</b>Recruiters say this a lot. Knowing which part still has room, and how to ask for it, decides what happens next.</div></li>
-          <li><span class="num">2</span><div><b>When and how to use a competing offer</b>Too early and it looks like a bluff. Too late and the budget is already spent.</div></li>
-          <li><span class="num">3</span><div><b>Asking without risking the offer</b>The right tone gets a yes. The wrong one gets a "we'll get back to you" that never comes.</div></li>
-        </ul>
-      </div>
-
-      <div class="card" aria-labelledby="proof-title">
-        <h2 id="proof-title">What asking well looks like</h2>
-        <p class="sub">Real before-and-after numbers people posted publicly. Not my clients, just proof that offers move.</p>
+      <div class="proof-wrap">
+        <h2 class="plain">Offers move when people ask well</h2>
+        <p class="sub">Real before and after numbers people posted publicly. Not my clients, just proof that gaps close.</p>
         <div class="proof">
-          <div class="ex"><b>Microsoft SDE II, Redmond</b>Stock $80k to $140k, sign-on $12k to $45k, after two asks with no competing offer. <span class="delta">About +$48k in year one.</span><br><a href="https://www.teamblind.com/post/microsoft-sde2-l62-offer-o7usf4ht" target="_blank" rel="noopener nofollow">Blind, Feb to Mar 2026</a></div>
-          <div class="ex"><b>Meta E4, Bay Area</b>About $275k to about $315k first-year pay after a few rounds of asking. <span class="delta">About +$40k.</span><br><a href="https://www.teamblind.com/post/meta-e4-r26d01ne" target="_blank" rel="noopener nofollow">Blind, Aug 2025</a></div>
-          <div class="ex"><b>Uber L5, San Francisco</b>Stock grant $350k to $400k by pointing to a competing offer. Base was already at the top. <span class="delta">+$50k in stock.</span><br><a href="https://primly.io/c/uber/thread/primly-human-uber-l5-swe-comp-june-2026-3" target="_blank" rel="noopener nofollow">Primly, Jun 2026</a></div>
+          <div class="ex"><b>Microsoft SDE II, Redmond</b>Stock $80k to $140k and sign-on $12k to $45k after two asks, no competing offer. <span class="delta">About +$48k in year one</span><a href="https://www.teamblind.com/post/microsoft-sde2-l62-offer-o7usf4ht" target="_blank" rel="noopener nofollow">Blind, Feb to Mar 2026</a></div>
+          <div class="ex"><b>Meta E4, Bay Area</b>About $275k to about $315k first-year pay after a few rounds of asking. <span class="delta">About +$40k</span><a href="https://www.teamblind.com/post/meta-e4-r26d01ne" target="_blank" rel="noopener nofollow">Blind, Aug 2025</a></div>
+          <div class="ex"><b>Uber L5, San Francisco</b>Stock grant $350k to $400k by pointing to a competing offer. Base was already at the top. <span class="delta">+$50k in stock</span><a href="https://primly.io/c/uber/thread/primly-human-uber-l5-swe-comp-june-2026-3" target="_blank" rel="noopener nofollow">Primly, Jun 2026</a></div>
         </div>
-      </div>
-
       </div>
 
       <div class="card cta" id="cta">
-        <div class="step">Step 2 of 2</div>
-        <h2 id="help-title">Want me to get you this number?</h2>
-        <p class="sub">I'll plan every reply with you, write each email, and tell you exactly what to say on calls. You stay anonymous and you send everything yourself.</p>
+        <h2 id="help-title">Want help closing this gap?</h2>
+        <p class="sub">Seeing the gap is the easy part. Closing it takes the right asks, in the right order, at the right time. I plan every reply with you and tell you exactly what to say. You stay anonymous and you send everything yourself.</p>
         <div class="price">
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>You pay <b><span data-fee-pct>10</span>% of the extra first-year cash</b> I help you get, capped at <b>$<span data-fee-cap>1,500</span></b>.</span></div>
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>$0 if your offer doesn't improve.</b> Nothing up front.</span></div>
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Works over email or chat. No video, no real names needed.</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>You pay <b><span data-fee-pct>10</span>% of the increase</b>, capped at <b>$<span data-fee-cap>1,500</span></b>.</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>$0 if your offer doesn't go up.</b> Nothing up front.</span></div>
         </div>
         <div class="fee-example" id="fee-example"></div>
-        <p class="hint" style="margin:-6px 0 18px">Offers usually come with a deadline. The earlier I see yours, the more moves we have.</p>
 
         <form id="help-form" novalidate>
           <div class="field">
@@ -175,18 +172,22 @@
           </div>
           <div class="field">
             <label for="h-summary">Your offer <span class="hint">filled in from your check, edit anything</span></label>
-            <textarea id="h-summary" name="summary" rows="4" placeholder="Company, level, base, stock, sign-on, and any other offers"></textarea>
+            <textarea id="h-summary" name="summary" rows="5" placeholder="Company, level, base, stock, sign-on, and any other offers"></textarea>
           </div>
           <div class="field">
             <label for="h-deadline">When do you need to decide?</label>
             <input id="h-deadline" name="deadline" autocomplete="off" placeholder="e.g. Friday, or Dec 12">
+            <div class="hint" style="margin-top:4px">The earlier I see your offer, the more moves we have.</div>
           </div>
-          <div class="field">
-            <label for="h-notes">Anything else I should know? <span class="hint">(optional)</span></label>
-            <textarea id="h-notes" name="notes" rows="3" placeholder="Other interviews, what matters most to you, questions"></textarea>
-          </div>
+          <details class="more note-more">
+            <summary>Add a note <span class="hint">(optional)</span></summary>
+            <div class="field" style="margin-top:12px">
+              <label for="h-notes" class="sr-only">Anything else I should know?</label>
+              <textarea id="h-notes" name="notes" rows="3" placeholder="Other interviews, what matters most to you, questions"></textarea>
+            </div>
+          </details>
           <div class="error hidden" id="help-error" role="alert"></div>
-          <button class="btn btn-primary btn-block" type="submit" style="margin-top:16px">Get my number</button>
+          <button class="btn btn-primary btn-block" type="submit" style="margin-top:8px">Close my gap</button>
           <p class="privacy-note">This form is the only thing on the page that sends anything. Used only to reply to you.</p>
         </form>
         <div class="success hidden" id="help-success" role="status" tabindex="-1">
@@ -195,7 +196,7 @@
           <ol>
             <li>I reply with 2 or 3 quick questions about the offer and your timeline.</li>
             <li>We agree on a target and the order of asks.</li>
-            <li>I write your first email to the recruiter. You send it.</li>
+            <li>I write your first message to the recruiter. You send it.</li>
             <li>We handle each reply together until the final offer.</li>
             <li>You pay only if the final offer is higher. If not, you owe nothing.</li>
           </ol>
@@ -208,10 +209,11 @@
       <div class="card">
         <h2 id="faq-title">Questions</h2>
         <details><summary>Where do these numbers come from?</summary><p>Public pay data from Levels.fyi level pages (US software engineers), checked against recent offer posts on Blind and Reddit with real numbers. Each company and level shows how many data points it uses and a confidence label. Ranges are typical, not guarantees, and the date is in the footer.</p></details>
+        <details><summary>How is the gap calculated?</summary><p>For each part (base, stock, sign-on) we compare your number with the typical range for your company, level, and area. The target is how far offers like yours usually move when the person asks well, capped by what people have actually won in public before and after posts. The 4-year figure counts base and bonus every year, stock as it vests, and sign-on once. It is a rough estimate.</p></details>
         <details><summary>Is this anonymous?</summary><p>Yes. The checker runs in your browser, so your offer numbers aren't sent anywhere. Nothing is stored. You never need your real name, your LinkedIn, or your employer to get help.</p></details>
         <details><summary>Who are you?</summary><p>A software engineer at a US tech company who has coached engineers on careers before. I stay anonymous so I can help freely and you can talk freely.</p></details>
-        <details><summary>Will asking for more get my offer pulled?</summary><p>It's rare at large tech companies when the ask is polite, specific, and backed by data. The email here is written that way. If you're worried, ask for help before you send anything.</p></details>
-        <details><summary>What if my offer doesn't go up?</summary><p>Then you pay nothing. The fee is <span data-fee-pct>10</span>% of the extra first-year cash, capped at $<span data-fee-cap>1,500</span>, only after you have the improved offer in writing.</p></details>
+        <details><summary>Will asking for more get my offer pulled?</summary><p>It's rare at large tech companies when the ask is polite, specific, and backed by data. If you're worried, ask for help before you send anything.</p></details>
+        <details><summary>What if my offer doesn't go up?</summary><p>Then you pay nothing. The fee is <span data-fee-pct>10</span>% of the increase in first-year cash, capped at $<span data-fee-cap>1,500</span>, only after you have the improved offer in writing. I work over email or chat, no video needed.</p></details>
         <details><summary>What counts as "first-year cash"?</summary><p>Base salary, target bonus, sign-on, and the stock that vests in year one, all for the first 12 months. It's how this page compares offers, so the fee uses the same math.</p></details>
         <details><summary>My company or level isn't listed.</summary><p>Pick the closest one for a rough read, or just send the form and tell me the details.</p></details>
       </div>
@@ -219,7 +221,7 @@
   </div>
 </main>
 
-<div class="sticky-cta" id="sticky-cta"><a class="btn btn-primary btn-block" href="#cta">Want me to get you this number?</a></div>
+<div class="sticky-cta" id="sticky-cta" aria-live="off"><div class="sc-text"><span class="sc-k">You may be leaving</span><b id="sticky-gap"></b></div><a class="btn btn-primary" id="sticky-btn" href="#cta">Close this gap</a></div>
 
 <footer>
   <div class="wrap">
@@ -229,7 +231,7 @@
 </footer>
 
 <noscript><div class="wrap"><p>This checker needs JavaScript to run in your browser.</p></div></noscript>
-<script src="assets/config.js?v=20261201b"></script>
-<script src="assets/app.js?v=20261201b"></script>
+<script src="assets/config.js?v=20261202a"></script>
+<script src="assets/app.js?v=20261202a"></script>
 </body>
 </html>

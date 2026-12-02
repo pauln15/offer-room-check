@@ -67,7 +67,7 @@
     var c = company($("company").value);
     var sel = $("level");
     var prev = sel.value;
-    if (!c) { sel.disabled = true; sel.innerHTML = '<option value="">Pick a company first</option>'; return; }
+    if (!c) { sel.disabled = true; sel.innerHTML = '<option value="">Pick company</option>'; return; }
     sel.disabled = false;
     sel.innerHTML = '<option value="mid">' + esc(c.levels.mid.label) + ' (mid level)</option><option value="senior">' + esc(c.levels.senior.label) + " (senior)</option>";
     if (prev === "mid" || prev === "senior") sel.value = prev;
@@ -206,173 +206,202 @@
     if (cur < b.p75) return { cls: "typical", txt: "Typical" };
     return { cls: "strong", txt: "Upper end" };
   }
-
-  function barHTML(cur, b) {
-    var min = Math.min(cur, b.p25) * 0.85, max = Math.max(cur, b.p90) * 1.08;
-    var pct = function (v) { return ((v - min) / (max - min) * 100).toFixed(1) + "%"; };
-    return '<div class="bar" role="img" aria-label="Your number ' + fmtK(cur) + ' compared with a typical range of ' + fmtK(b.p25) + " to " + fmtK(b.p75) + '">' +
-      '<span class="iqr" style="left:' + pct(b.p25) + ";width:calc(" + pct(b.p75) + " - " + pct(b.p25) + ')"></span>' +
-      '<span class="p90" style="left:' + pct(b.p90) + '" title="Top of typical"></span>' +
-      '<span class="you" style="left:' + pct(cur) + '"></span></div>' +
-      '<div class="bar-legend"><span>Typical ' + fmtK(b.p25) + " to " + fmtK(b.p75) + "</span><span>Top of typical " + fmtK(b.p90) + "</span></div>";
+  function signonTag(x) {
+    var so = x.so;
+    if (!so) return { cls: "na", txt: "Varies" };
+    if (so[1] === 0) return { cls: "na", txt: "Usually none" };
+    if (x.cur >= so[1]) return { cls: "strong", txt: "Upper end" };
+    if (x.cur >= so[0] && x.cur > 0) return { cls: "typical", txt: "Typical" };
+    return { cls: "below", txt: "Room to ask" };
   }
 
-  function roomTxt(lo, hi, suffix) {
-    return lo < 1000 ? "Room: up to about +" + fmtK(hi) + suffix : "Room: about +" + fmtK(lo) + " to +" + fmtK(hi) + suffix;
+  // "+$13k to +$20k". A missing low end shows as $0 so ranges always have two ends.
+  function rng(lo, hi, pre) {
+    pre = pre || "";
+    lo = lo < 1000 ? 0 : lo;
+    if (hi - lo < 1000) return pre + fmtK(hi);
+    return pre + fmtK(lo) + " to " + pre + fmtK(hi);
   }
-  var LEVER_WORD = { stock: "the stock grant", signon: "a sign-on bonus", base: "base salary", level: "the level" };
 
-  function emailText(r) {
-    var f = r.f, c = f.c, cell = r.cell, name = CFG.SITE_NAME;
-    var lvLabel = cell.label;
-    var metroName = { sf: "the Bay Area", sea: "Seattle", nyc: "New York", us: "this location" }[f.metro];
-    var asks = [];
-    if (!r.noData) {
-      r.comps.forEach(function (x) {
-        if (x.tgt.hi - x.cur >= 2000) {
-          var t = Math.round(((x.tgt.lo + x.tgt.hi) / 2) / 1000) * 1000;
-          if (x.key === "base") asks.push({ k: "base", txt: "base salary to " + fmtK(t) });
-          if (x.key === "stock" && f.stockAssumed) { asks.push({ k: "stock", txt: "the stock grant toward the upper end of the usual range for this level" }); return; }
-          if (x.key === "stock" && t < x.band.p25 * 0.9) { asks.push({ k: "stock", txt: "the stock grant closer to the usual range for this level" }); return; }
-          if (x.key === "stock") {
-            var grant = stockMode === "total" && c.vestYear1Pct < 100 ? Math.round(t / (c.vestYear1Pct / 100) / 5000) * 5000 : null;
-            asks.push({ k: "stock", txt: grant ? "the stock grant to about " + fmtK(grant) + " total" : "stock to about " + fmtK(t) + " per year" });
-          }
-          if (x.key === "signon") {
-            // Never ask for less than the low end of what recent offers here show.
-            if (!f.signon && x.so && x.so[0] > t) t = Math.round(x.so[0] / 1000) * 1000;
-            asks.push({ k: "signon", txt: (f.signon ? "the sign-on bonus to " : "a sign-on bonus of ") + fmtK(t) });
-          }
-        }
-      });
-      var order = c.levers;
-      asks.sort(function (a, b) { return order.indexOf(a.k) - order.indexOf(b.k); });
-      asks = asks.slice(0, 2);
+  // One range bar: typical band, the gap (solid = likely, light = stretch), "you" dot, "could be" pin.
+  function barHTML(key, cur, band, tgt) {
+    var hasGap = tgt.hi - cur >= 1000;
+    var vals = [cur, band.p25, band.p75, tgt.hi];
+    var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals);
+    var pad = (mx - mn) * 0.12 || mx * 0.05 || 1000;
+    mn = Math.max(0, mn - pad); mx = mx + pad;
+    var p = function (v) { return Math.max(0, Math.min(100, (v - mn) / (mx - mn) * 100)); };
+    var f = function (n) { return n.toFixed(2) + "%"; };
+    var label = "Your " + key + " is " + fmtK(cur) + ", typical is " + fmtK(band.p25) + " to " + fmtK(band.p75) + (hasGap ? ", and you could reach about " + fmtK(tgt.lo) + " to " + fmtK(tgt.hi) : "");
+    var h = '<div class="track" role="img" aria-label="' + esc(label) + '">';
+    h += '<span class="typ" data-anim="' + key + '-typ" style="left:' + f(p(band.p25)) + ";width:" + f(p(band.p75) - p(band.p25)) + '"></span>';
+    if (hasGap) {
+      var lo = Math.max(cur, tgt.lo);
+      h += '<span class="seg-lo" data-anim="' + key + '-lo" data-grow="1" style="left:' + f(p(cur)) + ";width:" + f(p(lo) - p(cur)) + '"></span>';
+      h += '<span class="seg-hi" data-anim="' + key + '-hi" data-grow="1" style="left:' + f(p(lo)) + ";width:" + f(p(tgt.hi) - p(lo)) + '"></span>';
+      h += '<span class="pin" data-anim="' + key + '-pin" style="left:' + f(p(tgt.hi)) + '"></span>';
     }
-    var lines = [];
-    lines.push("Subject: " + c.name + " offer: a couple of questions before I sign");
-    lines.push("");
-    lines.push("Hi [Recruiter's name],");
-    lines.push("");
-    lines.push("Thank you again for the " + lvLabel + " offer. I'm excited about the team and the work, and I'd really like to make this happen.");
-    lines.push("");
-    if (r.hasComp) {
-      lines.push("I want to be upfront: I also have an offer" + (f.compCompany ? " from " + f.compCompany : "") + " at about " + fmtK(f.compTotal) + " in first-year pay. " + c.name + " is my first choice, so I wanted to come to you before deciding.");
-      lines.push("");
-    }
-    if (c.neg === "none") {
-      lines.push("I understand pay is set by level at " + c.name + ". Could you share how the level was decided, and whether my experience could support the next level up? I'm happy to share more about the scope of my recent work.");
-    } else if (asks.length) {
-      lines.push("Looking at recent data for " + lvLabel + " engineers in " + metroName + ", my offer comes in below what I'm seeing. Would you be able to bring " + asks.map(function (a) { return a.txt; }).join(" and ") + "?");
-      lines.push("");
-      lines.push("If we can get close to that, it would make this an easy yes for me.");
-    } else {
-      lines.push("The package looks strong. Before I sign, is there any flexibility on a sign-on bonus to help with the move and anything I leave behind at my current job?");
-    }
-    lines.push("");
-    lines.push("Thanks so much for your help with this.");
-    lines.push("");
-    lines.push("Best,");
-    lines.push("[Your first name]");
-    return lines.join("\n");
+    h += '<span class="dot" data-anim="' + key + '-dot" style="left:' + f(p(cur)) + '"></span></div>';
+    return h;
   }
+
+  function valsHTML(cur, tgt) {
+    var hasGap = tgt.hi - cur >= 1000;
+    var could = hasGap ? rng(Math.max(cur, tgt.lo), tgt.hi) : fmtK(cur);
+    var h = '<div class="vals"><div><span class="k"><i class="d"></i>You</span><b>' + fmtK(cur) + '</b></div>';
+    h += '<div class="r"><span class="k"><i class="p"></i>Could be</span><b>' + could + "</b></div></div>";
+    h += '<div class="foot">' + (hasGap ? '<span class="chip">Gap ' + rng(tgt.lo - cur, tgt.hi - cur, "+") + "</span>" : '<span class="chip none">No gap: at or above typical</span>');
+    return h;
+  }
+
+  // Rough 4-year gap: base and bonus every year, stock as it vests, sign-on once.
+  function fourYear(r) {
+    var f = r.f, c = f.c, lo = 0, hi = 0;
+    r.comps.forEach(function (x) {
+      var dl = Math.max(0, x.tgt.lo - x.cur), dh = Math.max(0, x.tgt.hi - x.cur), k = 1;
+      if (x.key === "base") k = 4 * (1 + f.bonusPct / 100);
+      else if (x.key === "stock") k = c.vestYear1Pct < 100 ? Math.min(4, 100 / c.vestYear1Pct) : 4;
+      lo += dl * k; hi += dh * k;
+    });
+    return { lo: lo, hi: hi };
+  }
+
+  var prevPos = {}, prevNum = null;
+  var reduceMotion = function () { return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches; };
+  function morph(root) {
+    var els = root.querySelectorAll("[data-anim]"), next = {}, run = [];
+    els.forEach(function (el) {
+      var k = el.getAttribute("data-anim"), to = { l: el.style.left, w: el.style.width };
+      next[k] = to;
+      if (reduceMotion()) return;
+      var old = prevPos[k];
+      if (old) { el.style.left = old.l; el.style.width = old.w; run.push([el, to]); }
+      else if (el.hasAttribute("data-grow")) { el.style.width = "0%"; run.push([el, to]); }
+    });
+    void root.offsetWidth;
+    run.forEach(function (a) { a[0].style.left = a[1].l; if (a[1].w) a[0].style.width = a[1].w; });
+    prevPos = next;
+  }
+  function tween(el, from, to) {
+    var fmtN = function (v) { return "~" + fmtK(v); };
+    if (reduceMotion() || from == null || from === to) { el.textContent = fmtN(to); return; }
+    var t0 = null;
+    (function step(ts) {
+      if (!el.isConnected) return;
+      if (t0 === null) t0 = ts;
+      var k = Math.min(1, (ts - t0) / 320), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmtN(Math.round((from + (to - from) * e) / 1000) * 1000);
+      if (k < 1) requestAnimationFrame(step);
+    })(performance.now());
+  }
+
+  var WARN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>';
 
   function render(r) {
     var f = r.f, c = f.c, cell = r.cell;
     var gainLo = r.lowY1 - r.offerY1, gainHi = r.highY1 - r.offerY1;
     var conf = cell.confidence || "low";
     var confTxt = { high: "High confidence", medium: "Medium confidence", low: "Low confidence" }[conf];
-    var html = "";
-    // 1. Headline
-    html += '<div class="card headline">';
-    html += '<div class="step">Your result</div>';
-    if (c.neg === "none") {
-      html += '<h2>' + esc(c.name) + " uses fixed pay per level</h2>";
-      html += '<p class="big">Room: <span class="accent">mostly the level</span></p>';
-      html += '<p class="sub">' + esc(c.tip) + "</p>";
-    } else if (gainHi < 1000) {
-      html += "<h2>Your offer is already strong</h2>";
-      html += '<p class="big">Room: <span class="accent">small</span></p>';
-      html += '<p class="sub">Each part is at or above the typical range. A sign-on is usually still worth one polite ask.</p>';
+    var four = r.comps.length ? fourYear(r) : { lo: 0, hi: 0 };
+    var mid = Math.max(1000, Math.round(((gainLo + gainHi) / 2) / 1000) * 1000);
+    var state = c.neg === "none" ? "fixed" : gainHi < 1000 ? "strong" : "gap";
+    var html = '<div class="card gap-hero ' + state + '" id="gap-hero">';
+    html += '<div class="step">Your gap</div>';
+    if (state === "fixed") {
+      html += "<h2>" + esc(c.name) + " pays by level</h2>";
+      html += '<p class="gap-word">The gap is mostly <span>the level</span></p>';
+      html += '<p class="gap-sub">' + esc(c.tip) + "</p>";
+    } else if (state === "strong") {
+      html += "<h2>Your offer looks strong</h2>";
+      html += '<p class="gap-word">Little left <span>to gain</span></p>';
+      html += '<p class="gap-sub">Every part is at or above the typical range. A sign-on is still usually worth one polite ask.</p>';
     } else {
-      html += "<h2>Realistic room in year one</h2>";
-      html += '<p class="big"><span class="accent">' + (gainLo < 1000 ? "Up to +" + fmtK(gainHi) : "+" + fmtK(gainLo) + " to +" + fmtK(gainHi)) + "</span></p>";
-      html += '<p class="sub">A realistic gain from asking well' + (r.hasComp ? ", using your competing offer" : "") + ". Based on typical ranges and how much offers usually move. Not a guarantee.</p>";
+      html += "<h2>You may be leaving about</h2>";
+      html += '<p class="gap-num" id="gap-num">~' + fmtK(mid) + "</p>";
+      html += '<p class="gap-sub"><b>on the table in year one.</b> Realistic range: ' + rng(gainLo, gainHi) + (r.hasComp ? ", using your other offer" : "") + ". An estimate, not a promise.</p>";
     }
-    html += '<div class="compare"><div class="stat"><div class="k">Your first year now</div><div class="v">' + fmtK(r.offerY1) + '</div></div><div class="stat"><div class="k">Realistic target</div><div class="v">' + (r.highY1 - r.lowY1 < 1000 ? fmtK(r.highY1) : fmtK(r.lowY1) + " to " + fmtK(r.highY1)) + "</div></div></div>";
+    html += '<div class="trio3"><div class="stat"><div class="k">Your first year</div><div class="v">' + fmtK(r.offerY1) + '</div></div>';
+    if (state !== "fixed") html += '<div class="stat good"><div class="k">Could be</div><div class="v">' + (gainHi < 1000 ? fmtK(r.offerY1) : rng(r.lowY1, r.highY1)) + "</div></div>";
+    if (state === "gap") html += '<div class="stat good wide"><div class="k">Over 4 years</div><div class="v">' + rng(four.lo, four.hi, "+") + '</div><div class="fine">Rough estimate. Details in the questions below.</div></div>';
+    html += "</div>";
     var meta = [];
     if (cell.available) meta.push(cell.n + " data points");
     meta.push(r.metroUsed ? "adjusted for this area" : "US-wide numbers");
-    html += '<p style="margin:14px 0 0;display:flex;gap:8px;flex-wrap:wrap"><span class="pill ' + (cell.available ? conf : "low") + '">' + (cell.available ? confTxt : "Not enough data") + '</span><span class="pill">' + esc(c.name) + " " + esc(cell.label) + '</span><span class="pill">' + meta.join(" · ") + "</span></p>";
-    if (r.wellBelow) html += '<div class="tip warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><div><b>Double-check the level.</b> Your first year (' + fmtK(r.offerY1) + ') is well below most ' + esc(c.name) + " " + esc(cell.label) + " offers (" + fmtK(r.T.p25) + " and up), and the parts marked \"Below typical\" below show where. That can be a lowball, or the offer may really be for a lower level. Worth a careful conversation, not just a bigger ask.</div></div>";
+    html += '<p class="pills"><span class="pill ' + (cell.available ? conf : "low") + '">' + (cell.available ? confTxt : "Not enough data") + '</span><span class="pill">' + esc(c.name) + " " + esc(cell.label) + '</span><span class="pill">' + meta.join(" · ") + "</span></p>";
+    if (r.wellBelow) html += '<div class="tip warn">' + WARN_ICON + '<div><b>Double-check the level.</b> Your first year (' + fmtK(r.offerY1) + ') is well below most ' + esc(c.name) + " " + esc(cell.label) + " offers (" + fmtK(r.T.p25) + " and up), and the parts marked \"Below typical\" show where. That can be a lowball, or the offer may really be for a lower level.</div></div>";
+    html += '<a class="btn btn-primary btn-block hero-cta" href="#cta">Want help closing this gap?</a>';
+    html += '<p class="fine center">You pay ' + (CFG.FEE_PERCENT || 10) + "% of the increase, capped at $" + (CFG.FEE_CAP || 1500).toLocaleString("en-US") + ". $0 if your offer doesn't go up.</p>";
     html += "</div>";
 
-    // 2. Components
-    html += '<div class="results-grid">';
-    html += '<div class="card parts-card"><h2>Where each part stands</h2><p class="sub">The pink bar is the typical range. The dot is you.</p>';
+    // Gap by part
+    html += '<div class="card parts-card"><h2>Your gap, part by part</h2>';
+    if (!r.noData) html += '<ul class="legend"><li><i class="d"></i>You</li><li><i class="p"></i>Could be</li><li><i class="g"></i>The gap</li><li><i class="t"></i>Typical range</li></ul>';
     if (r.noData) {
       html += "<p>There isn't enough public data for " + esc(c.name) + " " + esc(cell.label) + " to show ranges safely, so this result only uses the company's known pay rules.</p>";
     } else {
       r.comps.forEach(function (x) {
         if (x.key === "signon") {
-          var so = x.so;
-          var tag = !so ? { cls: "na", txt: "Varies" } : (so[1] === 0 ? { cls: "na", txt: "Usually none" } : x.cur >= so[1] ? { cls: "strong", txt: "Upper end" } : x.cur >= so[0] && x.cur > 0 ? { cls: "typical", txt: "Typical" } : { cls: "below", txt: "Room to ask" });
-          html += '<div class="comp"><div class="comp-head"><h3>Sign-on bonus</h3><span class="tag ' + tag.cls + '">' + tag.txt + "</span></div>";
-          if (so && so[1] > 0) html += "<p>Recent offers here show about <b>" + fmtK(so[0]) + " to " + fmtK(so[1]) + "</b> in year one" + (c.signon.stretch ? ", and up to about " + fmtK(c.signon.stretch) + " with a competing offer" : "") + ". " + (x.cur ? "You have " + fmtK(x.cur) + "." : "Your offer doesn't list one yet.") + "</p>";
-          else if (so) html += "<p>" + esc(c.name) + " doesn't usually include one. It's still fair to ask if you're leaving a bonus or unvested stock behind.</p>";
-          else html += "<p>Not enough public data on sign-ons here. Asking is normal, especially if you're leaving stock or a bonus behind.</p>";
-          var add = x.tgt.hi - x.cur;
-          if (add >= 1000) html += '<p class="room">' + roomTxt(x.tgt.lo - x.cur, add, "") + "</p>";
-          html += '<p class="hint">Estimate from offer posts. ' + ({ high: "High", medium: "Medium", low: "Low" }[c.signon.confidence]) + " confidence.</p></div>";
+          var so = x.so, tag = signonTag(x);
+          html += '<div class="comp" data-k="signon"><div class="comp-head"><h3>Sign-on bonus</h3><span class="tag ' + tag.cls + '">' + tag.txt + "</span></div>";
+          if (so && so[1] > 0) {
+            html += barHTML("signon", x.cur, { p25: so[0], p75: so[1] }, x.tgt) + valsHTML(x.cur, x.tgt);
+            html += '<span class="cap-in">Typical ' + fmtK(so[0]) + " to " + fmtK(so[1]) + "</span></div>";
+            html += '<p class="cap">Recent offers here show ' + fmtK(so[0]) + " to " + fmtK(so[1]) + " in year one" + (c.signon.stretch ? ", up to about " + fmtK(c.signon.stretch) + " with a competing offer" : "") + ". Estimate from offer posts, " + ({ high: "high", medium: "medium", low: "low" }[c.signon.confidence]) + " confidence.</p>";
+          } else if (so) {
+            html += "<p class=\"cap\">" + esc(c.name) + " doesn't usually include one. It's still fair to ask if you're leaving a bonus or unvested stock behind.</p>";
+          } else {
+            html += '<p class="cap">Not enough public data on sign-ons here. Asking is normal, especially if you\'re leaving stock or a bonus behind.</p>';
+          }
+          html += "</div>";
           return;
         }
         var p = x.key === "stock" && f.stockAssumed ? { cls: "na", txt: "Not entered" } : position(x.cur, x.band);
-        html += '<div class="comp"><div class="comp-head"><h3>' + x.name + '</h3><span class="tag ' + p.cls + '">' + p.txt + "</span></div>";
-        if (x.key === "stock" && f.stockAssumed) html += '<p class="hint">You left stock blank, so this assumes a typical grant (about ' + fmtK(x.cur) + ' in year one). <a href="#stock" class="fix-stock">Add your number</a> for a sharper read.</p>';
-        html += barHTML(x.cur, x.band);
-        var addLo = x.tgt.lo - x.cur, addHi = x.tgt.hi - x.cur;
-        if (addHi >= 1000) html += '<p class="room">' + roomTxt(addLo, addHi, x.key === "stock" ? " in year one" : " a year") + "</p>";
-        else html += '<p class="room">Already at or above the typical range</p>';
+        html += '<div class="comp" data-k="' + x.key + '"><div class="comp-head"><h3>' + x.name + '</h3><span class="tag ' + p.cls + '">' + p.txt + "</span></div>";
+        html += barHTML(x.key, x.cur, x.band, x.tgt) + valsHTML(x.cur, x.tgt);
+        html += '<span class="cap-in">Typical ' + fmtK(x.band.p25) + " to " + fmtK(x.band.p75) + "</span></div>";
+        if (x.key === "stock" && f.stockAssumed) html += '<p class="cap">You left stock blank, so this assumes a typical grant (about ' + fmtK(x.cur) + ' in year one). <a href="#stock" class="fix-stock">Add your number</a> for a sharper read.</p>';
         html += "</div>";
       });
-      html += '<div class="comp"><div class="comp-head"><h3>Level</h3><span class="tag na">Biggest lever</span></div><p>Moving up one level is usually worth more than every other ask combined. If your experience fits the next level, ask how they decided yours before you push on numbers.</p></div>';
     }
-    html += '<div class="tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg><div><b>Push here first:</b> ' + esc(c.tip) + "</div></div>";
+    if (state !== "fixed") html += '<div class="tip">' + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg><div><b>Where the room is:</b> ' + esc(c.tip) + "</div></div>";
     html += "</div>";
-
-    // 3. Email
-    html += '<div class="card email-card"><h2>Your starter email</h2><p class="sub">Polite, specific, and ready to edit. Email works better than a call for the first ask.</p>';
-    html += '<div class="email-box" id="email-text">' + esc(emailText(r)) + "</div>";
-    html += '<div class="email-actions"><button class="btn btn-ghost btn-small" type="button" id="copy-email">Copy email</button><span class="copied hidden" id="copied" role="status">Copied</span></div>';
-    html += '<p class="hint" style="margin-top:12px">Before you send: fill in the names, check the numbers, and only mention offers you really have.</p>';
-    html += "</div></div>";
 
     var el = $("results");
     el.innerHTML = html;
-    if (window.__orcObserveEmail) window.__orcObserveEmail();
-    el.classList.remove("hidden");
+    el.classList.remove("hidden", "stale");
+    $("results-empty").classList.add("hidden");
     $("help").classList.remove("hidden");
-    var tc = $("top-cta"); tc.textContent = "Get help"; tc.setAttribute("href", "#cta");
+    morph(el);
+    var numEl = $("gap-num");
+    if (numEl) tween(numEl, prevNum, mid);
+    prevNum = state === "gap" ? mid : null;
+
+    // Header pill and mobile sticky bar show the live number.
+    var tc = $("top-cta");
+    if (state === "gap") { tc.textContent = "~" + fmtK(mid) + " gap"; tc.setAttribute("href", "#results"); tc.classList.add("has-gap"); }
+    else { tc.textContent = "Get help"; tc.setAttribute("href", "#cta"); tc.classList.remove("has-gap"); }
+    $("sticky-gap").textContent = state === "gap" ? "~" + fmtK(mid) + " in year one" : "more room";
+    document.body.classList.add("has-sticky");
+    updateSticky();
+    clearTimeout(statusT);
+    statusT = setTimeout(function () {
+      $("gap-status").textContent = state === "gap" ? "Estimated gap about " + fmtK(mid) + " in year one, range " + rng(gainLo, gainHi) + "." : $("gap-hero").querySelector("h2").textContent + ".";
+    }, 900);
 
     // Fee example tied to their own numbers
     var feePct = (CFG.FEE_PERCENT || 10) / 100, cap = CFG.FEE_CAP || 1500;
-    var ex = Math.round((gainLo >= 1000 ? gainLo : (gainHi >= 1000 ? gainHi : 0)) / 1000) * 1000;
+    var ex = state === "gap" ? mid : 0;
     $("fee-example").innerHTML = ex
       ? "Example with your numbers: if we get you <b>+" + fmtK(ex) + "</b>, my fee is <b>" + fmt(Math.min(cap, ex * feePct)) + "</b> and you keep <b>" + fmt(ex - Math.min(cap, ex * feePct)) + "</b>. If nothing changes, you pay $0."
       : "Even when an offer is strong, a sign-on or level ask often adds a few thousand. If nothing changes, you pay $0.";
 
-    $("copy-email").addEventListener("click", function () {
-      var t = $("email-text").textContent;
-      var done = function () { $("copied").classList.remove("hidden"); setTimeout(function () { $("copied").classList.add("hidden"); }, 2000); track("copy-email"); };
-      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(done, fallback); else fallback();
-      function fallback() { var ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) {} document.body.removeChild(ta); }
-    });
     last = r;
     var sm = $("h-summary");
     if (!sm.dataset.edited) sm.value = summaryText(r);
-    var fx = document.querySelector(".fix-stock");
+    var fx = el.querySelector(".fix-stock");
     if (fx) fx.addEventListener("click", function (e) { e.preventDefault(); $("stock").focus(); $("stock").scrollIntoView({ block: "center" }); });
   }
+  var statusT;
 
   function summaryText(r) {
     if (!r) return "";
@@ -383,10 +412,16 @@
     var lines = [
       f.c.name + " " + r.cell.label + ", " + { sf: "Bay Area", sea: "Seattle area", nyc: "NYC area", us: "other US or remote" }[f.metro],
       "Base " + fmtK(f.base) + ", bonus " + f.bonusPct + "%, " + stock + ", sign-on " + (f.signon ? fmtK(f.signon) : "none"),
-      "First year now about " + fmtK(r.offerY1) + "; checker target " + fmtK(r.lowY1) + " to " + fmtK(r.highY1)
+      "First year now about " + fmtK(r.offerY1) + "; estimated gap " + rng(r.lowY1 - r.offerY1, r.highY1 - r.offerY1)
     ];
     lines.push(f.compTotal ? "Other offer: " + (f.compCompany || "unnamed") + " at about " + fmtK(f.compTotal) + " first year" : "Other offers: none listed");
     return lines.join("\n");
+  }
+
+  var isNarrow = function () { return window.innerWidth < 960; };
+  function toGap() {
+    var h = $("gap-hero") || $("results");
+    h.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" });
   }
 
   function onSubmit(e) {
@@ -395,12 +430,22 @@
     var err = $("form-error");
     if (f.errors) { err.textContent = f.errors.join(" "); err.classList.remove("hidden"); return; }
     err.classList.add("hidden");
-    var r = compute(f);
-    render(r);
+    render(compute(f));
     track("result");
+    if (isNarrow()) toGap();
+  }
+
+  // Live updates: results follow the inputs, no button needed.
+  var liveT, shown = false;
+  function schedule() { clearTimeout(liveT); liveT = setTimeout(live, 140); }
+  function live() {
     var res = $("results");
-    res.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
-    res.focus({ preventScroll: true });
+    if (!$("company").value || !$("base").value.trim()) { if (shown) res.classList.add("stale"); return; }
+    var f = readForm();
+    if (f.errors) { if (shown) res.classList.add("stale"); return; }
+    $("form-error").classList.add("hidden");
+    render(compute(f));
+    if (!shown) { shown = true; track("result"); }
   }
 
   function onHelp(e) {
@@ -424,7 +469,7 @@
       fetch(CFG.FORM_ACTION_URL, { method: "POST", mode: "no-cors", body: body })
         .then(function () { showSuccess(); track("help-request"); })
         .catch(function () {
-          btn.disabled = false; btn.textContent = "Get my number";
+          btn.disabled = false; btn.textContent = "Close my gap";
           if (CFG.REQUEST_FORM_URL) {
             err.innerHTML = 'That didn\'t send. Check your connection and try again, or <a href="' + esc(prefillLink(payload)) + '" target="_blank" rel="noopener">open the form directly</a>.';
           } else err.textContent = "That didn't send. Check your connection and try again.";
@@ -454,14 +499,16 @@
 
   function example() {
     $("company").value = "meta"; fillLevels();
-    $("level").value = "senior"; $("bonus").value = 15;
+    $("level").value = "senior"; $("bonus").value = 15; setBonus(company("meta"), "senior");
     $("metro").value = "sf";
     $("base").value = "205k"; $("signon").value = "0"; $("stock").value = "560k";
     setStockMode("total");
     ["base", "signon"].forEach(function (k) { echo(k, k + "-echo"); });
     $("stock-echo").textContent = stockEcho();
     track("example");
-    $("offer-form").requestSubmit ? $("offer-form").requestSubmit() : $("offer-form").dispatchEvent(new Event("submit", { cancelable: true }));
+    $("form-error").classList.add("hidden");
+    live();
+    if (isNarrow()) toGap();
   }
 
   function setStockMode(mode) {
@@ -471,27 +518,29 @@
     $("stock-echo").textContent = stockEcho();
   }
 
+  var stickyRaf = 0;
+  function updateSticky() {
+    var sticky = $("sticky-cta"), res = $("results");
+    var hero = document.getElementById("gap-hero");
+    if (!hero || res.classList.contains("hidden") || window.innerWidth >= 768) { sticky.classList.remove("show"); return; }
+    var vh = window.innerHeight, hr = hero.getBoundingClientRect(), cr = $("cta").getBoundingClientRect();
+    var heroVisible = hr.top < vh * 0.55 && hr.bottom > 90;
+    var ctaVisible = cr.top < vh - 60 && cr.bottom > 90;
+    var typing = /INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || "");
+    var done = !$("help-success").classList.contains("hidden");
+    var btn = $("sticky-btn");
+    var above = hr.top >= vh * 0.55; // the gap is below the fold: send them to it
+    btn.textContent = above ? "See my gap" : "Close this gap";
+    btn.setAttribute("href", above ? "#results" : "#cta");
+    $("sticky-cta").querySelector(".sc-k").textContent = above ? "Your gap so far" : "You may be leaving";
+    sticky.classList.toggle("show", !heroVisible && !ctaVisible && !typing && !done);
+  }
   function stickyCTA() {
-    var sticky = $("sticky-cta"), results = $("results");
-    if (!("IntersectionObserver" in window)) return;
-    var seenResults = false, blockers = new Set(), typing = false;
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (e.target === results) { if (e.isIntersecting) seenResults = true; return; }
-        if (e.isIntersecting) blockers.add(e.target); else blockers.delete(e.target);
-      });
-      update();
-    }, { rootMargin: "0px 0px -60px 0px" });
-    io.observe(results); io.observe($("cta")); io.observe($("help-form"));
-    // The email card is created on each render; observe it then.
-    window.__orcObserveEmail = function () { var em = document.querySelector("#results .email-card"); if (em) io.observe(em); };
-    document.addEventListener("focusin", function (e) { if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) { typing = true; update(); } });
-    document.addEventListener("focusout", function () { typing = false; setTimeout(update, 50); });
-    function update() {
-      var on = seenResults && blockers.size === 0 && !typing && !results.classList.contains("hidden") && $("help-success").classList.contains("hidden");
-      document.body.classList.toggle("has-sticky", !results.classList.contains("hidden"));
-      sticky.classList.toggle("show", on);
-    }
+    var tick = function () { if (!stickyRaf) stickyRaf = requestAnimationFrame(function () { stickyRaf = 0; updateSticky(); }); };
+    window.addEventListener("scroll", tick, { passive: true });
+    window.addEventListener("resize", tick);
+    document.addEventListener("focusin", tick);
+    document.addEventListener("focusout", function () { setTimeout(tick, 60); });
   }
 
   function init(data) {
@@ -502,12 +551,15 @@
     var d = new Date(DATA.generated + "T12:00:00");
     if (!isNaN(d)) $("data-date").textContent = d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
     fillCompanies();
-    $("company").addEventListener("change", fillLevels);
-    $("level").addEventListener("change", function () { var c = company($("company").value); if (c) setBonus(c, $("level").value); $("stock-echo").textContent = stockEcho(); });
-    ["base", "signon"].forEach(function (k) { $(k).addEventListener("input", function () { echo(k, k + "-echo"); }); });
-    $("comp-total").addEventListener("input", function () { echo("comp-total", "comp-echo"); });
-    $("stock").addEventListener("input", function () { $("stock-echo").textContent = stockEcho(); });
-    document.querySelectorAll(".seg button").forEach(function (b) { b.addEventListener("click", function () { setStockMode(b.getAttribute("data-stock")); }); });
+    $("company").addEventListener("change", function () { fillLevels(); schedule(); });
+    $("level").addEventListener("change", function () { var c = company($("company").value); if (c) setBonus(c, $("level").value); $("stock-echo").textContent = stockEcho(); schedule(); });
+    $("metro").addEventListener("change", schedule);
+    ["base", "signon"].forEach(function (k) { $(k).addEventListener("input", function () { echo(k, k + "-echo"); schedule(); }); });
+    $("comp-total").addEventListener("input", function () { echo("comp-total", "comp-echo"); schedule(); });
+    $("comp-company").addEventListener("input", schedule);
+    $("bonus").addEventListener("input", schedule);
+    $("stock").addEventListener("input", function () { $("stock-echo").textContent = stockEcho(); schedule(); });
+    document.querySelectorAll(".seg button").forEach(function (b) { b.addEventListener("click", function () { setStockMode(b.getAttribute("data-stock")); schedule(); }); });
     $("offer-form").addEventListener("submit", onSubmit);
     $("help-form").addEventListener("submit", onHelp);
     $("h-summary").addEventListener("input", function () { this.dataset.edited = "1"; });
@@ -515,7 +567,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261201b", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202a", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {
