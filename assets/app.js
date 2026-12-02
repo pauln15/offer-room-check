@@ -229,6 +229,18 @@
   }
 
   // One range bar: typical band, one solid green gap from the "you" dot to the "could be" pin.
+  var ARROW = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  // One reusable ask: a big button (action + outcome), a risk-reversal line, and the deadline reason.
+  function ctaBlock(state, mid, where) {
+    var label = state === "gap" ? "Get help closing my ~" + fmtK(mid) + " gap" : state === "strong" ? "Get help asking for more" : "Get help with my offer";
+    var pct = CFG.FEE_PERCENT || 10, cap = (CFG.FEE_CAP || 1500).toLocaleString("en-US");
+    var h = '<div class="cta-block cta-' + where + '">';
+    h += '<a class="btn btn-primary btn-block btn-cta ' + (where === "hero" ? "hero-cta" : "repeat-cta") + '" href="#cta" role="button"><span>' + label + "</span>" + ARROW + "</a>";
+    h += '<ul class="cta-notes hero-why"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pay only if your offer improves:</b> ' + pct + "% of the increase, capped at $" + cap + ". $0 if it doesn't go up.</span></li>";
+    h += '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Most offers come with a deadline. Ask before you reply to the recruiter.</span></li></ul></div>';
+    return h;
+  }
+
   function barHTML(key, cur, band, tgt) {
     var hasGap = tgt.hi - cur >= 1000;
     var vals = [cur, band.p25, band.p75, tgt.hi];
@@ -323,8 +335,7 @@
       html += '<p class="gap-num" id="gap-num">~' + fmtK(mid) + "</p>";
       html += '<p class="gap-sub"><b>on the table in year one.</b> Realistic range: ' + rng(gainLo, gainHi) + (r.hasComp ? ", using your other offer" : "") + ". An estimate, not a promise.</p>";
     }
-    html += '<a class="btn btn-primary btn-block hero-cta" href="#cta">Want help closing this gap?</a>';
-    html += '<p class="fine center hero-why">Most offers come with a deadline. Ask before you reply to the recruiter. ' + "You pay " + (CFG.FEE_PERCENT || 10) + "% of the increase, capped at $" + (CFG.FEE_CAP || 1500).toLocaleString("en-US") + ". $0 if it doesn't go up.</p>";
+    html += ctaBlock(state, mid, "hero");
     html += '<div class="trio3"><div class="stat"><div class="k">Your first year</div><div class="v">' + fmtK(r.offerY1) + '</div></div>';
     if (state !== "fixed") html += '<div class="stat good"><div class="k">Could be</div><div class="v">' + (gainHi < 1000 ? fmtK(r.offerY1) : rng(r.lowY1, r.highY1)) + "</div></div>";
     if (state === "gap") html += '<div class="stat good wide"><div class="k">Over 4 years</div><div class="v">' + rng(four.lo, four.hi, "+") + '</div><div class="fine">Rough estimate. Details in the questions below.</div></div>';
@@ -338,7 +349,7 @@
 
     // Gap by part
     html += '<div class="card parts-card"><h2>Your gap, part by part</h2>';
-    if (!r.noData) html += '<ul class="legend"><li><i class="d"></i>You</li><li><i class="p"></i>Could be</li><li><i class="g"></i>The gap</li><li><i class="t"></i>Typical range</li></ul>';
+    if (!r.noData) html += '<ul class="legend"><li><i class="d"></i>You</li><li><i class="p"></i>Could be</li><li><i class="g"></i>Striped = your gap</li><li><i class="t"></i>Typical range</li></ul>';
     if (r.noData) {
       html += "<p>There isn't enough public data for " + esc(c.name) + " " + esc(cell.label) + " to show ranges safely, so this result only uses the company's known pay rules.</p>";
     } else {
@@ -367,6 +378,7 @@
       });
     }
     if (state !== "fixed") html += '<div class="tip">' + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg><div><b>Where the room is:</b> ' + esc(c.tip) + "</div></div>";
+    html += ctaBlock(state, mid, "lower");
     html += "</div>";
 
     var el = $("results");
@@ -453,7 +465,7 @@
   }
 
   // Hot visitors (already mid-negotiation) can jump straight to the form, no check needed.
-  function skipToHelp(e) {
+  function openHelp(e) {
     e.preventDefault();
     $("help").classList.remove("hidden");
     var fx = $("fee-example");
@@ -464,7 +476,7 @@
     if (!last) document.querySelector("label[for=h-summary] .hint").textContent = "company, level and the numbers you have";
     var cta = $("cta");
     cta.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
-    setTimeout(function () { $("h-email").focus({ preventScroll: true }); }, 400);
+    setTimeout(function () { $("h-email").focus({ preventScroll: true }); }, 450);
   }
   function onHelp(e) {
     e.preventDefault();
@@ -548,7 +560,7 @@
     var done = !$("help-success").classList.contains("hidden");
     var btn = $("sticky-btn");
     var above = hr.top >= vh * 0.55; // the gap is below the fold: send them to it
-    btn.textContent = above ? "See my gap" : "Close this gap";
+    btn.textContent = above ? "See my gap" : "Get help";
     btn.setAttribute("href", above ? "#results" : "#cta");
     $("sticky-cta").querySelector(".sc-k").textContent = above ? "Your gap so far" : "You may be leaving";
     sticky.classList.toggle("show", !heroVisible && !ctaVisible && !typing && !done);
@@ -585,11 +597,14 @@
     $("help-form").addEventListener("submit", onHelp);
     $("h-summary").addEventListener("input", function () { this.dataset.edited = "1"; });
     $("try-example").addEventListener("click", example);
-    $("skip-help").addEventListener("click", skipToHelp);
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href="#cta"]');
+      if (a) openHelp(e);
+    });
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202d", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202e", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

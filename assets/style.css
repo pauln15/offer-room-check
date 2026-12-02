@@ -37,7 +37,7 @@ h1{text-wrap:balance;font-size:32px;line-height:1.12;letter-spacing:-.025em;marg
 .lede{font-size:17px;color:var(--ink-2);margin:0 0 16px;max-width:60ch}
 .hero-skip{font-size:14.5px;color:var(--ink-2);margin:12px 0 4px}
 .hero-skip a{color:var(--coral);font-weight:700;text-underline-offset:3px}
-.hero-why{margin:8px 0 14px}
+
 .trust{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 4px;padding:0;list-style:none;color:var(--ink-2);font-size:14px}
 .trust li{display:flex;align-items:center;gap:6px;white-space:nowrap}
 .trust svg{width:16px;height:16px;flex:none;color:var(--gain)}
@@ -114,7 +114,19 @@ details.more[open] summary::after{content:"\2212"}
 .pills{margin:14px 0 0;display:flex;gap:6px;flex-wrap:wrap}
 .pill{display:inline-flex;align-items:center;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg-2);color:var(--ink-2)}
 .pill.high{background:var(--gain-soft);color:#075C42}.pill.medium{background:#FFF4E0;color:#7A4200}.pill.low{background:#FDECEC;color:#8F1F1F}
-.hero-cta{margin-top:18px}
+.cta-block{margin-top:18px}
+.cta-block.cta-lower{margin:20px 0 4px;padding-top:18px;border-top:1px solid var(--line)}
+.btn-cta{min-height:58px;font-size:18px;line-height:1.2;padding:14px 20px;text-align:center;box-shadow:0 8px 20px rgba(200,40,74,.38),inset 0 -2px 0 rgba(0,0,0,.14)}
+.btn-cta:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(200,40,74,.42),inset 0 -2px 0 rgba(0,0,0,.14)}
+.btn-cta:active{transform:translateY(1px);box-shadow:0 4px 10px rgba(200,40,74,.35),inset 0 -2px 0 rgba(0,0,0,.14)}
+.btn-cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn-cta span{text-wrap:balance}
+@media (max-width:400px){.btn-cta{font-size:17px;padding:14px 16px}}
+.btn-cta .arrow{width:22px;height:22px;flex:none}
+.cta-notes{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px;font-size:14px;color:var(--ink-2);text-align:left}
+.cta-notes li{display:flex;gap:9px;align-items:flex-start}
+.cta-notes svg{flex:none;width:18px;height:18px;margin-top:1px;color:var(--gain)}
+.cta-notes b{color:var(--ink)}
 .tip{display:flex;gap:12px;background:var(--bg-2);border-radius:var(--radius-sm);padding:14px;margin-top:14px;font-size:14.5px}
 .tip svg{flex:none;width:22px;height:22px;color:var(--ink-2)}
 .tip.warn{background:#FFF4E0}.tip.warn svg{color:#7A4200}
@@ -124,7 +136,7 @@ details.more[open] summary::after{content:"\2212"}
 i.d,i.p,i.g,i.t{display:inline-block;flex:none}
 i.d{width:12px;height:12px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px #fff,0 0 0 3px var(--ink)}
 i.p{width:11px;height:11px;background:var(--coral);transform:rotate(45deg);border-radius:2px}
-i.g{width:18px;height:8px;border-radius:99px;background:var(--gain-fill)}
+i.g{width:22px;height:9px;border-radius:99px;background:repeating-linear-gradient(135deg,var(--gain-fill) 0 4px,#A9E7CE 4px 8px)}
 i.t{width:18px;height:8px;border-radius:99px;background:var(--typ)}
 .comp{padding:16px 0 14px;border-top:1px solid var(--line)}
 .comp:first-of-type{border-top:0}
@@ -137,7 +149,7 @@ i.t{width:18px;height:8px;border-radius:99px;background:var(--typ)}
 .track{position:relative;height:12px;border-radius:99px;background:var(--bg-2);margin:22px 8px 14px;box-shadow:inset 0 0 0 1px var(--line)}
 .track > span{position:absolute;top:0;bottom:0;border-radius:99px;transition:left .38s cubic-bezier(.2,.8,.2,1),width .38s cubic-bezier(.2,.8,.2,1)}
 .track .typ{background:var(--typ)}
-.track .seg-gap{background:var(--gain-fill);top:2px;bottom:2px;border-radius:99px}
+.track .seg-gap{background:repeating-linear-gradient(135deg,var(--gain-fill) 0 5px,#A9E7CE 5px 10px);top:2px;bottom:2px;border-radius:99px}
 .track .dot{width:20px;height:20px;top:50%;bottom:auto;margin:-10px 0 0 -10px;background:var(--ink);border:3px solid #fff;box-shadow:0 0 0 1px var(--ink),0 2px 6px rgba(11,31,51,.3);z-index:3}
 .track .pin{width:16px;height:16px;top:50%;bottom:auto;margin:-8px 0 0 -8px;border-radius:3px;background:var(--coral);border:2px solid #fff;box-shadow:0 0 0 1px var(--coral),0 2px 6px rgba(200,40,74,.4);transform:rotate(45deg);z-index:2}
 .vals{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
