@@ -94,6 +94,7 @@ details.more[open] summary::after{content:"\2212"}
 #results{padding:0;scroll-margin-top:76px;transition:opacity .2s}
 #results.stale{opacity:.45}
 #gap-hero{scroll-margin-top:72px}
+#cta{scroll-margin-top:76px}
 .gap-hero{background:linear-gradient(160deg,var(--gain-soft) 0%,#fff 62%);border-color:#BFE6D6}
 .gap-hero.fixed,.gap-hero.strong{background:#fff;border-color:var(--line)}
 .gap-hero h2{font-size:18px;font-weight:700;margin:0}

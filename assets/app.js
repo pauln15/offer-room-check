@@ -401,6 +401,7 @@
     last = r;
     var sm = $("h-summary");
     if (!sm.dataset.edited) sm.value = summaryText(r);
+    document.querySelector("label[for=h-summary] .hint").textContent = "filled in from your check, edit anything";
     var fx = el.querySelector(".fix-stock");
     if (fx) fx.addEventListener("click", function (e) { e.preventDefault(); $("stock").focus(); $("stock").scrollIntoView({ block: "center" }); });
   }
@@ -460,6 +461,7 @@
       var pct = (CFG.FEE_PERCENT || 10) / 100, cap = CFG.FEE_CAP || 1500;
       fx.innerHTML = "Example: if we get you <b>+$30k</b>, my fee is <b>" + fmt(Math.min(cap, 30000 * pct)) + "</b> and you keep <b>" + fmt(30000 - Math.min(cap, 30000 * pct)) + "</b>. If nothing changes, you pay $0.";
     }
+    if (!last) document.querySelector("label[for=h-summary] .hint").textContent = "company, level and the numbers you have";
     var cta = $("cta");
     cta.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
     setTimeout(function () { $("h-email").focus({ preventScroll: true }); }, 400);
@@ -587,7 +589,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202c", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202d", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {
