@@ -777,7 +777,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202h", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202i", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {

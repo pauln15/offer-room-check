@@ -280,7 +280,42 @@
           "secondaryAgree": 1,
           "reports12m": 380,
           "confidence": "high",
-          "flags": []
+          "flags": [
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "4 days ago",
+              "5 days ago",
+              "11/24/2026",
+              "11/23/2026",
+              "11/21/2026",
+              "11/20/2026",
+              "11/19/2026",
+              "11/18/2026",
+              "11/18/2026"
+            ],
+            "medianBase": 260000,
+            "medianTc": 630500,
+            "medianStock": 330000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": -0.037,
+            "tcMedVsP50": -0.073,
+            "stockMedVsP50": -0.083,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -554,8 +589,44 @@
           "reports12m": 198,
           "confidence": "low",
           "flags": [
-            "small sample (n=7)"
-          ]
+            "small sample (n=7)",
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "11/22/2026",
+              "11/19/2026",
+              "11/19/2026",
+              "11/17/2026",
+              "11/16/2026",
+              "11/06/2026",
+              "11/05/2026",
+              "11/01/2026",
+              "10/30/2026"
+            ],
+            "medianBase": 269000,
+            "medianTc": 595000,
+            "medianStock": 273000,
+            "stockLabel": "first-year stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "Levels.fyi labels this company first-year stock; compared to site year-1 stockYr",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.15,
+            "tcMedVsP50": 0.026,
+            "stockMedVsP50": 0.004,
+            "notes": [
+              "dated-row base median 269000 is 15% from the page p50 234000; kept the page number."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -1100,8 +1171,44 @@
           "reports12m": 162,
           "confidence": "low",
           "flags": [
-            "small sample (n=7)"
-          ]
+            "small sample (n=7)",
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "5 hours ago",
+              "3 days ago",
+              "11/24/2026",
+              "11/17/2026",
+              "11/15/2026",
+              "11/13/2026",
+              "11/12/2026",
+              "11/11/2026",
+              "11/01/2026",
+              "10/31/2026"
+            ],
+            "medianBase": 259000,
+            "medianTc": 511000,
+            "medianStock": 250000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "5/10",
+            "baseMedVsP50": -0.034,
+            "tcMedVsP50": -0.164,
+            "stockMedVsP50": -0.123,
+            "notes": [
+              "dated-row TC median 511000 is -16% from the page p50 611000; kept the page number (n=7 is the larger sample, and some pages label stock as first-year rather than annualized)."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -1809,7 +1916,34 @@
           "n": 4,
           "flags": [
             "too few public data points (n<5)"
-          ]
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/25/2026",
+              "11/24/2026",
+              "11/10/2026",
+              "11/04/2026",
+              "11/01/2026",
+              "10/31/2026",
+              "10/27/2026",
+              "10/27/2026",
+              "10/21/2026",
+              "10/19/2026"
+            ],
+            "medianBase": 665000,
+            "medianTc": 665000,
+            "medianStock": null,
+            "stockLabel": "cash only",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "cash only; no stock to compare",
+            "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -2077,8 +2211,42 @@
           "reports12m": 22,
           "confidence": "low",
           "flags": [
-            "small sample (n=7)"
-          ]
+            "small sample (n=7)",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/12/2026",
+              "10/16/2026",
+              "10/13/2026",
+              "09/30/2026",
+              "09/18/2026",
+              "09/14/2026",
+              "09/07/2026",
+              "08/31/2026",
+              "08/21/2026",
+              "08/04/2026"
+            ],
+            "medianBase": 257000,
+            "medianTc": 523000,
+            "medianStock": 252000,
+            "stockLabel": "first-year stock",
+            "nRecentSinceSep2026": 7,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "Levels.fyi labels this company first-year stock; compared to site year-1 stockYr",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.028,
+            "tcMedVsP50": 0.046,
+            "stockMedVsP50": 0.008,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -2346,8 +2514,42 @@
           "confidence": "low",
           "flags": [
             "stock 240000/yr (grant 960000) outside Levels.fyi stock p10-p90 320000-600000 (https://www.reddit.com/r/OfferEngineering/comments/1wsyy8d/uber_staff_718k_vs_stripe_staff_628k_which_one/, 2026-10)",
-            "small sample (n=8)"
-          ]
+            "small sample (n=8)",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/17/2026",
+              "11/17/2026",
+              "11/14/2026",
+              "10/17/2026",
+              "10/08/2026",
+              "10/03/2026",
+              "09/23/2026",
+              "09/08/2026",
+              "08/24/2026",
+              "08/16/2026"
+            ],
+            "medianBase": 247000,
+            "medianTc": 637500,
+            "medianStock": 355000,
+            "stockLabel": "first-year stock",
+            "nRecentSinceSep2026": 8,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "Levels.fyi labels this company first-year stock; compared to site year-1 stockYr",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.008,
+            "tcMedVsP50": 0.054,
+            "stockMedVsP50": -0.014,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -2611,8 +2813,42 @@
           "reports12m": 41,
           "confidence": "low",
           "flags": [
-            "small sample (n=9)"
-          ]
+            "small sample (n=9)",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/10/2026",
+              "10/22/2026",
+              "10/22/2026",
+              "10/19/2026",
+              "10/16/2026",
+              "10/07/2026",
+              "09/17/2026",
+              "09/10/2026",
+              "09/08/2026",
+              "08/18/2026"
+            ],
+            "medianBase": 260000,
+            "medianTc": 627500,
+            "medianStock": 340000,
+            "stockLabel": "first-year stock",
+            "nRecentSinceSep2026": 9,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "Levels.fyi labels this company first-year stock; compared to site year-1 stockYr",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.004,
+            "stockMedVsP50": 0.03,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -2839,7 +3075,34 @@
           "n": 4,
           "flags": [
             "too few public data points (n<5)"
-          ]
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/11/2026",
+              "11/04/2026",
+              "10/31/2026",
+              "10/04/2026",
+              "08/29/2026",
+              "08/08/2026",
+              "08/07/2026",
+              "07/27/2026",
+              "07/05/2026",
+              "03/20/2026"
+            ],
+            "medianBase": 280000,
+            "medianTc": 760000,
+            "medianStock": 365000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 4,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -3105,8 +3368,41 @@
           "confidence": "low",
           "flags": [
             "stock 227500/yr (grant 910000) outside Levels.fyi stock p10-p90 800000-2000000 (https://www.teamblind.com/post/evaluate-databricks-l6-offer-wzkwmlrb, 2026-01-14)",
-            "small sample (n=7)"
-          ]
+            "small sample (n=7)",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/31/2026",
+              "10/15/2026",
+              "10/06/2026",
+              "10/05/2026",
+              "09/27/2026",
+              "09/14/2026",
+              "07/14/2026",
+              "07/12/2026",
+              "04/28/2026"
+            ],
+            "medianBase": 240000,
+            "medianTc": 1260000,
+            "medianStock": 1000000,
+            "stockLabel": "first-year stock",
+            "nRecentSinceSep2026": 6,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "Levels.fyi labels this company first-year stock; compared to site year-1 stockYr",
+            "rowsBaseInRange": "8/9",
+            "rowsTcInRange": "8/9",
+            "rowsStockInRange": "8/9",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": -0.003,
+            "stockMedVsP50": 0.0,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -3354,8 +3650,42 @@
           "reports12m": 52,
           "confidence": "low",
           "flags": [
-            "level mapping approximate"
-          ]
+            "level mapping approximate",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "5 days ago",
+              "11/16/2026",
+              "11/12/2026",
+              "10/31/2026",
+              "10/19/2026",
+              "10/15/2026",
+              "10/15/2026",
+              "09/30/2026",
+              "09/11/2026",
+              "09/08/2026"
+            ],
+            "medianBase": 380000,
+            "medianTc": 940000,
+            "medianStock": 560000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": -0.013,
+            "tcMedVsP50": 0.005,
+            "stockMedVsP50": 0.018,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -3552,8 +3882,39 @@
           "reports12m": 2,
           "confidence": "low",
           "flags": [
-            "small sample (n=5)"
-          ]
+            "small sample (n=5)",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 5,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "08/31/2026",
+              "06/29/2026",
+              "11/22/2025",
+              "02/28/2025",
+              "11/14/2024"
+            ],
+            "medianBase": 400000,
+            "medianTc": 1300000,
+            "medianStock": 900000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 5,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "5/5",
+            "rowsTcInRange": "3/5",
+            "rowsStockInRange": "3/5",
+            "baseMedVsP50": -0.012,
+            "tcMedVsP50": -0.019,
+            "stockMedVsP50": -0.027,
+            "notes": [
+              "only 0 of 5 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -3779,7 +4140,34 @@
           "n": 4,
           "flags": [
             "too few public data points (n<5)"
-          ]
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "12 hours ago",
+              "11/23/2026",
+              "11/19/2026",
+              "11/10/2026",
+              "11/06/2026",
+              "10/05/2026",
+              "10/03/2026",
+              "10/01/2026",
+              "09/30/2026",
+              "09/30/2026"
+            ],
+            "medianBase": 256000,
+            "medianTc": 563000,
+            "medianStock": 276000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -4027,7 +4415,47 @@
           "secondaryAgree": 0,
           "reports12m": 15,
           "confidence": "medium",
-          "flags": []
+          "flags": [
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/11/2026",
+              "09/12/2026",
+              "08/25/2026",
+              "08/15/2026",
+              "08/02/2026",
+              "07/18/2026",
+              "07/04/2026",
+              "06/12/2026",
+              "04/09/2026",
+              "03/26/2026"
+            ],
+            "medianBase": 310000,
+            "medianTc": 865000,
+            "medianStock": 500000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.092,
+            "tcMedVsP50": 0.144,
+            "stockMedVsP50": 0.22,
+            "notes": [
+              "dated-row TC median 865000 is 14% from the page p50 756000; kept the page number (n=15 is the larger sample, and some pages label stock as first-year rather than annualized).",
+              "dated-row stock median 500000 is 22% from the page p50 410000; kept the page number for the same reason.",
+              "dated-row base median 310000 is 9% from the page p50 284000; kept the page number.",
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -4265,7 +4693,44 @@
           "secondaryAgree": 0,
           "reports12m": 30,
           "confidence": "medium",
-          "flags": []
+          "flags": [
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "08/26/2026",
+              "08/06/2026",
+              "08/05/2026",
+              "07/26/2026",
+              "06/21/2026",
+              "06/21/2026",
+              "06/19/2026",
+              "06/15/2026",
+              "05/28/2026",
+              "05/28/2026"
+            ],
+            "medianBase": 280000,
+            "medianTc": 695000,
+            "medianStock": 400000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.022,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -4503,7 +4968,42 @@
           "secondaryAgree": 0,
           "reports12m": 131,
           "confidence": "medium",
-          "flags": []
+          "flags": [
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "2 days ago",
+              "6 days ago",
+              "11/19/2026",
+              "11/19/2026",
+              "11/19/2026",
+              "11/18/2026",
+              "11/10/2026",
+              "10/29/2026",
+              "10/22/2026"
+            ],
+            "medianBase": 251000,
+            "medianTc": 435000,
+            "medianStock": 166000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": -0.016,
+            "tcMedVsP50": -0.038,
+            "stockMedVsP50": 0.031,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -4589,8 +5089,41 @@
           "reports12m": 92,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "an hour ago",
+              "2 hours ago",
+              "3 hours ago",
+              "6 days ago",
+              "11/24/2026",
+              "11/20/2026",
+              "11/13/2026",
+              "11/05/2026",
+              "11/03/2026"
+            ],
+            "medianBase": 200000,
+            "medianTc": 268000,
+            "medianStock": 76000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 9,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/9",
+            "rowsTcInRange": "8/9",
+            "rowsStockInRange": "8/9",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": -0.022,
+            "stockMedVsP50": -0.05,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "IC4",
@@ -4637,7 +5170,45 @@
           "secondaryAgree": 2,
           "reports12m": 93,
           "confidence": "medium",
-          "flags": []
+          "flags": [
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "2 days ago",
+              "2 days ago",
+              "7 days ago",
+              "11/19/2026",
+              "11/16/2026",
+              "11/16/2026",
+              "11/15/2026",
+              "11/13/2026",
+              "10/31/2026"
+            ],
+            "medianBase": 249000,
+            "medianTc": 369000,
+            "medianStock": 115200,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.115,
+            "stockMedVsP50": 0.152,
+            "notes": [
+              "dated-row TC median 369000 is 11% from the page p50 331000; kept the page number (n=18 is the larger sample, and some pages label stock as first-year rather than annualized).",
+              "dated-row stock median 115200 is 15% from the page p50 100000; kept the page number for the same reason."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "IC5",
@@ -4680,8 +5251,42 @@
           "confidence": "low",
           "flags": [
             "small sample (n=5)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "a day ago",
+              "4 days ago",
+              "11/17/2026",
+              "11/04/2026",
+              "11/02/2026",
+              "10/31/2026",
+              "10/30/2026",
+              "10/26/2026",
+              "10/13/2026",
+              "10/08/2026"
+            ],
+            "medianBase": 295000,
+            "medianTc": 516000,
+            "medianStock": 225000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.017,
+            "tcMedVsP50": -0.044,
+            "stockMedVsP50": -0.1,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -4763,8 +5368,42 @@
           "reports12m": 64,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "5 days ago",
+              "11/24/2026",
+              "11/19/2026",
+              "11/14/2026",
+              "11/11/2026",
+              "11/03/2026",
+              "10/31/2026",
+              "10/31/2026",
+              "10/28/2026",
+              "09/28/2026"
+            ],
+            "medianBase": 189500,
+            "medianTc": 226125,
+            "medianStock": 24500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.003,
+            "tcMedVsP50": 0.023,
+            "stockMedVsP50": 0.021,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "Senior MTS",
@@ -4812,7 +5451,44 @@
           "secondaryAgree": 2,
           "reports12m": 98,
           "confidence": "medium",
-          "flags": []
+          "flags": [
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "an hour ago",
+              "11/21/2026",
+              "11/18/2026",
+              "11/04/2026",
+              "10/29/2026",
+              "10/26/2026",
+              "10/26/2026",
+              "10/22/2026",
+              "10/20/2026",
+              "10/15/2026"
+            ],
+            "medianBase": 207000,
+            "medianTc": 286000,
+            "medianStock": 50000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/9",
+            "baseMedVsP50": -0.014,
+            "tcMedVsP50": 0.092,
+            "stockMedVsP50": 0.667,
+            "notes": [
+              "dated-row stock median 50000 is 67% from the page p50 30000; kept the page number for the same reason."
+            ],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "Lead MTS",
@@ -4857,8 +5533,42 @@
           "reports12m": 84,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/16/2026",
+              "11/10/2026",
+              "11/02/2026",
+              "10/29/2026",
+              "10/27/2026",
+              "10/16/2026",
+              "10/15/2026",
+              "10/15/2026",
+              "10/11/2026",
+              "10/06/2026"
+            ],
+            "medianBase": 227000,
+            "medianTc": 299000,
+            "medianStock": 42000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": -0.013,
+            "tcMedVsP50": -0.003,
+            "stockMedVsP50": 0.05,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -4944,8 +5654,42 @@
           "reports12m": 75,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "5 days ago",
+              "6 days ago",
+              "11/23/2026",
+              "11/20/2026",
+              "11/16/2026",
+              "11/10/2026",
+              "10/21/2026",
+              "10/20/2026",
+              "10/07/2026",
+              "10/05/2026"
+            ],
+            "medianBase": 150000,
+            "medianTc": 196250,
+            "medianStock": 42000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": -0.026,
+            "tcMedVsP50": 0.044,
+            "stockMedVsP50": 0.05,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "P3",
@@ -4990,8 +5734,44 @@
           "reports12m": 59,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "3 days ago",
+              "4 days ago",
+              "11/16/2026",
+              "11/16/2026",
+              "11/01/2026",
+              "10/18/2026",
+              "10/13/2026",
+              "10/08/2026",
+              "10/07/2026",
+              "10/06/2026"
+            ],
+            "medianBase": 196500,
+            "medianTc": 278000,
+            "medianStock": 68000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "8/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.018,
+            "tcMedVsP50": 0.112,
+            "stockMedVsP50": 0.133,
+            "notes": [
+              "dated-row TC median 278000 is 11% from the page p50 250000; kept the page number (n=16 is the larger sample, and some pages label stock as first-year rather than annualized)."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "P4",
@@ -5034,8 +5814,44 @@
           "confidence": "low",
           "flags": [
             "small sample (n=6)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/24/2026",
+              "11/01/2026",
+              "10/10/2026",
+              "09/28/2026",
+              "09/27/2026",
+              "09/26/2026",
+              "08/30/2026",
+              "08/28/2026",
+              "08/27/2026",
+              "08/25/2026"
+            ],
+            "medianBase": 269000,
+            "medianTc": 505000,
+            "medianStock": 260000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 6,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.035,
+            "tcMedVsP50": 0.074,
+            "stockMedVsP50": 0.182,
+            "notes": [
+              "dated-row stock median 260000 is 18% from the page p50 220000; kept the page number for the same reason."
+            ],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -5118,8 +5934,45 @@
           "reports12m": 32,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "11/09/2026",
+              "10/20/2026",
+              "10/12/2026",
+              "10/08/2026",
+              "10/06/2026",
+              "09/25/2026",
+              "09/25/2026",
+              "09/14/2026",
+              "09/04/2026"
+            ],
+            "medianBase": 232000,
+            "medianTc": 390000,
+            "medianStock": 146000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.022,
+            "tcMedVsP50": 0.114,
+            "stockMedVsP50": 0.248,
+            "notes": [
+              "dated-row TC median 390000 is 11% from the page p50 350000; kept the page number (n=10 is the larger sample, and some pages label stock as first-year rather than annualized).",
+              "dated-row stock median 146000 is 25% from the page p50 117000; kept the page number for the same reason."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "IC4",
@@ -5163,8 +6016,42 @@
           "reports12m": 31,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/31/2026",
+              "10/11/2026",
+              "09/30/2026",
+              "09/25/2026",
+              "09/23/2026",
+              "09/03/2026",
+              "08/16/2026",
+              "07/25/2026",
+              "07/13/2026",
+              "06/24/2026"
+            ],
+            "medianBase": 280000,
+            "medianTc": 480000,
+            "medianStock": 200000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 6,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": -0.02,
+            "stockMedVsP50": 0.0,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "IC5",
@@ -5206,8 +6093,44 @@
           "reports12m": 13,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "09/05/2026",
+              "07/31/2026",
+              "07/10/2026",
+              "07/08/2026",
+              "06/30/2026",
+              "06/30/2026",
+              "06/27/2026",
+              "06/08/2026",
+              "06/02/2026",
+              "05/01/2026"
+            ],
+            "medianBase": 350000,
+            "medianTc": 685000,
+            "medianStock": 335000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 1,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.014,
+            "tcMedVsP50": 0.054,
+            "stockMedVsP50": 0.081,
+            "notes": [
+              "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -5294,8 +6217,44 @@
           "reports12m": 16,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/07/2026",
+              "10/05/2026",
+              "09/30/2026",
+              "08/25/2026",
+              "06/17/2026",
+              "06/07/2026",
+              "05/15/2026",
+              "05/12/2026",
+              "04/28/2026",
+              "03/26/2026"
+            ],
+            "medianBase": 159500,
+            "medianTc": 237500,
+            "medianStock": 77500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "10/10",
+            "baseMedVsP50": -0.003,
+            "tcMedVsP50": 0.011,
+            "stockMedVsP50": 0.033,
+            "notes": [
+              "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "T5",
@@ -5337,8 +6296,44 @@
           "reports12m": 10,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "09/11/2026",
+              "08/20/2026",
+              "07/25/2026",
+              "04/26/2026",
+              "04/24/2026",
+              "04/16/2026",
+              "03/06/2026",
+              "02/17/2026",
+              "12/18/2025",
+              "12/16/2025"
+            ],
+            "medianBase": 200000,
+            "medianTc": 346000,
+            "medianStock": 144000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 1,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.015,
+            "stockMedVsP50": 0.007,
+            "notes": [
+              "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "T6",
@@ -5380,8 +6375,44 @@
           "reports12m": 11,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "09/20/2026",
+              "06/20/2026",
+              "06/02/2026",
+              "05/22/2026",
+              "04/16/2026",
+              "03/01/2026",
+              "02/13/2026",
+              "02/08/2026",
+              "02/05/2026",
+              "12/21/2025"
+            ],
+            "medianBase": 220000,
+            "medianTc": 436000,
+            "medianStock": 212000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 1,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.002,
+            "stockMedVsP50": 0.019,
+            "notes": [
+              "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -5466,8 +6497,45 @@
           "reports12m": 5,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "04/30/2026",
+              "02/28/2026",
+              "01/13/2026",
+              "12/23/2025",
+              "12/08/2025",
+              "10/12/2025",
+              "04/30/2025",
+              "04/10/2025",
+              "03/31/2025"
+            ],
+            "medianBase": 190000,
+            "medianTc": 290000,
+            "medianStock": 90000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "4/9",
+            "rowsTcInRange": "9/9",
+            "rowsStockInRange": "6/9",
+            "baseMedVsP50": 0.098,
+            "tcMedVsP50": -0.033,
+            "stockMedVsP50": -0.25,
+            "notes": [
+              "dated-row stock median 90000 is -25% from the page p50 120000; kept the page number for the same reason.",
+              "dated-row base median 190000 is 10% from the page p50 173000; kept the page number.",
+              "only 0 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "L5",
@@ -5512,8 +6580,44 @@
           "reports12m": 19,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/06/2026",
+              "10/29/2026",
+              "10/29/2026",
+              "09/30/2026",
+              "08/25/2026",
+              "08/20/2026",
+              "06/30/2026",
+              "06/22/2026",
+              "06/01/2026",
+              "05/10/2026"
+            ],
+            "medianBase": 220000,
+            "medianTc": 344000,
+            "medianStock": 120000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 4,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.009,
+            "tcMedVsP50": -0.003,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 4 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "L6",
@@ -5555,8 +6659,44 @@
           "reports12m": 14,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/24/2026",
+              "10/05/2026",
+              "09/26/2026",
+              "06/30/2026",
+              "04/08/2026",
+              "03/06/2026",
+              "02/11/2026",
+              "01/27/2026",
+              "01/20/2026",
+              "01/20/2026"
+            ],
+            "medianBase": 262000,
+            "medianTc": 478000,
+            "medianStock": 220000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.027,
+            "tcMedVsP50": 0.017,
+            "stockMedVsP50": 0.1,
+            "notes": [
+              "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -5643,8 +6783,44 @@
           "reports12m": 18,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/16/2026",
+              "10/01/2026",
+              "09/23/2026",
+              "09/14/2026",
+              "08/30/2026",
+              "07/26/2026",
+              "07/19/2026",
+              "06/30/2026",
+              "06/30/2026",
+              "06/30/2026"
+            ],
+            "medianBase": 186000,
+            "medianTc": 295000,
+            "medianStock": 92000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 4,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.005,
+            "tcMedVsP50": 0.021,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 4 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "L3",
@@ -5689,8 +6865,44 @@
           "reports12m": 17,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/27/2026",
+              "09/30/2026",
+              "09/14/2026",
+              "08/26/2026",
+              "08/24/2026",
+              "08/22/2026",
+              "06/22/2026",
+              "05/31/2026",
+              "05/11/2026",
+              "04/25/2026"
+            ],
+            "medianBase": 230000,
+            "medianTc": 442000,
+            "medianStock": 172000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "10/10",
+            "baseMedVsP50": 0.004,
+            "tcMedVsP50": 0.002,
+            "stockMedVsP50": -0.023,
+            "notes": [
+              "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "L4",
@@ -5733,8 +6945,44 @@
           "confidence": "low",
           "flags": [
             "small sample (n=5)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "05/05/2026",
+              "04/07/2026",
+              "03/04/2026",
+              "01/31/2026",
+              "12/25/2025",
+              "04/30/2025",
+              "04/16/2025",
+              "04/11/2025",
+              "03/05/2025",
+              "01/19/2025"
+            ],
+            "medianBase": 260000,
+            "medianTc": 572000,
+            "medianStock": 276000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "8/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.016,
+            "tcMedVsP50": 0.069,
+            "stockMedVsP50": 0.004,
+            "notes": [
+              "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -5821,8 +7069,45 @@
           "reports12m": 92,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/20/2026",
+              "10/01/2026",
+              "08/27/2026",
+              "08/18/2026",
+              "08/11/2026",
+              "07/22/2026",
+              "07/01/2026",
+              "06/02/2026",
+              "05/29/2026",
+              "05/12/2026"
+            ],
+            "medianBase": 211000,
+            "medianTc": 329000,
+            "medianStock": 124000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "5/10",
+            "baseMedVsP50": 0.055,
+            "tcMedVsP50": 0.068,
+            "stockMedVsP50": 0.24,
+            "notes": [
+              "dated-row stock median 124000 is 24% from the page p50 100000; kept the page number for the same reason.",
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "Level 6",
@@ -5870,8 +7155,46 @@
           "reports12m": 110,
           "confidence": "medium",
           "flags": [
-            "only 1 recent Blind/Reddit cross-check"
-          ]
+            "only 1 recent Blind/Reddit cross-check",
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "6 hours ago",
+              "2 days ago",
+              "11/03/2026",
+              "10/31/2026",
+              "10/22/2026",
+              "10/21/2026",
+              "10/01/2026",
+              "09/21/2026",
+              "09/12/2026",
+              "09/07/2026"
+            ],
+            "medianBase": 273000,
+            "medianTc": 532000,
+            "medianStock": 247000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.128,
+            "tcMedVsP50": 0.237,
+            "stockMedVsP50": 0.307,
+            "notes": [
+              "dated-row TC median 532000 is 24% from the page p50 430000; kept the page number (n=108 is the larger sample, and some pages label stock as first-year rather than annualized).",
+              "dated-row stock median 247000 is 31% from the page p50 189000; kept the page number for the same reason.",
+              "dated-row base median 273000 is 13% from the page p50 242000; kept the page number."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "Level 7",
@@ -5913,8 +7236,46 @@
           "reports12m": 18,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/05/2026",
+              "09/17/2026",
+              "08/26/2026",
+              "08/17/2026",
+              "05/26/2026",
+              "05/14/2026",
+              "04/26/2026",
+              "04/19/2026",
+              "04/13/2026",
+              "04/09/2026"
+            ],
+            "medianBase": 315000,
+            "medianTc": 745000,
+            "medianStock": 425000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "7/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.016,
+            "tcMedVsP50": 0.129,
+            "stockMedVsP50": 0.324,
+            "notes": [
+              "dated-row TC median 745000 is 13% from the page p50 660000; kept the page number (n=17 is the larger sample, and some pages label stock as first-year rather than annualized).",
+              "dated-row stock median 425000 is 32% from the page p50 321000; kept the page number for the same reason.",
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -5997,8 +7358,42 @@
           "reports12m": 65,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "4 hours ago",
+              "11/23/2026",
+              "11/23/2026",
+              "11/20/2026",
+              "11/09/2026",
+              "11/01/2026",
+              "10/20/2026",
+              "10/19/2026",
+              "10/13/2026",
+              "10/07/2026"
+            ],
+            "medianBase": 196000,
+            "medianTc": 378400,
+            "medianStock": 179000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.005,
+            "tcMedVsP50": 0.001,
+            "stockMedVsP50": 0.006,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "L5",
@@ -6041,8 +7436,42 @@
           "confidence": "low",
           "flags": [
             "small sample (n=5)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "5 days ago",
+              "11/17/2026",
+              "11/13/2026",
+              "11/12/2026",
+              "11/03/2026",
+              "10/14/2026",
+              "10/08/2026",
+              "10/03/2026",
+              "10/03/2026",
+              "10/03/2026"
+            ],
+            "medianBase": 255000,
+            "medianTc": 550000,
+            "medianStock": 296000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.02,
+            "tcMedVsP50": 0.0,
+            "stockMedVsP50": 0.0,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "L6",
@@ -6050,7 +7479,34 @@
           "n": 4,
           "flags": [
             "too few public data points (n<5)"
-          ]
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/22/2026",
+              "10/01/2026",
+              "09/19/2026",
+              "09/16/2026",
+              "08/25/2026",
+              "08/24/2026",
+              "08/17/2026",
+              "08/05/2026",
+              "05/27/2026",
+              "05/18/2026"
+            ],
+            "medianBase": 290000,
+            "medianTc": 680000,
+            "medianStock": 380000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 4,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -6137,8 +7593,43 @@
           "reports12m": 7,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/31/2026",
+              "09/16/2026",
+              "07/17/2026",
+              "05/07/2026",
+              "03/06/2026",
+              "02/20/2026",
+              "11/24/2025",
+              "09/30/2025",
+              "09/15/2025"
+            ],
+            "medianBase": 212000,
+            "medianTc": 298000,
+            "medianStock": 80000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "6/9",
+            "rowsTcInRange": "7/9",
+            "rowsStockInRange": "8/9",
+            "baseMedVsP50": -0.005,
+            "tcMedVsP50": 0.017,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 2 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "IC4",
@@ -6184,8 +7675,44 @@
           "reports12m": 19,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/21/2026",
+              "09/30/2026",
+              "08/25/2026",
+              "07/31/2026",
+              "07/18/2026",
+              "07/16/2026",
+              "07/10/2026",
+              "06/25/2026",
+              "05/10/2026",
+              "04/24/2026"
+            ],
+            "medianBase": 256000,
+            "medianTc": 443000,
+            "medianStock": 192000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "6/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.024,
+            "tcMedVsP50": 0.03,
+            "stockMedVsP50": 0.097,
+            "notes": [
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "IC5",
@@ -6227,8 +7754,44 @@
           "reports12m": 10,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/06/2026",
+              "09/03/2026",
+              "06/08/2026",
+              "05/20/2026",
+              "05/11/2026",
+              "04/28/2026",
+              "04/01/2026",
+              "03/12/2026",
+              "02/24/2026",
+              "01/22/2026"
+            ],
+            "medianBase": 300000,
+            "medianTc": 587000,
+            "medianStock": 277000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.052,
+            "stockMedVsP50": 0.026,
+            "notes": [
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -6315,8 +7878,44 @@
           "reports12m": 4,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/20/2026",
+              "10/11/2026",
+              "12/30/2025",
+              "12/28/2025",
+              "08/13/2025",
+              "07/02/2025",
+              "04/26/2025",
+              "03/14/2025",
+              "03/13/2025",
+              "02/25/2025"
+            ],
+            "medianBase": 184000,
+            "medianTc": 248500,
+            "medianStock": 60000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.017,
+            "tcMedVsP50": -0.006,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "IC3",
@@ -6358,8 +7957,44 @@
           "reports12m": 13,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/18/2026",
+              "09/30/2026",
+              "08/04/2026",
+              "05/10/2026",
+              "03/19/2026",
+              "03/18/2026",
+              "03/18/2026",
+              "03/16/2026",
+              "03/13/2026",
+              "01/22/2026"
+            ],
+            "medianBase": 220000,
+            "medianTc": 381000,
+            "medianStock": 127000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.013,
+            "stockMedVsP50": -0.031,
+            "notes": [
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "IC4",
@@ -6402,8 +8037,42 @@
           "confidence": "low",
           "flags": [
             "small sample (n=5)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "a day ago",
+              "2 days ago",
+              "11/19/2026",
+              "10/31/2026",
+              "10/29/2026",
+              "10/26/2026",
+              "10/23/2026",
+              "08/17/2026",
+              "05/06/2026",
+              "04/28/2026"
+            ],
+            "medianBase": 258000,
+            "medianTc": 495000,
+            "medianStock": 188000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 7,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "6/10",
+            "baseMedVsP50": -0.008,
+            "tcMedVsP50": -0.002,
+            "stockMedVsP50": -0.026,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -6490,8 +8159,44 @@
           "reports12m": 59,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "15 minutes ago",
+              "a day ago",
+              "11/02/2026",
+              "10/09/2026",
+              "10/01/2026",
+              "09/25/2026",
+              "09/15/2026",
+              "09/15/2026",
+              "09/12/2026",
+              "09/11/2026"
+            ],
+            "medianBase": 200000,
+            "medianTc": 268000,
+            "medianStock": 68000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "8/10",
+            "rowsStockInRange": "6/10",
+            "baseMedVsP50": 0.02,
+            "tcMedVsP50": 0.011,
+            "stockMedVsP50": 0.36,
+            "notes": [
+              "dated-row stock median 68000 is 36% from the page p50 50000; kept the page number for the same reason."
+            ],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "Software Engineer 5",
@@ -6499,7 +8204,34 @@
           "n": 4,
           "flags": [
             "too few public data points (n<5)"
-          ]
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/05/2026",
+              "10/13/2026",
+              "09/21/2026",
+              "09/20/2026",
+              "08/31/2026",
+              "08/03/2026",
+              "07/18/2026",
+              "05/27/2026",
+              "05/23/2026",
+              "05/12/2026"
+            ],
+            "medianBase": 239000,
+            "medianTc": 348000,
+            "medianStock": 70000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 4,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "Principal Scientist",
@@ -6594,8 +8326,42 @@
           "reports12m": 277,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "a day ago",
+              "7 days ago",
+              "11/20/2026",
+              "11/19/2026",
+              "11/18/2026",
+              "11/17/2026",
+              "11/16/2026",
+              "11/14/2026",
+              "11/12/2026",
+              "11/10/2026"
+            ],
+            "medianBase": 162000,
+            "medianTc": 220500,
+            "medianStock": 52500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "6/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.019,
+            "tcMedVsP50": 0.05,
+            "stockMedVsP50": 0.05,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "IC-4",
@@ -6641,8 +8407,44 @@
           "reports12m": 142,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "3 days ago",
+              "11/21/2026",
+              "11/19/2026",
+              "11/19/2026",
+              "11/18/2026",
+              "11/10/2026",
+              "11/09/2026",
+              "11/08/2026",
+              "10/25/2026",
+              "10/22/2026"
+            ],
+            "medianBase": 188000,
+            "medianTc": 317000,
+            "medianStock": 112500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "10/10",
+            "baseMedVsP50": -0.011,
+            "tcMedVsP50": 0.086,
+            "stockMedVsP50": 0.25,
+            "notes": [
+              "dated-row stock median 112500 is 25% from the page p50 90000; kept the page number for the same reason."
+            ],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "IC-5",
@@ -6685,8 +8487,42 @@
           "confidence": "low",
           "flags": [
             "small sample (n=7)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "a day ago",
+              "a day ago",
+              "11/21/2026",
+              "11/18/2026",
+              "11/15/2026",
+              "11/12/2026",
+              "11/06/2026",
+              "11/02/2026",
+              "10/22/2026",
+              "10/21/2026"
+            ],
+            "medianBase": 220000,
+            "medianTc": 381000,
+            "medianStock": 143000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "6/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": -0.028,
+            "stockMedVsP50": -0.047,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -6772,8 +8608,45 @@
           "reports12m": 32,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/08/2026",
+              "10/01/2026",
+              "09/10/2026",
+              "08/27/2026",
+              "08/26/2026",
+              "08/24/2026",
+              "08/21/2026",
+              "08/12/2026",
+              "08/04/2026",
+              "08/04/2026"
+            ],
+            "medianBase": 161500,
+            "medianTc": 201188,
+            "medianStock": 20000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "6/10",
+            "baseMedVsP50": 0.016,
+            "tcMedVsP50": 0.032,
+            "stockMedVsP50": -0.2,
+            "notes": [
+              "dated-row stock median 20000 is -20% from the page p50 25000; kept the page number for the same reason.",
+              "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "Senior Software Engineer",
@@ -6817,8 +8690,42 @@
           "reports12m": 89,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "a day ago",
+              "a day ago",
+              "11/23/2026",
+              "11/22/2026",
+              "11/18/2026",
+              "11/08/2026",
+              "10/28/2026",
+              "10/26/2026",
+              "10/21/2026",
+              "10/20/2026"
+            ],
+            "medianBase": 188000,
+            "medianTc": 257000,
+            "medianStock": 50000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "7/9",
+            "baseMedVsP50": -0.06,
+            "tcMedVsP50": -0.034,
+            "stockMedVsP50": 0.0,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "Staff Software Engineer",
@@ -6860,8 +8767,44 @@
           "reports12m": 68,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/11/2026",
+              "10/30/2026",
+              "10/29/2026",
+              "10/27/2026",
+              "10/27/2026",
+              "10/21/2026",
+              "10/17/2026",
+              "10/06/2026",
+              "10/04/2026",
+              "09/29/2026"
+            ],
+            "medianBase": 222000,
+            "medianTc": 346000,
+            "medianStock": 65000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": -0.059,
+            "tcMedVsP50": -0.014,
+            "stockMedVsP50": -0.188,
+            "notes": [
+              "dated-row stock median 65000 is -19% from the page p50 80000; kept the page number for the same reason."
+            ],
+            "confirmsPage": true
+          }
         }
       }
     },
@@ -6947,8 +8890,45 @@
           "reports12m": 40,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "3 days ago",
+              "6 days ago",
+              "11/18/2026",
+              "10/16/2026",
+              "10/14/2026",
+              "09/01/2026",
+              "09/01/2026",
+              "08/31/2026",
+              "08/29/2026",
+              "08/26/2026"
+            ],
+            "medianBase": 188500,
+            "medianTc": 248500,
+            "medianStock": 47500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 7,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.09,
+            "tcMedVsP50": 0.067,
+            "stockMedVsP50": 0.188,
+            "notes": [
+              "dated-row stock median 47500 is 19% from the page p50 40000; kept the page number for the same reason.",
+              "dated-row base median 188500 is 9% from the page p50 173000; kept the page number."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "IC4",
@@ -6992,8 +8972,45 @@
           "reports12m": 27,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/11/2026",
+              "09/21/2026",
+              "09/05/2026",
+              "08/22/2026",
+              "08/16/2026",
+              "06/29/2026",
+              "06/09/2026",
+              "05/10/2026",
+              "04/10/2026",
+              "04/09/2026"
+            ],
+            "medianBase": 205000,
+            "medianTc": 320000,
+            "medianStock": 95000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.01,
+            "tcMedVsP50": 0.032,
+            "stockMedVsP50": 0.188,
+            "notes": [
+              "dated-row stock median 95000 is 19% from the page p50 80000; kept the page number for the same reason.",
+              "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "IC5",
@@ -7001,7 +9018,34 @@
           "n": 4,
           "flags": [
             "too few public data points (n<5)"
-          ]
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/24/2026",
+              "11/23/2026",
+              "10/13/2026",
+              "09/29/2026",
+              "08/17/2026",
+              "08/05/2026",
+              "07/13/2026",
+              "03/20/2026",
+              "03/19/2026",
+              "03/16/2026"
+            ],
+            "medianBase": 240000,
+            "medianTc": 378000,
+            "medianStock": 100000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 4,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -7087,8 +9131,44 @@
           "reports12m": 16,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "09/21/2026",
+              "09/17/2026",
+              "06/30/2026",
+              "06/06/2026",
+              "05/20/2026",
+              "04/30/2026",
+              "04/27/2026",
+              "04/16/2026",
+              "03/31/2026",
+              "03/18/2026"
+            ],
+            "medianBase": 202000,
+            "medianTc": 325500,
+            "medianStock": 123500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": -0.005,
+            "tcMedVsP50": -0.002,
+            "stockMedVsP50": -0.05,
+            "notes": [
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "E5",
@@ -7130,8 +9210,43 @@
           "reports12m": 13,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/12/2026",
+              "10/27/2026",
+              "10/07/2026",
+              "08/18/2026",
+              "07/16/2026",
+              "05/22/2026",
+              "04/08/2026",
+              "04/03/2026",
+              "02/14/2026"
+            ],
+            "medianBase": 250000,
+            "medianTc": 505000,
+            "medianStock": 250000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/9",
+            "rowsTcInRange": "8/9",
+            "rowsStockInRange": "6/9",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.01,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 3 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "E6",
@@ -7174,8 +9289,43 @@
           "confidence": "low",
           "flags": [
             "small sample (n=5)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "09/24/2026",
+              "09/18/2026",
+              "06/05/2026",
+              "05/05/2026",
+              "12/19/2025",
+              "11/27/2025",
+              "11/25/2025",
+              "09/07/2025",
+              "08/05/2025"
+            ],
+            "medianBase": 300000,
+            "medianTc": 685000,
+            "medianStock": 385000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/9",
+            "rowsTcInRange": "9/9",
+            "rowsStockInRange": "8/9",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.054,
+            "stockMedVsP50": 0.046,
+            "notes": [
+              "only 2 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -7257,8 +9407,44 @@
           "reports12m": 5,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "08/10/2026",
+              "04/26/2026",
+              "03/20/2026",
+              "02/21/2026",
+              "12/31/2025",
+              "03/06/2025",
+              "08/28/2024",
+              "08/04/2024",
+              "02/20/2024",
+              "01/31/2024"
+            ],
+            "medianBase": 180000,
+            "medianTc": 320750,
+            "medianStock": 142500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.017,
+            "tcMedVsP50": 0.021,
+            "stockMedVsP50": 0.105,
+            "notes": [
+              "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "L3",
@@ -7305,8 +9491,41 @@
           "reports12m": 27,
           "confidence": "medium",
           "flags": [
-            "only 1 recent Blind/Reddit cross-check"
-          ]
+            "only 1 recent Blind/Reddit cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 7,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/09/2026",
+              "10/08/2026",
+              "08/31/2026",
+              "08/08/2026",
+              "07/14/2026",
+              "07/12/2026",
+              "06/30/2026"
+            ],
+            "medianBase": 224000,
+            "medianTc": 430000,
+            "medianStock": 200000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 7,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "7/7",
+            "rowsTcInRange": "7/7",
+            "rowsStockInRange": "7/7",
+            "baseMedVsP50": 0.018,
+            "tcMedVsP50": -0.016,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 2 of 7 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "L4",
@@ -7349,8 +9568,43 @@
           "confidence": "low",
           "flags": [
             "small sample (n=9)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/24/2026",
+              "08/31/2026",
+              "07/13/2026",
+              "06/30/2026",
+              "05/15/2026",
+              "03/31/2026",
+              "01/30/2026",
+              "12/31/2025",
+              "11/01/2025"
+            ],
+            "medianBase": 270000,
+            "medianTc": 648000,
+            "medianStock": 300000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 1,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/9",
+            "rowsTcInRange": "8/9",
+            "rowsStockInRange": "7/9",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.006,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 1 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -7435,8 +9689,45 @@
           "reports12m": 5,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/22/2026",
+              "08/21/2026",
+              "07/07/2026",
+              "06/22/2026",
+              "01/28/2026",
+              "09/30/2025",
+              "08/18/2025",
+              "08/16/2025",
+              "08/15/2025",
+              "08/06/2025"
+            ],
+            "medianBase": 210000,
+            "medianTc": 336750,
+            "medianStock": 126500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 1,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.024,
+            "tcMedVsP50": 0.052,
+            "stockMedVsP50": 0.205,
+            "notes": [
+              "dated-row stock median 126500 is 20% from the page p50 105000; kept the page number for the same reason.",
+              "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "Senior Software Engineer",
@@ -7478,8 +9769,43 @@
           "reports12m": 14,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/20/2026",
+              "10/03/2026",
+              "10/01/2026",
+              "07/27/2026",
+              "07/25/2026",
+              "06/23/2026",
+              "05/22/2026",
+              "05/22/2026",
+              "04/20/2026"
+            ],
+            "medianBase": 250000,
+            "medianTc": 650000,
+            "medianStock": 400000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "7/9",
+            "rowsTcInRange": "9/9",
+            "rowsStockInRange": "9/9",
+            "baseMedVsP50": 0.042,
+            "tcMedVsP50": 0.0,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 3 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "Staff Software Engineer",
@@ -7522,8 +9848,43 @@
           "confidence": "low",
           "flags": [
             "small sample (n=6)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "04/19/2026",
+              "04/18/2026",
+              "04/07/2026",
+              "04/05/2026",
+              "03/20/2026",
+              "10/23/2025",
+              "10/09/2025",
+              "08/01/2025",
+              "07/10/2025"
+            ],
+            "medianBase": 280000,
+            "medianTc": 800000,
+            "medianStock": 520000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/9",
+            "rowsTcInRange": "6/9",
+            "rowsStockInRange": "6/9",
+            "baseMedVsP50": 0.037,
+            "tcMedVsP50": -0.012,
+            "stockMedVsP50": -0.055,
+            "notes": [
+              "only 0 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -7609,8 +9970,42 @@
           "reports12m": 28,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "a day ago",
+              "10/19/2026",
+              "10/09/2026",
+              "09/22/2026",
+              "09/04/2026",
+              "08/31/2026",
+              "08/23/2026",
+              "08/18/2026",
+              "08/10/2026",
+              "08/09/2026"
+            ],
+            "medianBase": 218000,
+            "medianTc": 287500,
+            "medianStock": 69500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 5,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "8/10",
+            "rowsStockInRange": "5/8",
+            "baseMedVsP50": 0.038,
+            "tcMedVsP50": -0.002,
+            "stockMedVsP50": 0.007,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "L7",
@@ -7656,8 +10051,42 @@
           "reports12m": 19,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/13/2026",
+              "10/17/2026",
+              "10/12/2026",
+              "09/30/2026",
+              "09/17/2026",
+              "07/23/2026",
+              "07/23/2026",
+              "06/16/2026",
+              "06/02/2026",
+              "05/12/2026"
+            ],
+            "medianBase": 258000,
+            "medianTc": 428000,
+            "medianStock": 155000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 5,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "6/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": -0.026,
+            "tcMedVsP50": 0.031,
+            "stockMedVsP50": 0.033,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "L8",
@@ -7700,8 +10129,44 @@
           "confidence": "low",
           "flags": [
             "small sample (n=9)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/08/2026",
+              "08/31/2026",
+              "08/12/2026",
+              "07/27/2026",
+              "06/26/2026",
+              "06/17/2026",
+              "05/31/2026",
+              "04/16/2026",
+              "03/15/2026",
+              "11/21/2025"
+            ],
+            "medianBase": 300000,
+            "medianTc": 623000,
+            "medianStock": 313000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 1,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": -0.056,
+            "stockMedVsP50": -0.106,
+            "notes": [
+              "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -7787,8 +10252,44 @@
           "reports12m": 29,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/15/2026",
+              "10/07/2026",
+              "09/25/2026",
+              "08/20/2026",
+              "08/18/2026",
+              "08/10/2026",
+              "07/18/2026",
+              "06/23/2026",
+              "06/12/2026",
+              "05/31/2026"
+            ],
+            "medianBase": 227000,
+            "medianTc": 387680,
+            "medianStock": 155000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.009,
+            "tcMedVsP50": 0.068,
+            "stockMedVsP50": 0.026,
+            "notes": [
+              "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "L5",
@@ -7830,8 +10331,44 @@
           "reports12m": 9,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/01/2026",
+              "08/28/2026",
+              "08/14/2026",
+              "06/08/2026",
+              "04/30/2026",
+              "01/25/2026",
+              "01/22/2026",
+              "12/29/2025",
+              "12/12/2025",
+              "10/31/2025"
+            ],
+            "medianBase": 257000,
+            "medianTc": 483996,
+            "medianStock": 230000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 1,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "4/10",
+            "rowsStockInRange": "4/7",
+            "baseMedVsP50": 0.028,
+            "tcMedVsP50": 0.004,
+            "stockMedVsP50": 0.045,
+            "notes": [
+              "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "L6",
@@ -7874,8 +10411,39 @@
           "confidence": "low",
           "flags": [
             "small sample (n=5)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 5,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "03/26/2026",
+              "03/25/2026",
+              "03/08/2026",
+              "08/11/2025",
+              "06/13/2025"
+            ],
+            "medianBase": 300000,
+            "medianTc": 631810,
+            "medianStock": 300000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 5,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "5/5",
+            "rowsTcInRange": "4/5",
+            "rowsStockInRange": "3/5",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": -0.0,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 0 of 5 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -7960,8 +10528,45 @@
           "reports12m": 40,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/30/2026",
+              "10/15/2026",
+              "10/03/2026",
+              "09/30/2026",
+              "09/30/2026",
+              "09/18/2026",
+              "09/11/2026",
+              "08/31/2026",
+              "08/17/2026",
+              "07/22/2026"
+            ],
+            "medianBase": 204000,
+            "medianTc": 363600,
+            "medianStock": 115750,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 7,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": -0.005,
+            "tcMedVsP50": 0.119,
+            "stockMedVsP50": 0.231,
+            "notes": [
+              "dated-row TC median 363600 is 12% from the page p50 325000; kept the page number (n=39 is the larger sample, and some pages label stock as first-year rather than annualized).",
+              "dated-row stock median 115750 is 23% from the page p50 94000; kept the page number for the same reason."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "L5",
@@ -8003,8 +10608,42 @@
           "reports12m": 14,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "a day ago",
+              "2 days ago",
+              "11/19/2026",
+              "11/08/2026",
+              "09/23/2026",
+              "07/26/2026",
+              "07/03/2026",
+              "04/30/2026",
+              "04/24/2026",
+              "04/17/2026"
+            ],
+            "medianBase": 250000,
+            "medianTc": 470000,
+            "medianStock": 200000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 5,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "10/10",
+            "rowsTcInRange": "8/10",
+            "rowsStockInRange": "6/9",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": -0.015,
+            "stockMedVsP50": 0.0,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "L6",
@@ -8047,8 +10686,44 @@
           "confidence": "low",
           "flags": [
             "small sample (n=6)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "08/27/2026",
+              "08/01/2026",
+              "01/31/2026",
+              "12/31/2025",
+              "12/25/2025",
+              "12/18/2025",
+              "11/30/2025",
+              "10/31/2025",
+              "10/12/2025",
+              "07/31/2025"
+            ],
+            "medianBase": 280000,
+            "medianTc": 613000,
+            "medianStock": 275000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": -0.042,
+            "stockMedVsP50": -0.083,
+            "notes": [
+              "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -8129,8 +10804,42 @@
           "reports12m": 34,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "11/15/2026",
+              "11/13/2026",
+              "11/12/2026",
+              "11/09/2026",
+              "09/03/2026",
+              "08/05/2026",
+              "07/31/2026",
+              "07/30/2026",
+              "07/16/2026"
+            ],
+            "medianBase": 173500,
+            "medianTc": 257000,
+            "medianStock": 78000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 6,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "5/10",
+            "baseMedVsP50": 0.033,
+            "tcMedVsP50": 0.094,
+            "stockMedVsP50": 0.114,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "Senior Software Engineer",
@@ -8175,7 +10884,42 @@
           "secondaryAgree": 1,
           "reports12m": 49,
           "confidence": "medium",
-          "flags": []
+          "flags": [
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/23/2026",
+              "11/12/2026",
+              "11/12/2026",
+              "11/01/2026",
+              "10/31/2026",
+              "10/30/2026",
+              "10/29/2026",
+              "10/26/2026",
+              "10/26/2026",
+              "10/01/2026"
+            ],
+            "medianBase": 233000,
+            "medianTc": 462000,
+            "medianStock": 215000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": -0.009,
+            "tcMedVsP50": -0.017,
+            "stockMedVsP50": -0.044,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "Staff Software Engineer",
@@ -8218,8 +10962,44 @@
           "confidence": "low",
           "flags": [
             "small sample (n=8)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/22/2026",
+              "10/07/2026",
+              "09/09/2026",
+              "07/31/2026",
+              "05/03/2026",
+              "04/25/2026",
+              "03/29/2026",
+              "01/06/2026",
+              "08/13/2025",
+              "08/03/2025"
+            ],
+            "medianBase": 278000,
+            "medianTc": 628000,
+            "medianStock": 347500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "7/10",
+            "rowsTcInRange": "8/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.011,
+            "tcMedVsP50": 0.055,
+            "stockMedVsP50": 0.086,
+            "notes": [
+              "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -8304,8 +11084,44 @@
           "reports12m": 8,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "10/31/2026",
+              "09/30/2026",
+              "08/31/2026",
+              "08/31/2026",
+              "06/19/2026",
+              "05/01/2026",
+              "04/21/2026",
+              "01/21/2026",
+              "12/28/2025",
+              "11/27/2025"
+            ],
+            "medianBase": 162000,
+            "medianTc": 224542,
+            "medianStock": 50500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "9/10",
+            "baseMedVsP50": -0.018,
+            "tcMedVsP50": 0.04,
+            "stockMedVsP50": 0.01,
+            "notes": [
+              "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "Senior Software Engineer",
@@ -8349,8 +11165,41 @@
           "reports12m": 17,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/24/2026",
+              "11/20/2026",
+              "11/03/2026",
+              "10/26/2026",
+              "10/23/2026",
+              "10/03/2026",
+              "08/24/2026",
+              "07/10/2026",
+              "06/26/2026"
+            ],
+            "medianBase": 220000,
+            "medianTc": 422000,
+            "medianStock": 200000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 6,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/9",
+            "rowsTcInRange": "8/9",
+            "rowsStockInRange": "7/9",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.022,
+            "stockMedVsP50": 0.047,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "Staff Software Engineer",
@@ -8393,8 +11242,44 @@
           "confidence": "low",
           "flags": [
             "small sample (n=8)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "05/06/2026",
+              "02/28/2026",
+              "09/01/2025",
+              "08/27/2025",
+              "08/14/2025",
+              "03/10/2025",
+              "02/25/2025",
+              "01/06/2025",
+              "10/22/2024",
+              "10/16/2024"
+            ],
+            "medianBase": 264000,
+            "medianTc": 557000,
+            "medianStock": 292000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "7/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": 0.039,
+            "tcMedVsP50": 0.041,
+            "stockMedVsP50": 0.09,
+            "notes": [
+              "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -8478,8 +11363,43 @@
           "confidence": "low",
           "flags": [
             "small sample (n=9)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "08/21/2025",
+              "07/08/2025",
+              "02/29/2024",
+              "01/31/2024",
+              "12/04/2023",
+              "10/31/2023",
+              "01/06/2023",
+              "08/28/2022",
+              "08/04/2022"
+            ],
+            "medianBase": 190000,
+            "medianTc": 244000,
+            "medianStock": 52000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "7/9",
+            "rowsTcInRange": "9/9",
+            "rowsStockInRange": "6/9",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.0,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "only 0 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "L3",
@@ -8523,8 +11443,44 @@
           "reports12m": 8,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/08/2026",
+              "10/01/2026",
+              "07/06/2026",
+              "05/10/2026",
+              "04/21/2026",
+              "04/15/2026",
+              "03/24/2026",
+              "11/23/2025",
+              "11/01/2025"
+            ],
+            "medianBase": 260000,
+            "medianTc": 384000,
+            "medianStock": 100000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 2,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "6/9",
+            "rowsTcInRange": "9/9",
+            "rowsStockInRange": "7/9",
+            "baseMedVsP50": 0.016,
+            "tcMedVsP50": 0.113,
+            "stockMedVsP50": 0.124,
+            "notes": [
+              "dated-row TC median 384000 is 11% from the page p50 345000; kept the page number (n=16 is the larger sample, and some pages label stock as first-year rather than annualized).",
+              "only 2 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "L4",
@@ -8566,8 +11522,44 @@
           "reports12m": 1,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "08/30/2026",
+              "11/26/2025",
+              "06/13/2025",
+              "07/23/2024",
+              "06/12/2024",
+              "04/18/2024",
+              "10/11/2023",
+              "08/09/2023",
+              "03/09/2023",
+              "06/30/2022"
+            ],
+            "medianBase": 275000,
+            "medianTc": 478000,
+            "medianStock": 181250,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 0,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "8/10",
+            "baseMedVsP50": 0.019,
+            "tcMedVsP50": 0.004,
+            "stockMedVsP50": 0.119,
+            "notes": [
+              "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -8652,8 +11644,45 @@
           "reports12m": 26,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "11/20/2026",
+              "11/10/2026",
+              "09/04/2026",
+              "08/20/2026",
+              "07/31/2026",
+              "06/22/2026",
+              "06/19/2026",
+              "06/16/2026",
+              "06/11/2026"
+            ],
+            "medianBase": 203500,
+            "medianTc": 228750,
+            "medianStock": 40000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 4,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "8/10",
+            "rowsTcInRange": "9/10",
+            "rowsStockInRange": "6/9",
+            "baseMedVsP50": 0.1,
+            "tcMedVsP50": 0.026,
+            "stockMedVsP50": 0.0,
+            "notes": [
+              "dated-row base median 203500 is 10% from the page p50 185000; kept the page number.",
+              "only 4 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "senior": {
           "label": "Senior Engineer",
@@ -8698,8 +11727,43 @@
           "reports12m": 31,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 9,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "8 hours ago",
+              "10/23/2026",
+              "09/26/2026",
+              "08/28/2026",
+              "07/13/2026",
+              "07/08/2026",
+              "06/19/2026",
+              "06/17/2026",
+              "05/20/2026"
+            ],
+            "medianBase": 234000,
+            "medianTc": 274000,
+            "medianStock": 37500,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 3,
+            "nDatedWithParsedDate": 9,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "6/9",
+            "rowsTcInRange": "9/9",
+            "rowsStockInRange": "7/8",
+            "baseMedVsP50": -0.033,
+            "tcMedVsP50": -0.049,
+            "stockMedVsP50": -0.062,
+            "notes": [
+              "only 3 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         },
         "staff": {
           "label": "Staff Engineer",
@@ -8742,8 +11806,44 @@
           "confidence": "low",
           "flags": [
             "small sample (n=7)",
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "dated rows from the unlocked Levels.fyi view were checked (Dec 2, 2026); many of those rows are older, so this is a weaker recency check. Page percentiles kept."
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/18/2026",
+              "05/06/2026",
+              "04/16/2026",
+              "04/15/2026",
+              "03/31/2026",
+              "01/19/2026",
+              "12/09/2025",
+              "10/09/2025",
+              "10/07/2025",
+              "08/14/2025"
+            ],
+            "medianBase": 296000,
+            "medianTc": 398000,
+            "medianStock": 98000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 1,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "7/10",
+            "baseMedVsP50": -0.003,
+            "tcMedVsP50": -0.029,
+            "stockMedVsP50": -0.02,
+            "notes": [
+              "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
+            ],
+            "confirmsPage": false
+          }
         }
       }
     },
@@ -8826,8 +11926,42 @@
           "reports12m": 175,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "2 days ago",
+              "11/25/2026",
+              "11/21/2026",
+              "11/16/2026",
+              "11/14/2026",
+              "11/10/2026",
+              "11/08/2026",
+              "11/06/2026",
+              "11/06/2026"
+            ],
+            "medianBase": 151000,
+            "medianTc": 155500,
+            "medianStock": null,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "0/0",
+            "baseMedVsP50": 0.0,
+            "tcMedVsP50": 0.01,
+            "stockMedVsP50": null,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "senior": {
           "label": "Senior Software Eng",
@@ -8871,8 +12005,42 @@
           "reports12m": 238,
           "confidence": "low",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "11/25/2026",
+              "11/25/2026",
+              "11/22/2026",
+              "11/22/2026",
+              "11/19/2026",
+              "11/18/2026",
+              "11/14/2026",
+              "11/14/2026",
+              "11/12/2026",
+              "11/11/2026"
+            ],
+            "medianBase": 176500,
+            "medianTc": 182500,
+            "medianStock": null,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "0/0",
+            "baseMedVsP50": -0.008,
+            "tcMedVsP50": 0.014,
+            "stockMedVsP50": null,
+            "notes": [],
+            "confirmsPage": true
+          }
         },
         "staff": {
           "label": "Lead Software Eng",
@@ -8917,8 +12085,42 @@
           "reports12m": 104,
           "confidence": "medium",
           "flags": [
-            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check"
-          ]
+            "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+          ],
+          "unlockCheck": {
+            "source": "research/levels-unlocked-staff-dec2.md",
+            "fetched": "2026-12-02",
+            "nDated": 10,
+            "nOwnExcluded": 0,
+            "rowDates": [
+              "2 days ago",
+              "11/25/2026",
+              "11/23/2026",
+              "11/17/2026",
+              "11/14/2026",
+              "10/28/2026",
+              "10/22/2026",
+              "10/21/2026",
+              "10/18/2026",
+              "10/15/2026"
+            ],
+            "medianBase": 199000,
+            "medianTc": 220000,
+            "medianStock": 5000,
+            "stockLabel": "annualized stock",
+            "nRecentSinceSep2026": 10,
+            "nDatedWithParsedDate": 10,
+            "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
+            "rowsBaseInRange": "9/10",
+            "rowsTcInRange": "10/10",
+            "rowsStockInRange": "0/3",
+            "baseMedVsP50": -0.005,
+            "tcMedVsP50": 0.0,
+            "stockMedVsP50": null,
+            "notes": [],
+            "confirmsPage": true
+          }
         }
       }
     }
