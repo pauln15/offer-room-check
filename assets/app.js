@@ -102,21 +102,25 @@
       var c = company($("company").value);
       inp.value = c ? c.name : "";
     }
+    function listCap() {
+      var row = 48, pad = 14, maxRows = window.innerWidth < 768 ? 8 : 10;
+      return { row: row, pad: pad, cap: row * maxRows + pad };
+    }
     function fitList() {
+      // In-flow list: it pushes the Level / location row down instead of covering it.
+      // No page scroll here. Only shrink when a virtual keyboard would cover the list.
+      list.style.top = "";
+      list.style.bottom = "";
+      var cap = listCap();
       var vv = window.visualViewport;
       var r = inp.getBoundingClientRect();
-      var top = vv ? vv.offsetTop : 0;
       var bottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
-      var below = bottom - r.bottom - 10;
-      var above = r.top - top - 10;
-      if (below >= 160 || below >= above) {
-        list.style.top = "100%";
-        list.style.bottom = "auto";
-        list.style.maxHeight = Math.max(132, Math.min(320, below)) + "px";
+      var below = bottom - r.bottom - 12;
+      var keyboardish = vv && vv.height < window.innerHeight - 80;
+      if (keyboardish && below >= cap.row * 3 + cap.pad) {
+        list.style.maxHeight = Math.min(cap.cap, below) + "px";
       } else {
-        list.style.bottom = "100%";
-        list.style.top = "auto";
-        list.style.maxHeight = Math.max(132, Math.min(320, above)) + "px";
+        list.style.maxHeight = cap.cap + "px";
       }
     }
     function renderList() {
@@ -144,7 +148,11 @@
       var actEl = $("company-opt-" + rows[combo.active].id);
       if (actEl) {
         inp.setAttribute("aria-activedescendant", actEl.id);
-        actEl.scrollIntoView({ block: "nearest" });
+        if (list.scrollHeight > list.clientHeight) {
+          var lr = list.getBoundingClientRect(), ar = actEl.getBoundingClientRect();
+          if (ar.bottom > lr.bottom) list.scrollTop += ar.bottom - lr.bottom;
+          else if (ar.top < lr.top) list.scrollTop -= lr.top - ar.top;
+        }
       }
     }
     function open() {
@@ -154,10 +162,6 @@
       list.hidden = false;
       inp.setAttribute("aria-expanded", "true");
       combo.active = -1;
-      if (window.innerWidth < 768) {
-        var field = wrap.closest(".company-field") || wrap;
-        field.scrollIntoView({ block: "start", behavior: reduceMotion() ? "auto" : "smooth" });
-      }
       requestAnimationFrame(function () { fitList(); renderList(); });
     }
     function pick(id) {
@@ -777,7 +781,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202i", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202j", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {
