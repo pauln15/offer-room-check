@@ -24,7 +24,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=20261202g">
+<link rel="stylesheet" href="assets/style.css?v=20261202h">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Offer Room Check","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free offer negotiation checker for software engineers with a live tech offer."}
 </script>
@@ -65,24 +65,29 @@
           </div>
           <p class="sub">Rough numbers are fine. Type 185k or 185000. Your gap updates as you type.</p>
 
-          <div class="row keep">
-            <div class="field">
-              <label for="company">Company</label>
-              <select id="company" name="company" required></select>
+          <div class="field company-field">
+            <label for="company-input">Company</label>
+            <div class="combo" id="company-combo">
+              <input id="company-input" type="text" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="company-list" aria-haspopup="listbox" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Type a company">
+              <button type="button" class="combo-toggle" id="company-toggle" tabindex="-1" aria-label="Show companies"></button>
+              <ul id="company-list" role="listbox" hidden></ul>
             </div>
+            <select id="company" name="company" class="sr-only" tabindex="-1" aria-hidden="true"></select>
+          </div>
+          <div class="row keep">
             <div class="field">
               <label for="level">Level</label>
               <select id="level" name="level" required disabled><option value="">Pick company</option></select>
             </div>
-          </div>
-          <div class="field">
-            <label for="metro">Where is the job?</label>
-            <select id="metro" name="metro">
-              <option value="sf">San Francisco Bay Area</option>
-              <option value="sea">Seattle area</option>
-              <option value="nyc">New York City area</option>
-              <option value="us">Somewhere else in the US, or remote</option>
-            </select>
+            <div class="field">
+              <label for="metro">Where is the job?</label>
+              <select id="metro" name="metro">
+                <option value="sf">San Francisco Bay Area</option>
+                <option value="sea">Seattle area</option>
+                <option value="nyc">New York City area</option>
+                <option value="us">Somewhere else in the US, or remote</option>
+              </select>
+            </div>
           </div>
           <div class="row keep">
             <div class="field">
@@ -110,20 +115,6 @@
             <div class="pct"><input id="bonus" name="bonus" inputmode="decimal" autocomplete="off" placeholder="15" aria-describedby="bonus-echo"><span class="suffix">%</span></div>
             <div class="echo" id="bonus-echo" aria-live="off">Pick a company and we'll fill in its usual target. Change it if your offer letter says otherwise.</div>
           </div>
-          <details class="more" id="competing-wrap">
-            <summary>I have another offer too <span class="hint">(optional)</span></summary>
-            <div class="row" style="margin-top:12px">
-              <div class="field">
-                <label for="comp-company">Other company</label>
-                <input id="comp-company" name="compCompany" autocomplete="off" placeholder="e.g. Google">
-              </div>
-              <div class="field">
-                <label for="comp-total">Its first-year total</label>
-                <div class="money"><span class="prefix">$</span><input id="comp-total" name="compTotal" inputmode="decimal" autocomplete="off" placeholder="420k" aria-describedby="comp-echo"></div>
-                <div class="echo" id="comp-echo" aria-live="off"></div>
-              </div>
-            </div>
-          </details>
           <div class="error hidden" id="form-error" role="alert"></div>
           <button class="btn btn-primary btn-block" type="submit" id="show-gap">Show my gap</button>
           <p class="privacy-note">Your numbers never leave this page. Nothing is stored or sent.</p>
@@ -142,6 +133,21 @@
           </div>
         </div>
         <section id="results" class="hidden" aria-label="Your gap" tabindex="-1"></section>
+        <details class="card competing-card hidden" id="competing-wrap">
+          <summary>Have a competing offer? <span class="hint">Adding it can raise your gap</span></summary>
+          <p class="competing-why">If another offer pays more in year one, the high end of this estimate can go up. That leverage also goes into the help request if you send one. Optional.</p>
+          <div class="row" style="margin-top:12px">
+            <div class="field">
+              <label for="comp-company">Other company</label>
+              <input id="comp-company" name="compCompany" form="offer-form" autocomplete="off" placeholder="e.g. Google">
+            </div>
+            <div class="field">
+              <label for="comp-total">Its first-year total</label>
+              <div class="money"><span class="prefix">$</span><input id="comp-total" name="compTotal" form="offer-form" inputmode="decimal" autocomplete="off" placeholder="420k" aria-describedby="comp-echo"></div>
+              <div class="echo" id="comp-echo" aria-live="off"></div>
+            </div>
+          </div>
+        </details>
         <div class="sr-only" id="gap-status" role="status" aria-live="polite"></div>
       </div>
     </div>
@@ -159,24 +165,21 @@
 
       <div class="card cta" id="cta">
         <h2 id="help-title">Here's what you get</h2>
-        <p class="sub">Seeing the gap is the easy part. Closing it takes the right ask, in the right order, at the right time. I do that with you, and you stay anonymous.</p>
+        <p class="sub">I help you close the gap with the right ask, in the right order.</p>
         <ul class="offer-list">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Your offer, read straight.</b> Which parts have room, and the realistic ask for each.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>A word-for-word script.</b> What to say to your recruiter, in the right order, by email or on the call.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Coaching your way.</b> Email, a call, or Discord, whatever is most comfortable for you. On a call I walk you through what to say and how it will go.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>A word-for-word script.</b> What to say to your recruiter, in the right order.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Help with every reply.</b> Counters and pushback, until you sign.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Built around your deadline.</b> Tell me your date and we plan backwards from it.</span></li>
         </ul>
         <h3 class="mini">How it works</h3>
         <ol class="steps3">
-          <li><b>Send your offer and deadline.</b> One short form, below.</li>
-          <li><b>We agree on the ask.</b> I pick the order and write your script.</li>
-          <li><b>You send it.</b> I help with each reply until you sign.</li>
+          <li><span><b>Send this form.</b> Your offer and deadline.</span></li>
+          <li><span><b>I write your script.</b> The ask, in the right order.</span></li>
+          <li><span><b>You send it.</b> I stay with you until you sign.</span></li>
         </ol>
         <div class="price">
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pay only if your offer improves:</b> <span data-fee-pct>10</span>% of the first-year increase, capped at <b>$<span data-fee-cap>1,500</span></b>.</span></div>
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>$0 if it doesn't improve.</b> Nothing up front.</span></div>
-          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Anonymous.</b> No real name, LinkedIn or employer needed. Your numbers stay in your browser until you send this form.</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pay only if your offer improves:</b> <span data-fee-pct>10</span>% of the first-year increase, capped at <b>$<span data-fee-cap>1,500</span></b>. <b>$0 if it doesn't improve.</b> Nothing up front.</span></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Anonymous.</b> No real name, LinkedIn or employer needed.</span></div>
         </div>
         <div class="fee-example" id="fee-example"></div>
 
@@ -202,7 +205,7 @@
               <label><input type="radio" name="way" value="Call (voice or video)"><span>A call</span></label>
               <label><input type="radio" name="way" value="Discord"><span>Discord</span></label>
             </div>
-            <div class="hint" style="margin-top:6px">For Discord, add your username in the note below.</div>
+            <div class="hint" id="way-hint" style="margin-top:6px"></div>
           </fieldset>
           <details class="more note-more">
             <summary>Add a note <span class="hint">(optional)</span></summary>
@@ -212,7 +215,7 @@
             </div>
           </details>
           <div class="error hidden" id="help-error" role="alert"></div>
-          <button class="btn btn-primary btn-block" type="submit" style="margin-top:8px">Close my gap</button>
+          <button class="btn btn-primary btn-block" type="submit" style="margin-top:8px">Get my script</button>
           <p class="privacy-note">This form is the only thing on the page that sends anything. Used only to reply to you.</p>
         </form>
         <div class="success hidden" id="help-success" role="status" tabindex="-1">
@@ -256,7 +259,7 @@
 </footer>
 
 <noscript><div class="wrap"><p>This checker needs JavaScript to run in your browser.</p></div></noscript>
-<script src="assets/config.js?v=20261202g"></script>
-<script src="assets/app.js?v=20261202g"></script>
+<script src="assets/config.js?v=20261202h"></script>
+<script src="assets/app.js?v=20261202h"></script>
 </body>
 </html>

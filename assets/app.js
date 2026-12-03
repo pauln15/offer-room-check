@@ -56,20 +56,155 @@
 
   function company(id) { return DATA.companies.filter(function (c) { return c.id === id; })[0]; }
 
+  function sortedCompanies() {
+    return DATA.companies.slice().sort(function (a, b) {
+      return a.name.localeCompare(b.name, "en", { sensitivity: "base" });
+    });
+  }
   function fillCompanies() {
     var sel = $("company");
-    var groups = [], by = {};
-    DATA.companies.forEach(function (c) {
-      var g = c.group || "Companies";
-      if (!by[g]) { by[g] = []; groups.push(g); }
-      by[g].push(c);
-    });
-    sel.innerHTML = '<option value="" disabled selected>Choose</option>' + groups.map(function (g) {
-      return '<optgroup label="' + esc(g) + '">' + by[g].map(function (c) {
-        return '<option value="' + c.id + '">' + esc(c.name) + "</option>";
-      }).join("") + "</optgroup>";
+    sel.innerHTML = '<option value=""></option>' + sortedCompanies().map(function (c) {
+      return '<option value="' + c.id + '">' + esc(c.name) + "</option>";
     }).join("");
+    setupCombo();
     fillLevels();
+  }
+  function highlightMatch(name, q) {
+    if (!q) return esc(name);
+    var i = name.toLowerCase().indexOf(q.toLowerCase());
+    if (i < 0) return esc(name);
+    return esc(name.slice(0, i)) + "<mark>" + esc(name.slice(i, i + q.length)) + "</mark>" + esc(name.slice(i + q.length));
+  }
+  function setCompany(id, opts) {
+    opts = opts || {};
+    var c = company(id);
+    var inp = $("company-input");
+    $("company").value = c ? c.id : "";
+    if (inp && !opts.keepText) inp.value = c ? c.name : (opts.text || "");
+    fillLevels();
+    if (!opts.silent) schedule();
+  }
+  var combo = { open: false, active: -1, shown: [] };
+  function setupCombo() {
+    var inp = $("company-input"), list = $("company-list"), tog = $("company-toggle"), wrap = $("company-combo");
+    if (!inp || inp.dataset.ready) return;
+    inp.dataset.ready = "1";
+    function close(restore) {
+      if (!combo.open) { if (restore) restoreLabel(); return; }
+      combo.open = false;
+      wrap.classList.remove("open");
+      list.hidden = true;
+      inp.setAttribute("aria-expanded", "false");
+      inp.removeAttribute("aria-activedescendant");
+      if (restore) restoreLabel();
+    }
+    function restoreLabel() {
+      var c = company($("company").value);
+      inp.value = c ? c.name : "";
+    }
+    function fitList() {
+      var vv = window.visualViewport;
+      var r = inp.getBoundingClientRect();
+      var top = vv ? vv.offsetTop : 0;
+      var bottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
+      var below = bottom - r.bottom - 10;
+      var above = r.top - top - 10;
+      if (below >= 160 || below >= above) {
+        list.style.top = "100%";
+        list.style.bottom = "auto";
+        list.style.maxHeight = Math.max(132, Math.min(320, below)) + "px";
+      } else {
+        list.style.bottom = "100%";
+        list.style.top = "auto";
+        list.style.maxHeight = Math.max(132, Math.min(320, above)) + "px";
+      }
+    }
+    function renderList() {
+      var q = inp.value.trim();
+      var all = sortedCompanies();
+      var sel = $("company").value;
+      var rows = q ? all.filter(function (c) { return c.name.toLowerCase().indexOf(q.toLowerCase()) >= 0; }) : all;
+      combo.shown = rows;
+      if (!rows.length) {
+        list.innerHTML = '<li class="combo-empty" role="presentation">No companies match "' + esc(q) + '".</li>';
+        combo.active = -1;
+        inp.removeAttribute("aria-activedescendant");
+        return;
+      }
+      if (combo.active < 0 || combo.active >= rows.length) {
+        var i = 0;
+        rows.forEach(function (c, n) { if (c.id === sel) i = n; });
+        combo.active = i;
+      }
+      list.innerHTML = rows.map(function (c, n) {
+        var on = c.id === sel;
+        var act = n === combo.active;
+        return '<li class="combo-opt' + (act ? " is-active" : "") + '" role="option" id="company-opt-' + esc(c.id) + '" data-id="' + esc(c.id) + '" aria-selected="' + on + '"><span>' + highlightMatch(c.name, q) + "</span></li>";
+      }).join("");
+      var actEl = $("company-opt-" + rows[combo.active].id);
+      if (actEl) {
+        inp.setAttribute("aria-activedescendant", actEl.id);
+        actEl.scrollIntoView({ block: "nearest" });
+      }
+    }
+    function open() {
+      if (combo.open) { fitList(); renderList(); return; }
+      combo.open = true;
+      wrap.classList.add("open");
+      list.hidden = false;
+      inp.setAttribute("aria-expanded", "true");
+      combo.active = -1;
+      if (window.innerWidth < 768) {
+        var field = wrap.closest(".company-field") || wrap;
+        field.scrollIntoView({ block: "start", behavior: reduceMotion() ? "auto" : "smooth" });
+      }
+      requestAnimationFrame(function () { fitList(); renderList(); });
+    }
+    function pick(id) {
+      setCompany(id);
+      close(true);
+      if (window.innerWidth < 768) inp.blur();
+      else $("level").focus();
+    }
+    inp.addEventListener("focus", function () { open(); });
+    inp.addEventListener("click", function () { open(); });
+    inp.addEventListener("input", function () {
+      open();
+      combo.active = 0;
+      renderList();
+    });
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        if (!combo.open) open();
+        var n = combo.shown.length;
+        if (!n) return;
+        combo.active = e.key === "ArrowDown" ? (combo.active + 1) % n : (combo.active - 1 + n) % n;
+        renderList();
+      } else if (e.key === "Enter") {
+        if (combo.open && combo.shown[combo.active]) { e.preventDefault(); pick(combo.shown[combo.active].id); }
+      } else if (e.key === "Escape") {
+        e.preventDefault();
+        close(true);
+        inp.blur();
+      } else if (e.key === "Home" && combo.open) {
+        e.preventDefault(); combo.active = 0; renderList();
+      } else if (e.key === "End" && combo.open) {
+        e.preventDefault(); combo.active = combo.shown.length - 1; renderList();
+      }
+    });
+    tog.addEventListener("mousedown", function (e) { e.preventDefault(); if (combo.open) close(true); else { inp.focus(); open(); } });
+    list.addEventListener("mousedown", function (e) {
+      var li = e.target.closest(".combo-opt");
+      if (li && li.getAttribute("data-id")) { e.preventDefault(); pick(li.getAttribute("data-id")); }
+    });
+    document.addEventListener("click", function (e) { if (combo.open && !wrap.contains(e.target)) close(true); });
+    function onFit() { if (combo.open) fitList(); }
+    window.addEventListener("resize", onFit);
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener("resize", onFit);
+      window.visualViewport.addEventListener("scroll", onFit);
+    }
   }
   function levelKeys(c) { return c.levelOrder || ["mid", "senior"]; }
   function fillLevels() {
@@ -394,6 +529,7 @@
     el.classList.remove("hidden", "stale");
     $("results-empty").classList.add("hidden");
     $("help").classList.remove("hidden");
+    $("competing-wrap").classList.remove("hidden");
     morph(el);
     var numEl = $("gap-num");
     if (numEl) tween(numEl, prevNum, mid);
@@ -415,8 +551,8 @@
     var feePct = (CFG.FEE_PERCENT || 10) / 100, cap = CFG.FEE_CAP || 1500;
     var ex = state === "gap" ? mid : 0;
     $("fee-example").innerHTML = ex
-      ? "Example with your numbers: if we get you <b>+" + fmtK(ex) + "</b>, my fee is <b>" + fmt(Math.min(cap, ex * feePct)) + "</b> and you keep <b>" + fmt(ex - Math.min(cap, ex * feePct)) + "</b>. If nothing changes, you pay $0."
-      : "Even when an offer is strong, a sign-on or level ask often adds a few thousand. If nothing changes, you pay $0.";
+      ? "If we get you <b>+" + fmtK(ex) + "</b>, my fee is <b>" + fmt(Math.min(cap, ex * feePct)) + "</b> and you keep <b>" + fmt(ex - Math.min(cap, ex * feePct)) + "</b>."
+      : "Even a strong offer can move a little on sign-on or level. If nothing changes, you pay $0.";
 
     last = r;
     var sm = $("h-summary");
@@ -507,7 +643,7 @@
       fetch(CFG.FORM_ACTION_URL, { method: "POST", mode: "no-cors", body: body })
         .then(function () { showSuccess(); track("help-request"); })
         .catch(function () {
-          btn.disabled = false; btn.textContent = "Close my gap";
+          btn.disabled = false; btn.textContent = "Get my script";
           if (CFG.REQUEST_FORM_URL) {
             err.innerHTML = 'That didn\'t send. Check your connection and try again, or <a href="' + esc(prefillLink(payload)) + '" target="_blank" rel="noopener">open the form directly</a>.';
           } else err.textContent = "That didn't send. Check your connection and try again.";
@@ -535,8 +671,29 @@
     var s = $("help-success"); s.classList.remove("hidden"); s.focus();
   }
 
+
+  function updateWayHint() {
+    var way = (document.querySelector("#help-form input[name=way]:checked") || {}).value || "Email";
+    var hint = $("way-hint");
+    var notes = $("h-notes");
+    var more = document.querySelector("details.note-more");
+    if (!hint || !notes || !more) return;
+    if (/^Call/.test(way)) {
+      hint.textContent = "A phone number and your time zone help me reach you. Optional, and you can use a number that is not tied to your name.";
+      notes.placeholder = "Your phone number and a good time to call, plus your time zone";
+      more.open = true;
+    } else if (way === "Discord") {
+      hint.textContent = "Add your Discord username so I can find you. Optional.";
+      notes.placeholder = "Your Discord username";
+      more.open = true;
+    } else {
+      hint.textContent = "";
+      notes.placeholder = "Other interviews, what matters most to you, questions";
+    }
+  }
+
   function example() {
-    $("company").value = "meta"; fillLevels();
+    setCompany("meta", { silent: true });
     $("level").value = "senior"; $("bonus").value = 15; setBonus(company("meta"), "senior");
     $("metro").value = "sf";
     $("base").value = "205k"; $("signon").value = "0"; $("stock").value = "560k";
@@ -592,7 +749,13 @@
       $("data-updated").textContent = "Data updated " + d.toLocaleDateString("en-US", { month: "short", year: "numeric" });
     }
     fillCompanies();
-    $("company").addEventListener("change", function () { fillLevels(); schedule(); });
+    $("company").addEventListener("change", function () {
+      var c = company(this.value);
+      var inp = $("company-input");
+      if (inp && c && inp.value !== c.name) inp.value = c.name;
+      fillLevels();
+      schedule();
+    });
     $("level").addEventListener("change", function () { var c = company($("company").value); if (c) setBonus(c, $("level").value); $("stock-echo").textContent = stockEcho(); schedule(); });
     $("metro").addEventListener("change", schedule);
     ["base", "signon"].forEach(function (k) { $(k).addEventListener("input", function () { echo(k, k + "-echo"); schedule(); }); });
@@ -603,6 +766,8 @@
     document.querySelectorAll(".seg button").forEach(function (b) { b.addEventListener("click", function () { setStockMode(b.getAttribute("data-stock")); schedule(); }); });
     $("offer-form").addEventListener("submit", onSubmit);
     $("help-form").addEventListener("submit", onHelp);
+    document.querySelectorAll("#help-form input[name=way]").forEach(function (r) { r.addEventListener("change", updateWayHint); });
+    updateWayHint();
     $("h-summary").addEventListener("input", function () { this.dataset.edited = "1"; });
     $("try-example").addEventListener("click", example);
     document.addEventListener("click", function (e) {
@@ -612,7 +777,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202g", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202h", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {
@@ -622,5 +787,5 @@
     });
 
   // Expose for tests only
-  window.__ORC__ = { parseMoney: parseMoney, compute: compute, company: function (id) { return company(id); } };
+  window.__ORC__ = { parseMoney: parseMoney, compute: compute, company: function (id) { return company(id); }, setCompany: setCompany, sortedCompanies: sortedCompanies };
 })();
