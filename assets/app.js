@@ -383,7 +383,7 @@
     var pct = CFG.FEE_PERCENT || 10, cap = (CFG.FEE_CAP || 1500).toLocaleString("en-US");
     var h = '<div class="cta-block cta-' + where + '">';
     h += '<a class="btn btn-primary btn-block btn-cta ' + (where === "hero" ? "hero-cta" : "repeat-cta") + '" href="#cta" role="button"><span>' + label + "</span>" + ARROW + "</a>";
-    h += '<ul class="cta-notes hero-why"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pay only if your offer improves:</b> ' + pct + "% of the first-year increase, capped at $" + cap + ". $0 if it doesn't improve.</span></li>";
+    h += '<ul class="cta-notes hero-why"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Pay only if your offer improves:</b> ' + pct + "% of the first-year increase, never more than $" + cap + ". $0 if it doesn't improve.</span></li>";
     h += '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Most offers come with a deadline. Ask before you reply to the recruiter.</span></li></ul></div>';
     return h;
   }
@@ -781,7 +781,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202j", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202k", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {
