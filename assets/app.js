@@ -647,7 +647,7 @@
       fetch(CFG.FORM_ACTION_URL, { method: "POST", mode: "no-cors", body: body })
         .then(function () { showSuccess(); track("help-request"); })
         .catch(function () {
-          btn.disabled = false; btn.textContent = "Get my script";
+          btn.disabled = false; btn.textContent = "Start my negotiation";
           if (CFG.REQUEST_FORM_URL) {
             err.innerHTML = 'That didn\'t send. Check your connection and try again, or <a href="' + esc(prefillLink(payload)) + '" target="_blank" rel="noopener">open the form directly</a>.';
           } else err.textContent = "That didn't send. Check your connection and try again.";
@@ -781,7 +781,7 @@
     stickyCTA();
   }
 
-  fetch("data/comp.json?v=20261202k", { cache: "no-cache" })
+  fetch("data/comp.json?v=20261202l", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(init)
     .catch(function () {
