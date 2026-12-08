@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-08",
   "caps": {
     "low": 0.06,
     "high": 0.2,
@@ -141,6 +141,24 @@
             "stockMedVsP50": 0.013,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 45,
+            "nRows180d": 45,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-10-09",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 188000,
+              "tc": 302000,
+              "stockYr": 95000
+            },
+            "tcP50VsPage": 0.013,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -203,7 +221,8 @@
           },
           "confidence": "high",
           "flags": [
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.0 (n=15) differs from kept Levels.fyi metro factor 0.94"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -233,6 +252,24 @@
             "stockMedVsP50": 0.144,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 43,
+            "nRows180d": 43,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-10-28",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 230000,
+              "tc": 434000,
+              "stockYr": 200000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
@@ -270,7 +307,8 @@
           },
           "metroFactor": {
             "sf": 0.96,
-            "nyc": 1.03
+            "nyc": 1.03,
+            "sea": 0.94
           },
           "secondaryDates": [
             "2025-11-18",
@@ -281,7 +319,9 @@
           "reports12m": 380,
           "confidence": "high",
           "flags": [
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.03 (n=25) differs from kept Levels.fyi metro factor 0.96",
+            "deep rows (Dec 8, 2026): metro factor sea added from 10 rows (0.94)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -315,6 +355,24 @@
             "stockMedVsP50": -0.083,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 46,
+            "nRows180d": 46,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-10-09",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 270000,
+              "tc": 670000,
+              "stockYr": 360000
+            },
+            "tcP50VsPage": -0.015,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         }
       }
@@ -452,6 +510,24 @@
             "stockMedVsP50": -0.056,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 38,
+            "nRows180d": 38,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2026-11-03",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 200000,
+              "tc": 323000,
+              "stockYr": 96000
+            },
+            "tcP50VsPage": 0.025,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -542,29 +618,47 @@
             "stockMedVsP50": -0.1,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 42,
+            "nRows180d": 42,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-11-03",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 232000,
+              "tc": 419000,
+              "stockYr": 150000
+            },
+            "tcP50VsPage": -0.007,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
           "label": "L6",
           "available": true,
-          "n": 7,
+          "n": 48,
           "base": {
-            "p25": 220000,
-            "p50": 234000,
-            "p75": 285000,
-            "p90": 285000
+            "p25": 235000,
+            "p50": 256000,
+            "p75": 286000,
+            "p90": 292000
           },
           "stockYr": {
-            "p25": 200000,
-            "p50": 272000,
-            "p75": 300000,
-            "p90": 360000
+            "p25": 206000,
+            "p50": 294000,
+            "p75": 364000,
+            "p90": 481000
           },
           "tc": {
-            "p25": 470000,
-            "p50": 580000,
-            "p75": 617000,
-            "p90": 632000
+            "p25": 513000,
+            "p50": 600000,
+            "p75": 684000,
+            "p90": 781000
           },
           "bonusAmt": {
             "p25": 0,
@@ -626,6 +720,45 @@
               "dated-row base median 269000 is 15% from the page p50 234000; kept the page number."
             ],
             "confirmsPage": false
+          },
+          "pageStats": {
+            "n": 7,
+            "base": {
+              "p25": 220000,
+              "p50": 234000,
+              "p75": 285000,
+              "p90": 285000
+            },
+            "stockYr": {
+              "p25": 200000,
+              "p50": 272000,
+              "p75": 300000,
+              "p90": 360000
+            },
+            "tc": {
+              "p25": 470000,
+              "p50": 580000,
+              "p75": 617000,
+              "p90": 632000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 48,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-08-10",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 279000,
+              "tc": 620000,
+              "stockYr": 315000
+            },
+            "tcP50VsPage": 0.069,
+            "action": "blended 50/50 (page n=7 + 48 fresh rows)"
           }
         }
       }
@@ -760,6 +893,24 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 37,
+            "nRows180d": 37,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2026-11-26",
+              "2026-12-05"
+            ],
+            "rowMedians": {
+              "base": 180000,
+              "tc": 260000,
+              "stockYr": 90000
+            },
+            "tcP50VsPage": -0.019,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -822,7 +973,8 @@
           "flags": [
             "stock 86250/yr (grant 345000) outside Levels.fyi stock p10-p90 126000-250000 (https://www.teamblind.com/post/amazon-l6-offer-a70ecd52, 2026-05-15)",
             "recent offers show stock outside the Levels.fyi range (1 of 1)",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.04 (n=10) differs from kept Levels.fyi metro factor 1.11"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -852,29 +1004,47 @@
             "stockMedVsP50": 0.031,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 38,
+            "nRows180d": 38,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-11-11",
+              "2026-12-03"
+            ],
+            "rowMedians": {
+              "base": 218000,
+              "tc": 400000,
+              "stockYr": 178000
+            },
+            "tcP50VsPage": 0.058,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
           "label": "Principal SDE (L7)",
           "available": true,
-          "n": 7,
+          "n": 39,
           "base": {
-            "p25": 240000,
-            "p50": 250000,
-            "p75": 264000,
-            "p90": 269000
+            "p25": 245000,
+            "p50": 255000,
+            "p75": 267000,
+            "p90": 284000
           },
           "stockYr": {
-            "p25": 250000,
-            "p50": 270000,
-            "p75": 470000,
-            "p90": 700000
+            "p25": 275000,
+            "p50": 325000,
+            "p75": 460000,
+            "p90": 635000
           },
           "tc": {
-            "p25": 500000,
-            "p50": 509000,
-            "p75": 734000,
-            "p90": 950000
+            "p25": 535000,
+            "p50": 580000,
+            "p75": 735000,
+            "p90": 906000
           },
           "bonusAmt": {
             "p25": 0,
@@ -888,7 +1058,8 @@
             "lastReviewed": "2026-11-17"
           },
           "metroFactor": {
-            "sf": 1.15
+            "sf": 1.15,
+            "sea": 0.95
           },
           "secondaryDates": [
             "2026-07-06"
@@ -899,8 +1070,48 @@
           "confidence": "low",
           "flags": [
             "base 300000 outside Levels.fyi base p10-p90 230000-269000 (https://www.reddit.com/r/OfferEngineering/comments/1uoy95q/amazon_agi_jul_2026_l7_swe_offer_115m_firstyear/, 2026-07-06)",
-            "small sample (n=7)"
-          ]
+            "small sample (n=7)",
+            "deep rows (Dec 8, 2026): metro factor sea added from 28 rows (0.95)"
+          ],
+          "pageStats": {
+            "n": 7,
+            "base": {
+              "p25": 240000,
+              "p50": 250000,
+              "p75": 264000,
+              "p90": 269000
+            },
+            "stockYr": {
+              "p25": 250000,
+              "p50": 270000,
+              "p75": 470000,
+              "p90": 700000
+            },
+            "tc": {
+              "p25": 500000,
+              "p50": 509000,
+              "p75": 734000,
+              "p90": 950000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 39,
+            "nRows180d": 39,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-06-16",
+              "2026-10-25"
+            ],
+            "rowMedians": {
+              "base": 260000,
+              "tc": 650000,
+              "stockYr": 380000
+            },
+            "tcP50VsPage": 0.277,
+            "action": "blended 50/50 (page n=7 + 39 fresh rows)"
+          }
         }
       }
     },
@@ -950,10 +1161,10 @@
         "mid": {
           "label": "ICT3",
           "available": true,
-          "n": 11,
+          "n": 46,
           "base": {
             "p25": 165000,
-            "p50": 178000,
+            "p50": 177000,
             "p75": 182000,
             "p90": 190000
           },
@@ -961,13 +1172,13 @@
             "p25": 50000,
             "p50": 60000,
             "p75": 80000,
-            "p90": 105000
+            "p90": 100000
           },
           "tc": {
             "p25": 230000,
-            "p50": 238000,
-            "p75": 280000,
-            "p90": 302000
+            "p50": 243000,
+            "p75": 277000,
+            "p90": 300000
           },
           "bonusAmt": {
             "p25": 0,
@@ -1004,7 +1215,8 @@
           },
           "confidence": "medium",
           "flags": [
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.01 (n=28) differs from kept Levels.fyi metro factor 1.09"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -1034,6 +1246,45 @@
             "stockMedVsP50": -0.042,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 11,
+            "base": {
+              "p25": 165000,
+              "p50": 178000,
+              "p75": 182000,
+              "p90": 190000
+            },
+            "stockYr": {
+              "p25": 50000,
+              "p50": 60000,
+              "p75": 80000,
+              "p90": 105000
+            },
+            "tc": {
+              "p25": 230000,
+              "p50": 238000,
+              "p75": 280000,
+              "p90": 302000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 46,
+            "nRows180d": 46,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-10-01",
+              "2026-11-24"
+            ],
+            "rowMedians": {
+              "base": 176000,
+              "tc": 248000,
+              "stockYr": 60000
+            },
+            "tcP50VsPage": 0.04,
+            "action": "blended 50/50 (page n=11 + 46 fresh rows)"
           }
         },
         "senior": {
@@ -1125,29 +1376,47 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 47,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-10-16",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 212000,
+              "tc": 350000,
+              "stockYr": 119000
+            },
+            "tcP50VsPage": 0.029,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
           "label": "ICT5",
           "available": true,
-          "n": 7,
+          "n": 47,
           "base": {
             "p25": 250000,
             "p50": 268000,
-            "p75": 345000,
-            "p90": 350000
+            "p75": 315000,
+            "p90": 325000
           },
           "stockYr": {
-            "p25": 250000,
-            "p50": 285000,
-            "p75": 300000,
-            "p90": 450000
+            "p25": 220000,
+            "p50": 282000,
+            "p75": 320000,
+            "p90": 432000
           },
           "tc": {
-            "p25": 484000,
-            "p50": 611000,
-            "p75": 720000,
-            "p90": 855000
+            "p25": 490000,
+            "p50": 606000,
+            "p75": 695000,
+            "p90": 800000
           },
           "bonusAmt": {
             "p25": 35000,
@@ -1161,7 +1430,8 @@
             "lastReviewed": "2026-11-15"
           },
           "metroFactor": {
-            "sea": 0.98
+            "sea": 0.98,
+            "sf": 1.01
           },
           "secondaryDates": [
             "2026-08-12"
@@ -1169,10 +1439,12 @@
           "secondaryChecked": 1,
           "secondaryAgree": 1,
           "reports12m": 162,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "small sample (n=7)",
-            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample",
+            "deep rows (Dec 8, 2026): metro factor sf added from 29 rows (1.01)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -1208,6 +1480,45 @@
               "dated-row TC median 511000 is -16% from the page p50 611000; kept the page number (n=7 is the larger sample, and some pages label stock as first-year rather than annualized)."
             ],
             "confirmsPage": false
+          },
+          "pageStats": {
+            "n": 7,
+            "base": {
+              "p25": 250000,
+              "p50": 268000,
+              "p75": 345000,
+              "p90": 350000
+            },
+            "stockYr": {
+              "p25": 250000,
+              "p50": 285000,
+              "p75": 300000,
+              "p90": 450000
+            },
+            "tc": {
+              "p25": 484000,
+              "p50": 611000,
+              "p75": 720000,
+              "p90": 855000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 47,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-09-25",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 268000,
+              "tc": 600000,
+              "stockYr": 280000
+            },
+            "tcP50VsPage": -0.018,
+            "action": "blended 50/50 (page n=7 + 47 fresh rows)"
           }
         }
       }
@@ -1275,24 +1586,24 @@
           "label": "L61",
           "tier": "SDE II",
           "available": true,
-          "n": 15,
+          "n": 47,
           "base": {
-            "p25": 148000,
+            "p25": 149000,
             "p50": 160000,
-            "p75": 165000,
+            "p75": 164000,
             "p90": 167000
           },
           "stockYr": {
-            "p25": 25000,
+            "p25": 24000,
             "p50": 25000,
-            "p75": 30000,
+            "p75": 32000,
             "p90": 40000
           },
           "tc": {
             "p25": 186000,
-            "p50": 193000,
-            "p75": 207000,
-            "p90": 215000
+            "p50": 194000,
+            "p75": 208000,
+            "p90": 220000
           },
           "bonusAmt": {
             "p25": 0,
@@ -1357,29 +1668,68 @@
             "stockMedVsP50": 0.06,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 15,
+            "base": {
+              "p25": 148000,
+              "p50": 160000,
+              "p75": 165000,
+              "p90": 167000
+            },
+            "stockYr": {
+              "p25": 25000,
+              "p50": 25000,
+              "p75": 30000,
+              "p90": 40000
+            },
+            "tc": {
+              "p25": 186000,
+              "p50": 193000,
+              "p75": 207000,
+              "p90": 215000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 47,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-09-08",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 160000,
+              "tc": 195000,
+              "stockYr": 25000
+            },
+            "tcP50VsPage": 0.01,
+            "action": "blended 50/50 (page n=15 + 47 fresh rows)"
           }
         },
         "l62": {
           "label": "L62",
           "tier": "SDE II",
           "available": true,
-          "n": 17,
+          "n": 46,
           "base": {
             "p25": 165000,
             "p50": 170000,
             "p75": 175000,
-            "p90": 185000
+            "p90": 183000
           },
           "stockYr": {
             "p25": 22000,
             "p50": 25000,
             "p75": 32000,
-            "p90": 40000
+            "p90": 39000
           },
           "tc": {
-            "p25": 200000,
-            "p50": 212000,
-            "p75": 220000,
+            "p25": 199000,
+            "p50": 210000,
+            "p75": 219000,
             "p90": 232000
           },
           "bonusAmt": {
@@ -1447,6 +1797,45 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 17,
+            "base": {
+              "p25": 165000,
+              "p50": 170000,
+              "p75": 175000,
+              "p90": 185000
+            },
+            "stockYr": {
+              "p25": 22000,
+              "p50": 25000,
+              "p75": 32000,
+              "p90": 40000
+            },
+            "tc": {
+              "p25": 200000,
+              "p50": 212000,
+              "p75": 220000,
+              "p90": 232000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 46,
+            "nRows180d": 46,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-09-21",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 169000,
+              "tc": 209000,
+              "stockYr": 25000
+            },
+            "tcP50VsPage": -0.014,
+            "action": "blended 50/50 (page n=17 + 46 fresh rows)"
           }
         },
         "l63": {
@@ -1543,6 +1932,24 @@
             "stockMedVsP50": 0.172,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 45,
+            "nRows180d": 45,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-10-16",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 182000,
+              "tc": 240000,
+              "stockYr": 32000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "l64": {
@@ -1636,30 +2043,48 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 48,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-09-27",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 200000,
+              "tc": 270000,
+              "stockYr": 40000
+            },
+            "tcP50VsPage": 0.034,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "l65": {
           "label": "L65",
           "tier": "Principal",
           "available": true,
-          "n": 9,
+          "n": 39,
           "base": {
-            "p25": 212000,
+            "p25": 209000,
             "p50": 220000,
-            "p75": 225000,
-            "p90": 230000
+            "p75": 228000,
+            "p90": 237000
           },
           "stockYr": {
-            "p25": 65000,
-            "p50": 65000,
-            "p75": 70000,
-            "p90": 95000
+            "p25": 64000,
+            "p50": 64000,
+            "p75": 78000,
+            "p90": 98000
           },
           "tc": {
             "p25": 315000,
-            "p50": 322000,
-            "p75": 335000,
-            "p90": 363000
+            "p50": 326000,
+            "p75": 343000,
+            "p90": 365000
           },
           "bonusAmt": {
             "p25": 40000,
@@ -1672,7 +2097,9 @@
             "fetched": "2026-12-01 23:07 PT",
             "lastReviewed": "2026-11-27"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sea": 0.99
+          },
           "secondaryDates": [
             "2025-12 (late 2025 cycle, Primly)",
             "2025-12-12"
@@ -1684,8 +2111,49 @@
           "flags": [
             "stock 33750/yr (grant 135000) outside Levels.fyi stock p10-p90 60000-95000 (https://www.reddit.com/r/leetcode/comments/1pkibrh/need_help_evaluating_microsoft_principal_swe_l65/, 2025-12-12)",
             "stock 200000/yr (grant 800000) outside Levels.fyi stock p10-p90 60000-95000 (https://primly.io/c/microsoft/thread/primly-human-microsoft-x-microsoft-staff-principal-comp-equity-2026, 2025-12 (late 2025 cycle, Primly))",
-            "small sample (n=9)"
-          ]
+            "small sample (n=9)",
+            "deep rows (Dec 8, 2026): stays low: rows agree, but an existing flag (approximate level mapping, or Blind/Reddit posts outside the page range) still applies",
+            "deep rows (Dec 8, 2026): metro factor sea added from 18 rows (0.99)"
+          ],
+          "pageStats": {
+            "n": 9,
+            "base": {
+              "p25": 212000,
+              "p50": 220000,
+              "p75": 225000,
+              "p90": 230000
+            },
+            "stockYr": {
+              "p25": 65000,
+              "p50": 65000,
+              "p75": 70000,
+              "p90": 95000
+            },
+            "tc": {
+              "p25": 315000,
+              "p50": 322000,
+              "p75": 335000,
+              "p90": 363000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 39,
+            "nRows180d": 39,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-08-19",
+              "2026-10-29"
+            ],
+            "rowMedians": {
+              "base": 220000,
+              "tc": 330000,
+              "stockYr": 64000
+            },
+            "tcP50VsPage": 0.025,
+            "action": "blended 50/50 (page n=9 + 39 fresh rows)"
+          }
         }
       }
     },
@@ -1819,17 +2287,35 @@
             "stockMedVsP50": null,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 48,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-07-06",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 342000,
+              "tc": 342000,
+              "stockYr": null
+            },
+            "tcP50VsPage": -0.023,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
           "label": "L5",
           "available": true,
-          "n": 12,
+          "n": 46,
           "base": {
-            "p25": 430000,
-            "p50": 500000,
-            "p75": 550000,
-            "p90": 600000
+            "p25": 441000,
+            "p50": 509000,
+            "p75": 560000,
+            "p90": 622000
           },
           "stockYr": {
             "p25": 0,
@@ -1838,10 +2324,10 @@
             "p90": 0
           },
           "tc": {
-            "p25": 430000,
-            "p50": 500000,
-            "p75": 550000,
-            "p90": 600000
+            "p25": 441000,
+            "p50": 509000,
+            "p75": 560000,
+            "p90": 622000
           },
           "bonusAmt": {
             "p25": 0,
@@ -1908,14 +2394,54 @@
             "stockMedVsP50": null,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 12,
+            "base": {
+              "p25": 430000,
+              "p50": 500000,
+              "p75": 550000,
+              "p90": 600000
+            },
+            "stockYr": {
+              "p25": 0,
+              "p50": 0,
+              "p75": 0,
+              "p90": 0
+            },
+            "tc": {
+              "p25": 430000,
+              "p50": 500000,
+              "p75": 550000,
+              "p90": 600000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 46,
+            "nRows180d": 46,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-10-06",
+              "2026-11-29"
+            ],
+            "rowMedians": {
+              "base": 518000,
+              "tc": 518000,
+              "stockYr": null
+            },
+            "tcP50VsPage": 0.036,
+            "action": "blended 50/50 (page n=12 + 46 fresh rows)"
           }
         },
         "staff": {
           "label": "L6",
-          "available": false,
-          "n": 4,
+          "available": true,
+          "n": 37,
           "flags": [
-            "too few public data points (n<5)"
+            "deep rows (Dec 8, 2026): shown from 37 dated rows (last 12 months); no Levels.fyi page percentiles exist for this level, so confidence is capped at medium",
+            "deep rows (Dec 8, 2026): metro factor sf added from 21 rows (1.0)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -1943,6 +2469,57 @@
             "stockNote": "cash only; no stock to compare",
             "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
             "confirmsPage": false
+          },
+          "base": {
+            "p25": 604000,
+            "p50": 720000,
+            "p75": 800000,
+            "p90": 900000
+          },
+          "tc": {
+            "p25": 604000,
+            "p50": 720000,
+            "p75": 800000,
+            "p90": 900000
+          },
+          "stockYr": {
+            "p25": 0,
+            "p50": 0,
+            "p75": 0,
+            "p90": 0
+          },
+          "bonusAmt": {
+            "p25": 0,
+            "p50": 0,
+            "p75": 0,
+            "p90": 0
+          },
+          "source": {
+            "url": "https://www.levels.fyi/companies/netflix/salaries/software-engineer/levels/l6",
+            "fetched": "2026-12-08 PT",
+            "lastReviewed": "2026-11-25"
+          },
+          "metroFactor": {
+            "sf": 1.0
+          },
+          "confidence": "medium",
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 37,
+            "nRows180d": 22,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-20",
+              "2026-11-25"
+            ],
+            "rowMedians": {
+              "base": 720000,
+              "tc": 720000,
+              "stockYr": null
+            },
+            "tcP50VsPage": null,
+            "action": "unhidden from 37 rows"
           }
         }
       }
@@ -1991,24 +2568,24 @@
         "mid": {
           "label": "E4",
           "available": true,
-          "n": 13,
+          "n": 26,
           "base": {
-            "p25": 166000,
-            "p50": 182000,
+            "p25": 172000,
+            "p50": 185000,
             "p75": 190000,
-            "p90": 192000
+            "p90": 194000
           },
           "stockYr": {
-            "p25": 59000,
-            "p50": 95000,
-            "p75": 100000,
-            "p90": 145000
+            "p25": 75000,
+            "p50": 98000,
+            "p75": 112000,
+            "p90": 148000
           },
           "tc": {
-            "p25": 256000,
-            "p50": 267000,
-            "p75": 290000,
-            "p90": 320000
+            "p25": 266000,
+            "p50": 280000,
+            "p75": 299000,
+            "p90": 336000
           },
           "bonusAmt": {
             "p25": 0,
@@ -2045,7 +2622,9 @@
           },
           "confidence": "medium",
           "flags": [
-            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.02 (n=17) differs from kept Levels.fyi metro factor 1.09",
+            "deep rows (Dec 8, 2026): row-implied sea factor 0.96 (n=14) differs from kept Levels.fyi metro factor 1.04"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -2076,29 +2655,68 @@
               "dated-row TC median 317200 is 19% from the page p50 267000; kept the page number (n=13 is the larger sample, and some pages label stock as first-year rather than annualized)."
             ],
             "confirmsPage": false
+          },
+          "pageStats": {
+            "n": 13,
+            "base": {
+              "p25": 166000,
+              "p50": 182000,
+              "p75": 190000,
+              "p90": 192000
+            },
+            "stockYr": {
+              "p25": 59000,
+              "p50": 95000,
+              "p75": 100000,
+              "p90": 145000
+            },
+            "tc": {
+              "p25": 256000,
+              "p50": 267000,
+              "p75": 290000,
+              "p90": 320000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 46,
+            "nRows180d": 26,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-03-10",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 184000,
+              "tc": 294000,
+              "stockYr": 100000
+            },
+            "tcP50VsPage": 0.094,
+            "action": "blended 50/50 (page n=13 + 26 fresh rows)"
           }
         },
         "senior": {
           "label": "E5",
           "available": true,
-          "n": 13,
+          "n": 24,
           "base": {
-            "p25": 200000,
-            "p50": 220000,
-            "p75": 230000,
-            "p90": 249000
+            "p25": 202000,
+            "p50": 221000,
+            "p75": 231000,
+            "p90": 246000
           },
           "stockYr": {
-            "p25": 150000,
-            "p50": 184000,
-            "p75": 300000,
-            "p90": 340000
+            "p25": 148000,
+            "p50": 167000,
+            "p75": 244000,
+            "p90": 298000
           },
           "tc": {
-            "p25": 375000,
-            "p50": 400000,
-            "p75": 497000,
-            "p90": 589000
+            "p25": 368000,
+            "p50": 392000,
+            "p75": 454000,
+            "p90": 539000
           },
           "bonusAmt": {
             "p25": 0,
@@ -2169,6 +2787,45 @@
               "dated-row stock median 232000 is 26% from the page p50 184000; kept the page number for the same reason."
             ],
             "confirmsPage": false
+          },
+          "pageStats": {
+            "n": 13,
+            "base": {
+              "p25": 200000,
+              "p50": 220000,
+              "p75": 230000,
+              "p90": 249000
+            },
+            "stockYr": {
+              "p25": 150000,
+              "p50": 184000,
+              "p75": 300000,
+              "p90": 340000
+            },
+            "tc": {
+              "p25": 375000,
+              "p50": 400000,
+              "p75": 497000,
+              "p90": 589000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 41,
+            "nRows180d": 24,
+            "outliersDropped": 5,
+            "rowDateRange": [
+              "2026-03-27",
+              "2026-11-22"
+            ],
+            "rowMedians": {
+              "base": 220000,
+              "tc": 386000,
+              "stockYr": 150000
+            },
+            "tcP50VsPage": -0.037,
+            "action": "blended 50/50 (page n=13 + 24 fresh rows)"
           }
         },
         "staff": {
@@ -2246,6 +2903,24 @@
             "stockMedVsP50": 0.008,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 21,
+            "nRows180d": 11,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-03-27",
+              "2026-11-12"
+            ],
+            "rowMedians": {
+              "base": 276000,
+              "tc": 554000,
+              "stockYr": 260000
+            },
+            "tcP50VsPage": 0.064,
+            "action": "page kept (only 11 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -2296,24 +2971,24 @@
         "mid": {
           "label": "L4 (SWE II)",
           "available": true,
-          "n": 10,
+          "n": 24,
           "base": {
-            "p25": 171000,
-            "p50": 177000,
-            "p75": 180000,
+            "p25": 174000,
+            "p50": 178000,
+            "p75": 186000,
             "p90": 200000
           },
           "stockYr": {
-            "p25": 65000,
+            "p25": 68000,
             "p50": 89000,
-            "p75": 112000,
+            "p75": 106000,
             "p90": 150000
           },
           "tc": {
-            "p25": 248000,
-            "p50": 265000,
-            "p75": 312000,
-            "p90": 330000
+            "p25": 257000,
+            "p50": 278000,
+            "p75": 310000,
+            "p90": 337000
           },
           "bonusAmt": {
             "p25": 0,
@@ -2350,7 +3025,8 @@
           },
           "confidence": "medium",
           "flags": [
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): row-implied sea factor 0.94 (n=11) differs from kept Levels.fyi metro factor 1.03"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -2380,29 +3056,68 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 10,
+            "base": {
+              "p25": 171000,
+              "p50": 177000,
+              "p75": 180000,
+              "p90": 200000
+            },
+            "stockYr": {
+              "p25": 65000,
+              "p50": 89000,
+              "p75": 112000,
+              "p90": 150000
+            },
+            "tc": {
+              "p25": 248000,
+              "p50": 265000,
+              "p75": 312000,
+              "p90": 330000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 50,
+            "nRows180d": 24,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-02-01",
+              "2026-11-05"
+            ],
+            "rowMedians": {
+              "base": 184000,
+              "tc": 290000,
+              "stockYr": 88000
+            },
+            "tcP50VsPage": 0.094,
+            "action": "blended 50/50 (page n=10 + 24 fresh rows)"
           }
         },
         "senior": {
           "label": "L5a (Senior)",
           "available": true,
-          "n": 19,
+          "n": 28,
           "base": {
             "p25": 216000,
-            "p50": 220000,
+            "p50": 221000,
             "p75": 230000,
-            "p90": 235000
+            "p90": 236000
           },
           "stockYr": {
-            "p25": 158000,
-            "p50": 180000,
-            "p75": 200000,
-            "p90": 220000
+            "p25": 157000,
+            "p50": 188000,
+            "p75": 201000,
+            "p90": 225000
           },
           "tc": {
-            "p25": 402000,
-            "p50": 425000,
-            "p75": 445000,
-            "p90": 486000
+            "p25": 404000,
+            "p50": 426000,
+            "p75": 448000,
+            "p90": 487000
           },
           "bonusAmt": {
             "p25": 0,
@@ -2469,6 +3184,45 @@
             "stockMedVsP50": 0.083,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 19,
+            "base": {
+              "p25": 216000,
+              "p50": 220000,
+              "p75": 230000,
+              "p90": 235000
+            },
+            "stockYr": {
+              "p25": 158000,
+              "p50": 180000,
+              "p75": 200000,
+              "p90": 220000
+            },
+            "tc": {
+              "p25": 402000,
+              "p50": 425000,
+              "p75": 445000,
+              "p90": 486000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 46,
+            "nRows180d": 28,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2026-03-24",
+              "2026-11-25"
+            ],
+            "rowMedians": {
+              "base": 224000,
+              "tc": 434000,
+              "stockYr": 195000
+            },
+            "tcP50VsPage": 0.002,
+            "action": "blended 50/50 (page n=19 + 28 fresh rows)"
           }
         },
         "staff": {
@@ -2504,7 +3258,9 @@
             "fetched": "2026-12-01 22:44 PT",
             "lastReviewed": "2026-11-17"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 1.0
+          },
           "secondaryDates": [
             "2026-10"
           ],
@@ -2515,7 +3271,8 @@
           "flags": [
             "stock 240000/yr (grant 960000) outside Levels.fyi stock p10-p90 320000-600000 (https://www.reddit.com/r/OfferEngineering/comments/1wsyy8d/uber_staff_718k_vs_stripe_staff_628k_which_one/, 2026-10)",
             "small sample (n=8)",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): metro factor sf added from 18 rows (1.0)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -2549,6 +3306,24 @@
             "stockMedVsP50": -0.014,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 29,
+            "nRows180d": 15,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-19",
+              "2026-11-17"
+            ],
+            "rowMedians": {
+              "base": 250000,
+              "tc": 650000,
+              "stockYr": 380000
+            },
+            "tcP50VsPage": 0.033,
+            "action": "page kept (only 15 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -2682,29 +3457,47 @@
             "stockMedVsP50": 0.133,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 12,
+            "nRows180d": 6,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-01-23",
+              "2026-11-24"
+            ],
+            "rowMedians": {
+              "base": 184000,
+              "tc": 309000,
+              "stockYr": 94000
+            },
+            "tcP50VsPage": 0.03,
+            "action": "page kept (only 6 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
           "label": "G9",
           "available": true,
-          "n": 10,
+          "n": 29,
           "base": {
-            "p25": 223000,
-            "p50": 240000,
-            "p75": 252000,
-            "p90": 270000
+            "p25": 226000,
+            "p50": 238000,
+            "p75": 250000,
+            "p90": 266000
           },
           "stockYr": {
-            "p25": 185000,
-            "p50": 200000,
-            "p75": 240000,
-            "p90": 250000
+            "p25": 182000,
+            "p50": 214000,
+            "p75": 245000,
+            "p90": 265000
           },
           "tc": {
-            "p25": 448000,
-            "p50": 470000,
-            "p75": 503000,
-            "p90": 548000
+            "p25": 450000,
+            "p50": 475000,
+            "p75": 512000,
+            "p90": 553000
           },
           "bonusAmt": {
             "p25": 0,
@@ -2771,6 +3564,45 @@
             "stockMedVsP50": 0.2,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 10,
+            "base": {
+              "p25": 223000,
+              "p50": 240000,
+              "p75": 252000,
+              "p90": 270000
+            },
+            "stockYr": {
+              "p25": 185000,
+              "p50": 200000,
+              "p75": 240000,
+              "p90": 250000
+            },
+            "tc": {
+              "p25": 448000,
+              "p50": 470000,
+              "p75": 503000,
+              "p90": 548000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 29,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-01-28",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 236000,
+              "tc": 494000,
+              "stockYr": 228000
+            },
+            "tcP50VsPage": 0.021,
+            "action": "blended 50/50 (page n=10 + 29 fresh rows)"
           }
         },
         "staff": {
@@ -2806,7 +3638,9 @@
             "fetched": "2026-12-01 22:44 PT",
             "lastReviewed": "2026-11-11"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 1.0
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
@@ -2814,7 +3648,8 @@
           "confidence": "low",
           "flags": [
             "small sample (n=9)",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): metro factor sf added from 25 rows (1.0)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -2848,6 +3683,24 @@
             "stockMedVsP50": 0.03,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 39,
+            "nRows180d": 16,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-08",
+              "2026-11-10"
+            ],
+            "rowMedians": {
+              "base": 270000,
+              "tc": 680000,
+              "stockYr": 350000
+            },
+            "tcP50VsPage": 0.096,
+            "action": "page kept (only 16 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -2980,29 +3833,47 @@
             "stockMedVsP50": 0.053,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 29,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-02-19",
+              "2026-11-23"
+            ],
+            "rowMedians": {
+              "base": 186000,
+              "tc": 276000,
+              "stockYr": 76000
+            },
+            "tcP50VsPage": 0.007,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
           "label": "L3",
           "available": true,
-          "n": 13,
+          "n": 29,
           "base": {
-            "p25": 205000,
-            "p50": 225000,
-            "p75": 230000,
-            "p90": 236000
+            "p25": 210000,
+            "p50": 228000,
+            "p75": 233000,
+            "p90": 239000
           },
           "stockYr": {
-            "p25": 125000,
+            "p25": 126000,
             "p50": 190000,
-            "p75": 250000,
-            "p90": 346000
+            "p75": 247000,
+            "p90": 325000
           },
           "tc": {
-            "p25": 380000,
-            "p50": 420000,
+            "p25": 378000,
+            "p50": 438000,
             "p75": 500000,
-            "p90": 608000
+            "p90": 598000
           },
           "bonusAmt": {
             "p25": 0,
@@ -3037,7 +3908,8 @@
           },
           "confidence": "medium",
           "flags": [
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): row-implied sf factor 0.93 (n=11) differs from kept Levels.fyi metro factor 1.0"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -3067,14 +3939,54 @@
             "stockMedVsP50": -0.026,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 13,
+            "base": {
+              "p25": 205000,
+              "p50": 225000,
+              "p75": 230000,
+              "p90": 236000
+            },
+            "stockYr": {
+              "p25": 125000,
+              "p50": 190000,
+              "p75": 250000,
+              "p90": 346000
+            },
+            "tc": {
+              "p25": 380000,
+              "p50": 420000,
+              "p75": 500000,
+              "p90": 608000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 44,
+            "nRows180d": 29,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2026-03-05",
+              "2026-11-26"
+            ],
+            "rowMedians": {
+              "base": 230000,
+              "tc": 434000,
+              "stockYr": 185000
+            },
+            "tcP50VsPage": 0.086,
+            "action": "blended 50/50 (page n=13 + 29 fresh rows)"
           }
         },
         "staff": {
           "label": "L4",
-          "available": false,
-          "n": 4,
+          "available": true,
+          "n": 17,
           "flags": [
-            "too few public data points (n<5)"
+            "deep rows (Dec 8, 2026): shown from 17 dated rows (last 12 months); no Levels.fyi page percentiles exist for this level, so confidence is capped at medium",
+            "deep rows (Dec 8, 2026): low confidence: only 17 rows; only 9 rows in the last 180 days"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -3102,6 +4014,55 @@
             "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
             "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
             "confirmsPage": false
+          },
+          "base": {
+            "p25": 260000,
+            "p50": 280000,
+            "p75": 300000,
+            "p90": 310000
+          },
+          "tc": {
+            "p25": 574000,
+            "p50": 680000,
+            "p75": 820000,
+            "p90": 960000
+          },
+          "stockYr": {
+            "p25": 232000,
+            "p50": 310000,
+            "p75": 420000,
+            "p90": 564000
+          },
+          "bonusAmt": {
+            "p25": 52000,
+            "p50": 60000,
+            "p75": 100000,
+            "p90": 120000
+          },
+          "source": {
+            "url": "https://www.levels.fyi/companies/stripe/salaries/software-engineer/levels/l4",
+            "fetched": "2026-12-08 PT",
+            "lastReviewed": "2026-11-11"
+          },
+          "metroFactor": {},
+          "confidence": "low",
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 17,
+            "nRows180d": 9,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-25",
+              "2026-11-11"
+            ],
+            "rowMedians": {
+              "base": 280000,
+              "tc": 680000,
+              "stockYr": 310000
+            },
+            "tcP50VsPage": null,
+            "action": "unhidden from 17 rows"
           }
         }
       }
@@ -3203,7 +4164,8 @@
           },
           "confidence": "medium",
           "flags": [
-            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)",
+            "deep rows (Dec 8, 2026): rows differ from page at TC p50 by +17% (n_rows=13); page kept"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -3235,6 +4197,24 @@
               "dated-row TC median 448000 is 14% from the page p50 392000; kept the page number (n=32 is the larger sample, and some pages label stock as first-year rather than annualized)."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 31,
+            "nRows180d": 13,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-22",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 180000,
+              "tc": 436000,
+              "stockYr": 240000
+            },
+            "tcP50VsPage": 0.173,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -3323,6 +4303,24 @@
               "dated-row stock median 232800 is -38% from the page p50 373000; kept the page number for the same reason."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 31,
+            "nRows180d": 15,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-01-05",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 216000,
+              "tc": 620000,
+              "stockYr": 372000
+            },
+            "tcP50VsPage": 0.02,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
@@ -3369,7 +4367,8 @@
           "flags": [
             "stock 227500/yr (grant 910000) outside Levels.fyi stock p10-p90 800000-2000000 (https://www.teamblind.com/post/evaluate-databricks-l6-offer-wzkwmlrb, 2026-01-14)",
             "small sample (n=7)",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): rows differ from page at TC p50 by -11% (n_rows=13); page kept"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -3402,6 +4401,24 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 13,
+            "nRows180d": 7,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-17",
+              "2026-10-15"
+            ],
+            "rowMedians": {
+              "base": 230000,
+              "tc": 1120000,
+              "stockYr": 900000
+            },
+            "tcP50VsPage": -0.114,
+            "action": "page kept (only 7 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -3520,29 +4537,47 @@
             "stockMedVsP50": 0.152,
             "notes": [],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 15,
+            "nRows180d": 7,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-20",
+              "2026-11-24"
+            ],
+            "rowMedians": {
+              "base": 210000,
+              "tc": 350000,
+              "stockYr": 136000
+            },
+            "tcP50VsPage": 0.029,
+            "action": "page kept (only 7 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
           "label": "L4",
           "available": true,
-          "n": 12,
+          "n": 20,
           "base": {
-            "p25": 266000,
-            "p50": 295000,
-            "p75": 310000,
+            "p25": 278000,
+            "p50": 298000,
+            "p75": 311000,
             "p90": 380000
           },
           "stockYr": {
-            "p25": 300000,
-            "p50": 341000,
-            "p75": 425000,
-            "p90": 500000
+            "p25": 314000,
+            "p50": 376000,
+            "p75": 462000,
+            "p90": 510000
           },
           "tc": {
-            "p25": 595000,
-            "p50": 636000,
-            "p75": 720000,
-            "p90": 800000
+            "p25": 599000,
+            "p50": 678000,
+            "p75": 760000,
+            "p90": 850000
           },
           "bonusAmt": {
             "p25": 0,
@@ -3608,29 +4643,68 @@
               "dated-row TC median 715000 is 12% from the page p50 636000; kept the page number (n=12 is the larger sample, and some pages label stock as first-year rather than annualized)."
             ],
             "confirmsPage": false
+          },
+          "pageStats": {
+            "n": 12,
+            "base": {
+              "p25": 266000,
+              "p50": 295000,
+              "p75": 310000,
+              "p90": 380000
+            },
+            "stockYr": {
+              "p25": 300000,
+              "p50": 341000,
+              "p75": 425000,
+              "p90": 500000
+            },
+            "tc": {
+              "p25": 595000,
+              "p50": 636000,
+              "p75": 720000,
+              "p90": 800000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 38,
+            "nRows180d": 20,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-09",
+              "2026-11-21"
+            ],
+            "rowMedians": {
+              "base": 282000,
+              "tc": 623000,
+              "stockYr": 345000
+            },
+            "tcP50VsPage": 0.132,
+            "action": "blended 50/50 (page n=12 + 20 fresh rows)"
           }
         },
         "staff": {
           "label": "L5",
           "available": true,
-          "n": 11,
+          "n": 27,
           "base": {
-            "p25": 385000,
-            "p50": 385000,
-            "p75": 385000,
-            "p90": 392000
+            "p25": 358000,
+            "p50": 382000,
+            "p75": 382000,
+            "p90": 393000
           },
           "stockYr": {
-            "p25": 500000,
-            "p50": 550000,
-            "p75": 625000,
-            "p90": 750000
+            "p25": 525000,
+            "p50": 552000,
+            "p75": 620000,
+            "p90": 760000
           },
           "tc": {
             "p25": 885000,
-            "p50": 935000,
-            "p75": 1025000,
-            "p90": 1135000
+            "p50": 932000,
+            "p75": 1016000,
+            "p90": 1118000
           },
           "bonusAmt": {
             "p25": 0,
@@ -3643,7 +4717,9 @@
             "fetched": "2026-12-01 22:46 PT",
             "lastReviewed": "2026-11-28"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 0.96
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
@@ -3651,7 +4727,9 @@
           "confidence": "low",
           "flags": [
             "level mapping approximate",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): stays low: rows agree, but an existing flag (approximate level mapping, or Blind/Reddit posts outside the page range) still applies",
+            "deep rows (Dec 8, 2026): metro factor sf added from 21 rows (0.96)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -3685,6 +4763,45 @@
             "stockMedVsP50": 0.018,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 11,
+            "base": {
+              "p25": 385000,
+              "p50": 385000,
+              "p75": 385000,
+              "p90": 392000
+            },
+            "stockYr": {
+              "p25": 500000,
+              "p50": 550000,
+              "p75": 625000,
+              "p90": 750000
+            },
+            "tc": {
+              "p25": 885000,
+              "p50": 935000,
+              "p75": 1025000,
+              "p90": 1135000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 36,
+            "nRows180d": 27,
+            "outliersDropped": 12,
+            "rowDateRange": [
+              "2025-12-23",
+              "2026-11-27"
+            ],
+            "rowMedians": {
+              "base": 360000,
+              "tc": 930000,
+              "stockYr": 550000
+            },
+            "tcP50VsPage": -0.005,
+            "action": "blended 50/50 (page n=11 + 27 fresh rows)"
           }
         }
       }
@@ -3736,7 +4853,8 @@
           "available": false,
           "n": 4,
           "flags": [
-            "too few public data points (n<5)"
+            "too few public data points (n<5)",
+            "deep rows (Dec 8, 2026): stays hidden (fewer than 5 usable rows; usable 12-month rows=2)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -3840,6 +4958,24 @@
             "stockMedVsP50": 0.01,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 4,
+            "nRows180d": 2,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-04-14",
+              "2026-07-22"
+            ],
+            "rowMedians": {
+              "base": 320000,
+              "tc": 729000,
+              "stockYr": 409000
+            },
+            "tcP50VsPage": 0.279,
+            "action": "page kept (only 2 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -3914,6 +5050,24 @@
               "only 0 of 5 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 2,
+            "nRows180d": 2,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-06-29",
+              "2026-08-31"
+            ],
+            "rowMedians": {
+              "base": null,
+              "tc": null,
+              "stockYr": null
+            },
+            "tcP50VsPage": null,
+            "action": "page kept (only 2 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -4046,6 +5200,24 @@
             "stockMedVsP50": 0.027,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 34,
+            "nRows180d": 9,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-01-11",
+              "2026-11-14"
+            ],
+            "rowMedians": {
+              "base": 180000,
+              "tc": 264000,
+              "stockYr": 76000
+            },
+            "tcP50VsPage": -0.027,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -4132,14 +5304,32 @@
             "stockMedVsP50": 0.006,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 34,
+            "nRows180d": 17,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2025-12-11",
+              "2026-11-23"
+            ],
+            "rowMedians": {
+              "base": 210000,
+              "tc": 398000,
+              "stockYr": 176000
+            },
+            "tcP50VsPage": -0.008,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
           "label": "IC6",
-          "available": false,
-          "n": 4,
+          "available": true,
+          "n": 24,
           "flags": [
-            "too few public data points (n<5)"
+            "deep rows (Dec 8, 2026): shown from 24 dated rows (last 12 months); no Levels.fyi page percentiles exist for this level, so confidence is capped at medium"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -4167,6 +5357,55 @@
             "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
             "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
             "confirmsPage": false
+          },
+          "base": {
+            "p25": 245000,
+            "p50": 256000,
+            "p75": 256000,
+            "p90": 260000
+          },
+          "tc": {
+            "p25": 528000,
+            "p50": 570000,
+            "p75": 570000,
+            "p90": 586000
+          },
+          "stockYr": {
+            "p25": 276000,
+            "p50": 276000,
+            "p75": 276000,
+            "p90": 297000
+          },
+          "bonusAmt": {
+            "p25": 18000,
+            "p50": 38000,
+            "p75": 38000,
+            "p90": 40000
+          },
+          "source": {
+            "url": "https://www.levels.fyi/companies/coinbase/salaries/software-engineer/levels/ic6",
+            "fetched": "2026-12-08 PT",
+            "lastReviewed": "2026-12-02"
+          },
+          "metroFactor": {},
+          "confidence": "medium",
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 24,
+            "nRows180d": 15,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-01-21",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 256000,
+              "tc": 570000,
+              "stockYr": 276000
+            },
+            "tcP50VsPage": null,
+            "action": "unhidden from 24 rows"
           }
         }
       }
@@ -4298,6 +5537,24 @@
             "stockMedVsP50": -0.086,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 35,
+            "nRows180d": 18,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-11",
+              "2026-11-21"
+            ],
+            "rowMedians": {
+              "base": 200000,
+              "tc": 336000,
+              "stockYr": 125000
+            },
+            "tcP50VsPage": 0.017,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -4374,6 +5631,24 @@
               "dated-row stock median 325000 is 30% from the page p50 250000; kept the page number for the same reason."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 32,
+            "nRows180d": 14,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-16",
+              "2026-11-29"
+            ],
+            "rowMedians": {
+              "base": 245000,
+              "tc": 532000,
+              "stockYr": 250000
+            },
+            "tcP50VsPage": 0.063,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
@@ -4455,6 +5730,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 13,
+            "nRows180d": 8,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-11",
+              "2026-11-11"
+            ],
+            "rowMedians": {
+              "base": 280000,
+              "tc": 756000,
+              "stockYr": 410000
+            },
+            "tcP50VsPage": 0.115,
+            "action": "page kept (only 8 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -4541,7 +5834,8 @@
           "secondaryAgree": 0,
           "confidence": "medium",
           "flags": [
-            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)",
+            "deep rows (Dec 8, 2026): rows differ from page at TC p50 by +15% (n_rows=21); page kept"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-dec2.md",
@@ -4573,29 +5867,47 @@
               "dated-row stock median 150000 is 50% from the page p50 100000; kept the page number for the same reason."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 44,
+            "nRows180d": 21,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-23",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 200000,
+              "tc": 340000,
+              "stockYr": 126000
+            },
+            "tcP50VsPage": 0.148,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
           "label": "IC15 (L5)",
           "available": true,
-          "n": 14,
+          "n": 22,
           "base": {
             "p25": 240000,
-            "p50": 250000,
-            "p75": 260000,
-            "p90": 267000
+            "p50": 248000,
+            "p75": 256000,
+            "p90": 264000
           },
           "stockYr": {
-            "p25": 150000,
-            "p50": 180000,
-            "p75": 217000,
+            "p25": 167000,
+            "p50": 199000,
+            "p75": 234000,
             "p90": 300000
           },
           "tc": {
-            "p25": 410000,
-            "p50": 420000,
-            "p75": 552000,
-            "p90": 560000
+            "p25": 415000,
+            "p50": 442000,
+            "p75": 542000,
+            "p90": 563000
           },
           "bonusAmt": {
             "p25": 0,
@@ -4650,6 +5962,45 @@
             "stockMedVsP50": 0.111,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 14,
+            "base": {
+              "p25": 240000,
+              "p50": 250000,
+              "p75": 260000,
+              "p90": 267000
+            },
+            "stockYr": {
+              "p25": 150000,
+              "p50": 180000,
+              "p75": 217000,
+              "p90": 300000
+            },
+            "tc": {
+              "p25": 410000,
+              "p50": 420000,
+              "p75": 552000,
+              "p90": 560000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 22,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2025-12-22",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 241000,
+              "tc": 455000,
+              "stockYr": 204000
+            },
+            "tcP50VsPage": 0.106,
+            "action": "blended 50/50 (page n=14 + 22 fresh rows)"
           }
         },
         "staff": {
@@ -4730,6 +6081,24 @@
               "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 28,
+            "nRows180d": 8,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2025-12-12",
+              "2026-08-26"
+            ],
+            "rowMedians": {
+              "base": 280000,
+              "tc": 695000,
+              "stockYr": 405000
+            },
+            "tcP50VsPage": 0.022,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         }
       }
@@ -4774,24 +6143,24 @@
         "mid": {
           "label": "Software Engineer",
           "available": true,
-          "n": 12,
+          "n": 30,
           "base": {
-            "p25": 149000,
+            "p25": 152000,
             "p50": 170000,
-            "p75": 180000,
-            "p90": 185000
+            "p75": 188000,
+            "p90": 192000
           },
           "stockYr": {
-            "p25": 44000,
-            "p50": 56000,
-            "p75": 60000,
-            "p90": 80000
+            "p25": 47000,
+            "p50": 58000,
+            "p75": 70000,
+            "p90": 81000
           },
           "tc": {
             "p25": 211000,
-            "p50": 240000,
-            "p75": 262000,
-            "p90": 289000
+            "p50": 246000,
+            "p75": 277000,
+            "p90": 295000
           },
           "bonusAmt": {
             "p25": 16000,
@@ -4844,6 +6213,45 @@
             "stockMedVsP50": 0.036,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 12,
+            "base": {
+              "p25": 149000,
+              "p50": 170000,
+              "p75": 180000,
+              "p90": 185000
+            },
+            "stockYr": {
+              "p25": 44000,
+              "p50": 56000,
+              "p75": 60000,
+              "p90": 80000
+            },
+            "tc": {
+              "p25": 211000,
+              "p50": 240000,
+              "p75": 262000,
+              "p90": 289000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 30,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-02-28",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 171000,
+              "tc": 248000,
+              "stockYr": 56000
+            },
+            "tcP50VsPage": 0.046,
+            "action": "blended 50/50 (page n=12 + 30 fresh rows)"
           }
         },
         "senior": {
@@ -4923,6 +6331,24 @@
               "dated-row stock median 111000 is 31% from the page p50 85000; kept the page number for the same reason."
             ],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 49,
+            "nRows180d": 49,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-08-31",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 210000,
+              "tc": 320000,
+              "stockYr": 100000
+            },
+            "tcP50VsPage": 0.036,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
@@ -5003,6 +6429,24 @@
             "stockMedVsP50": 0.031,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 47,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-08-24",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 256000,
+              "tc": 450000,
+              "stockYr": 160000
+            },
+            "tcP50VsPage": -0.004,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         }
       }
@@ -5123,29 +6567,47 @@
             "stockMedVsP50": -0.05,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 36,
+            "nRows180d": 36,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-07-17",
+              "2026-12-03"
+            ],
+            "rowMedians": {
+              "base": 200000,
+              "tc": 294000,
+              "stockYr": 88000
+            },
+            "tcP50VsPage": 0.073,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
           "label": "IC4",
           "available": true,
-          "n": 18,
+          "n": 35,
           "base": {
             "p25": 228000,
-            "p50": 249000,
+            "p50": 248000,
             "p75": 250000,
-            "p90": 260000
+            "p90": 259000
           },
           "stockYr": {
-            "p25": 81000,
-            "p50": 100000,
-            "p75": 120000,
-            "p90": 150000
+            "p25": 94000,
+            "p50": 112000,
+            "p75": 129000,
+            "p90": 152000
           },
           "tc": {
-            "p25": 316000,
-            "p50": 331000,
-            "p75": 378000,
-            "p90": 408000
+            "p25": 334000,
+            "p50": 354000,
+            "p75": 384000,
+            "p90": 418000
           },
           "bonusAmt": {
             "p25": 0,
@@ -5171,7 +6633,8 @@
           "reports12m": 93,
           "confidence": "medium",
           "flags": [
-            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)",
+            "deep rows (Dec 8, 2026): row-implied sf factor 0.98 (n=17) differs from kept Levels.fyi metro factor 1.09"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5208,6 +6671,45 @@
               "dated-row stock median 115200 is 15% from the page p50 100000; kept the page number for the same reason."
             ],
             "confirmsPage": false
+          },
+          "pageStats": {
+            "n": 18,
+            "base": {
+              "p25": 228000,
+              "p50": 249000,
+              "p75": 250000,
+              "p90": 260000
+            },
+            "stockYr": {
+              "p25": 81000,
+              "p50": 100000,
+              "p75": 120000,
+              "p90": 150000
+            },
+            "tc": {
+              "p25": 316000,
+              "p50": 331000,
+              "p75": 378000,
+              "p90": 408000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 35,
+            "nRows180d": 35,
+            "outliersDropped": 5,
+            "rowDateRange": [
+              "2026-06-17",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 248000,
+              "tc": 376000,
+              "stockYr": 124000
+            },
+            "tcP50VsPage": 0.136,
+            "action": "blended 50/50 (page n=18 + 35 fresh rows)"
           }
         },
         "staff": {
@@ -5243,7 +6745,9 @@
             "fetched": "2026-12-01 23:08 PT",
             "lastReviewed": "2026-12-01"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 1.0
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
@@ -5252,7 +6756,9 @@
           "flags": [
             "small sample (n=5)",
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): rows differ from page at TC p50 by -11% (n_rows=17); page kept",
+            "deep rows (Dec 8, 2026): metro factor sf added from 26 rows (1.0)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5286,6 +6792,24 @@
             "stockMedVsP50": -0.1,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 39,
+            "nRows180d": 17,
+            "outliersDropped": 7,
+            "rowDateRange": [
+              "2026-01-27",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 300000,
+              "tc": 524000,
+              "stockYr": 240000
+            },
+            "tcP50VsPage": -0.111,
+            "action": "page kept (only 17 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -5331,24 +6855,24 @@
         "mid": {
           "label": "MTS",
           "available": true,
-          "n": 10,
+          "n": 22,
           "base": {
-            "p25": 170000,
-            "p50": 189000,
+            "p25": 169000,
+            "p50": 184000,
             "p75": 190000,
-            "p90": 200000
+            "p90": 195000
           },
           "stockYr": {
-            "p25": 23000,
+            "p25": 22000,
             "p50": 24000,
             "p75": 25000,
-            "p90": 25000
+            "p90": 28000
           },
           "tc": {
             "p25": 195000,
-            "p50": 221000,
-            "p75": 234000,
-            "p90": 250000
+            "p50": 217000,
+            "p75": 231000,
+            "p90": 242000
           },
           "bonusAmt": {
             "p25": 0,
@@ -5361,15 +6885,21 @@
             "fetched": "2026-12-01 23:08 PT",
             "lastReviewed": "2026-11-27"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 1.04,
+            "sea": 0.91
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 64,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample",
+            "deep rows (Dec 8, 2026): metro factor sf added from 27 rows (1.04)",
+            "deep rows (Dec 8, 2026): metro factor sea added from 10 rows (0.91)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5403,29 +6933,68 @@
             "stockMedVsP50": 0.021,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 10,
+            "base": {
+              "p25": 170000,
+              "p50": 189000,
+              "p75": 190000,
+              "p90": 200000
+            },
+            "stockYr": {
+              "p25": 23000,
+              "p50": 24000,
+              "p75": 25000,
+              "p90": 25000
+            },
+            "tc": {
+              "p25": 195000,
+              "p50": 221000,
+              "p75": 234000,
+              "p90": 250000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 22,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-01-28",
+              "2026-11-27"
+            ],
+            "rowMedians": {
+              "base": 175000,
+              "tc": 211000,
+              "stockYr": 24000
+            },
+            "tcP50VsPage": -0.034,
+            "action": "blended 50/50 (page n=10 + 22 fresh rows)"
           }
         },
         "senior": {
           "label": "Senior MTS",
           "available": true,
-          "n": 16,
+          "n": 35,
           "base": {
             "p25": 189000,
             "p50": 210000,
-            "p75": 220000,
-            "p90": 235000
+            "p75": 222000,
+            "p90": 237000
           },
           "stockYr": {
             "p25": 25000,
-            "p50": 30000,
-            "p75": 55000,
-            "p90": 65000
+            "p50": 31000,
+            "p75": 52000,
+            "p90": 62000
           },
           "tc": {
-            "p25": 238000,
-            "p50": 262000,
-            "p75": 290000,
-            "p90": 333000
+            "p25": 240000,
+            "p50": 263000,
+            "p75": 292000,
+            "p90": 321000
           },
           "bonusAmt": {
             "p25": 19000,
@@ -5452,7 +7021,8 @@
           "reports12m": 98,
           "confidence": "medium",
           "flags": [
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.1 (n=23) differs from kept Levels.fyi metro factor 1.04"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5488,29 +7058,68 @@
               "dated-row stock median 50000 is 67% from the page p50 30000; kept the page number for the same reason."
             ],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 16,
+            "base": {
+              "p25": 189000,
+              "p50": 210000,
+              "p75": 220000,
+              "p90": 235000
+            },
+            "stockYr": {
+              "p25": 25000,
+              "p50": 30000,
+              "p75": 55000,
+              "p90": 65000
+            },
+            "tc": {
+              "p25": 238000,
+              "p50": 262000,
+              "p75": 290000,
+              "p90": 333000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 35,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-04-24",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 207000,
+              "tc": 263000,
+              "stockYr": 32000
+            },
+            "tcP50VsPage": 0.008,
+            "action": "blended 50/50 (page n=16 + 35 fresh rows)"
           }
         },
         "staff": {
           "label": "Lead MTS",
           "available": true,
-          "n": 16,
+          "n": 37,
           "base": {
-            "p25": 212000,
-            "p50": 230000,
-            "p75": 250000,
-            "p90": 265000
+            "p25": 216000,
+            "p50": 234000,
+            "p75": 257000,
+            "p90": 268000
           },
           "stockYr": {
-            "p25": 35000,
+            "p25": 32000,
             "p50": 40000,
-            "p75": 45000,
-            "p90": 75000
+            "p75": 48000,
+            "p90": 88000
           },
           "tc": {
-            "p25": 289000,
-            "p50": 300000,
-            "p75": 329000,
-            "p90": 355000
+            "p25": 288000,
+            "p50": 307000,
+            "p75": 340000,
+            "p90": 370000
           },
           "bonusAmt": {
             "p25": 30000,
@@ -5525,16 +7134,20 @@
           },
           "metroFactor": {
             "sf": 1.11,
-            "nyc": 1.14
+            "nyc": 1.14,
+            "sea": 0.96
           },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 84,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.04 (n=18) differs from kept Levels.fyi metro factor 1.11",
+            "deep rows (Dec 8, 2026): metro factor sea added from 12 rows (0.96)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5568,6 +7181,45 @@
             "stockMedVsP50": 0.05,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 16,
+            "base": {
+              "p25": 212000,
+              "p50": 230000,
+              "p75": 250000,
+              "p90": 265000
+            },
+            "stockYr": {
+              "p25": 35000,
+              "p50": 40000,
+              "p75": 45000,
+              "p90": 75000
+            },
+            "tc": {
+              "p25": 289000,
+              "p50": 300000,
+              "p75": 329000,
+              "p90": 355000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 37,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-04-12",
+              "2026-11-16"
+            ],
+            "rowMedians": {
+              "base": 240000,
+              "tc": 314000,
+              "stockYr": 40000
+            },
+            "tcP50VsPage": 0.047,
+            "action": "blended 50/50 (page n=16 + 37 fresh rows)"
           }
         }
       }
@@ -5614,24 +7266,24 @@
         "mid": {
           "label": "P2",
           "available": true,
-          "n": 15,
+          "n": 29,
           "base": {
             "p25": 146000,
-            "p50": 154000,
-            "p75": 160000,
-            "p90": 165000
+            "p50": 157000,
+            "p75": 165000,
+            "p90": 173000
           },
           "stockYr": {
-            "p25": 37000,
-            "p50": 40000,
+            "p25": 28000,
+            "p50": 39000,
             "p75": 60000,
-            "p90": 76000
+            "p90": 84000
           },
           "tc": {
             "p25": 173000,
-            "p50": 188000,
-            "p75": 220000,
-            "p90": 232000
+            "p50": 189000,
+            "p75": 223000,
+            "p90": 248000
           },
           "bonusAmt": {
             "p25": 0,
@@ -5652,10 +7304,11 @@
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 75,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5689,29 +7342,68 @@
             "stockMedVsP50": 0.05,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 15,
+            "base": {
+              "p25": 146000,
+              "p50": 154000,
+              "p75": 160000,
+              "p90": 165000
+            },
+            "stockYr": {
+              "p25": 37000,
+              "p50": 40000,
+              "p75": 60000,
+              "p90": 76000
+            },
+            "tc": {
+              "p25": 173000,
+              "p50": 188000,
+              "p75": 220000,
+              "p90": 232000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 44,
+            "nRows180d": 29,
+            "outliersDropped": 5,
+            "rowDateRange": [
+              "2026-03-31",
+              "2026-11-27"
+            ],
+            "rowMedians": {
+              "base": 160000,
+              "tc": 206000,
+              "stockYr": 42000
+            },
+            "tcP50VsPage": 0.011,
+            "action": "blended 50/50 (page n=15 + 29 fresh rows)"
           }
         },
         "senior": {
           "label": "P3",
           "available": true,
-          "n": 16,
+          "n": 28,
           "base": {
             "p25": 180000,
-            "p50": 193000,
+            "p50": 191000,
             "p75": 200000,
-            "p90": 210000
+            "p90": 208000
           },
           "stockYr": {
-            "p25": 40000,
-            "p50": 60000,
-            "p75": 80000,
-            "p90": 140000
+            "p25": 44000,
+            "p50": 66000,
+            "p75": 96000,
+            "p90": 157000
           },
           "tc": {
-            "p25": 229000,
-            "p50": 250000,
-            "p75": 281000,
-            "p90": 340000
+            "p25": 226000,
+            "p50": 252000,
+            "p75": 297000,
+            "p90": 352000
           },
           "bonusAmt": {
             "p25": 0,
@@ -5732,10 +7424,11 @@
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 59,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5771,6 +7464,45 @@
               "dated-row TC median 278000 is 11% from the page p50 250000; kept the page number (n=16 is the larger sample, and some pages label stock as first-year rather than annualized)."
             ],
             "confirmsPage": false
+          },
+          "pageStats": {
+            "n": 16,
+            "base": {
+              "p25": 180000,
+              "p50": 193000,
+              "p75": 200000,
+              "p90": 210000
+            },
+            "stockYr": {
+              "p25": 40000,
+              "p50": 60000,
+              "p75": 80000,
+              "p90": 140000
+            },
+            "tc": {
+              "p25": 229000,
+              "p50": 250000,
+              "p75": 281000,
+              "p90": 340000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 46,
+            "nRows180d": 28,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-02-08",
+              "2026-11-29"
+            ],
+            "rowMedians": {
+              "base": 187000,
+              "tc": 256000,
+              "stockYr": 71000
+            },
+            "tcP50VsPage": 0.014,
+            "action": "blended 50/50 (page n=16 + 28 fresh rows)"
           }
         },
         "staff": {
@@ -5806,7 +7538,9 @@
             "fetched": "2026-12-01 23:09 PT",
             "lastReviewed": "2026-11-25"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 1.01
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
@@ -5815,7 +7549,8 @@
           "flags": [
             "small sample (n=6)",
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): metro factor sf added from 25 rows (1.01)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5851,6 +7586,24 @@
               "dated-row stock median 260000 is 18% from the page p50 220000; kept the page number for the same reason."
             ],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 32,
+            "nRows180d": 16,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2025-12-21",
+              "2026-11-24"
+            ],
+            "rowMedians": {
+              "base": 225000,
+              "tc": 412000,
+              "stockYr": 195000
+            },
+            "tcP50VsPage": -0.057,
+            "action": "page kept (only 16 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -5927,7 +7680,9 @@
             "fetched": "2026-12-01 23:10 PT",
             "lastReviewed": "2026-11-30"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 1.0
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
@@ -5935,7 +7690,8 @@
           "confidence": "low",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)",
+            "deep rows (Dec 8, 2026): metro factor sf added from 28 rows (1.0)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -5972,6 +7728,24 @@
               "dated-row stock median 146000 is 25% from the page p50 117000; kept the page number for the same reason."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 28,
+            "nRows180d": 18,
+            "outliersDropped": 4,
+            "rowDateRange": [
+              "2026-01-31",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 233000,
+              "tc": 394000,
+              "stockYr": 158000
+            },
+            "tcP50VsPage": 0.099,
+            "action": "page kept (only 18 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -6051,6 +7825,24 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 28,
+            "nRows180d": 11,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2025-12-31",
+              "2026-10-31"
+            ],
+            "rowMedians": {
+              "base": 280000,
+              "tc": 491000,
+              "stockYr": 210000
+            },
+            "tcP50VsPage": -0.02,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
@@ -6130,6 +7922,24 @@
               "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 11,
+            "nRows180d": 7,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-02-14",
+              "2026-09-05"
+            ],
+            "rowMedians": {
+              "base": 350000,
+              "tc": 680000,
+              "stockYr": 340000
+            },
+            "tcP50VsPage": 0.046,
+            "action": "page kept (only 7 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -6254,6 +8064,24 @@
               "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 16,
+            "nRows180d": 5,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-01-28",
+              "2026-11-07"
+            ],
+            "rowMedians": {
+              "base": 160000,
+              "tc": 240000,
+              "stockYr": 78000
+            },
+            "tcP50VsPage": 0.021,
+            "action": "page kept (only 5 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -6333,6 +8161,24 @@
               "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 10,
+            "nRows180d": 3,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-16",
+              "2026-09-11"
+            ],
+            "rowMedians": {
+              "base": 200000,
+              "tc": 346000,
+              "stockYr": 144000
+            },
+            "tcP50VsPage": 0.015,
+            "action": "page kept (only 3 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -6412,6 +8258,24 @@
               "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 10,
+            "nRows180d": 2,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-21",
+              "2026-09-20"
+            ],
+            "rowMedians": {
+              "base": 220000,
+              "tc": 436000,
+              "stockYr": 212000
+            },
+            "tcP50VsPage": 0.002,
+            "action": "page kept (only 2 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -6535,6 +8399,24 @@
               "only 0 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 5,
+            "nRows180d": 0,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-08",
+              "2026-04-30"
+            ],
+            "rowMedians": {
+              "base": 200000,
+              "tc": 264000,
+              "stockYr": 60000
+            },
+            "tcP50VsPage": -0.12,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -6617,6 +8499,24 @@
               "only 4 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 19,
+            "nRows180d": 8,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-16",
+              "2026-11-06"
+            ],
+            "rowMedians": {
+              "base": 218000,
+              "tc": 345000,
+              "stockYr": 125000
+            },
+            "tcP50VsPage": -0.001,
+            "action": "page kept (only 8 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -6696,6 +8596,24 @@
               "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 12,
+            "nRows180d": 4,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-18",
+              "2026-11-24"
+            ],
+            "rowMedians": {
+              "base": 253000,
+              "tc": 473000,
+              "stockYr": 200000
+            },
+            "tcP50VsPage": 0.006,
+            "action": "page kept (only 4 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -6820,6 +8738,24 @@
               "only 4 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 17,
+            "nRows180d": 10,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-23",
+              "2026-10-16"
+            ],
+            "rowMedians": {
+              "base": 188000,
+              "tc": 302000,
+              "stockYr": 92000
+            },
+            "tcP50VsPage": 0.021,
+            "action": "page kept (only 10 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -6902,6 +8838,24 @@
               "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 16,
+            "nRows180d": 7,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-01-07",
+              "2026-10-27"
+            ],
+            "rowMedians": {
+              "base": 229000,
+              "tc": 445000,
+              "stockYr": 178000
+            },
+            "tcP50VsPage": 0.009,
+            "action": "page kept (only 7 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -6982,6 +8936,24 @@
               "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 5,
+            "nRows180d": 0,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-25",
+              "2026-05-05"
+            ],
+            "rowMedians": {
+              "base": 260000,
+              "tc": 536000,
+              "stockYr": 276000
+            },
+            "tcP50VsPage": 0.002,
+            "action": "page kept (only 0 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -7107,6 +9079,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 7,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-02-28",
+              "2026-11-20"
+            ],
+            "rowMedians": {
+              "base": 204000,
+              "tc": 304000,
+              "stockYr": 100000
+            },
+            "tcP50VsPage": -0.013,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -7156,7 +9146,10 @@
           "confidence": "medium",
           "flags": [
             "only 1 recent Blind/Reddit cross-check",
-            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)"
+            "dated rows from Dec 2, 2026 differ from the page on some parts; page percentiles kept (see unlockCheck)",
+            "deep rows (Dec 8, 2026): rows differ from page at TC p50 by +20% (n_rows=15); page kept",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.07 (n=14) differs from kept Levels.fyi metro factor 1.0",
+            "deep rows (Dec 8, 2026): row-implied nyc factor 1.02 (n=10) differs from kept Levels.fyi metro factor 1.09"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -7194,6 +9187,24 @@
               "dated-row base median 273000 is 13% from the page p50 242000; kept the page number."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 50,
+            "nRows180d": 15,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-03-17",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 253000,
+              "tc": 445000,
+              "stockYr": 200000
+            },
+            "tcP50VsPage": 0.195,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
@@ -7275,6 +9286,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 18,
+            "nRows180d": 4,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-01-05",
+              "2026-11-05"
+            ],
+            "rowMedians": {
+              "base": 310000,
+              "tc": 660000,
+              "stockYr": 320000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (only 4 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -7321,24 +9350,24 @@
         "mid": {
           "label": "L4",
           "available": true,
-          "n": 11,
+          "n": 27,
           "base": {
-            "p25": 187000,
-            "p50": 195000,
-            "p75": 205000,
+            "p25": 188000,
+            "p50": 198000,
+            "p75": 204000,
             "p90": 210000
           },
           "stockYr": {
             "p25": 178000,
             "p50": 178000,
-            "p75": 183000,
-            "p90": 215000
+            "p75": 196000,
+            "p90": 220000
           },
           "tc": {
-            "p25": 368000,
-            "p50": 378000,
-            "p75": 391000,
-            "p90": 420000
+            "p25": 370000,
+            "p50": 383000,
+            "p75": 408000,
+            "p90": 435000
           },
           "bonusAmt": {
             "p25": 0,
@@ -7351,15 +9380,19 @@
             "fetched": "2026-12-01 23:13 PT",
             "lastReviewed": "2026-11-24"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 1.03
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 65,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample",
+            "deep rows (Dec 8, 2026): metro factor sf added from 15 rows (1.03)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -7393,29 +9426,68 @@
             "stockMedVsP50": 0.006,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 11,
+            "base": {
+              "p25": 187000,
+              "p50": 195000,
+              "p75": 205000,
+              "p90": 210000
+            },
+            "stockYr": {
+              "p25": 178000,
+              "p50": 178000,
+              "p75": 183000,
+              "p90": 215000
+            },
+            "tc": {
+              "p25": 368000,
+              "p50": 378000,
+              "p75": 391000,
+              "p90": 420000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 27,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2026-03-25",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 196000,
+              "tc": 378000,
+              "stockYr": 178000
+            },
+            "tcP50VsPage": 0.026,
+            "action": "blended 50/50 (page n=11 + 27 fresh rows)"
           }
         },
         "senior": {
           "label": "L5",
           "available": true,
-          "n": 5,
+          "n": 26,
           "base": {
-            "p25": 240000,
-            "p50": 250000,
-            "p75": 260000,
-            "p90": 271000
+            "p25": 245000,
+            "p50": 255000,
+            "p75": 266000,
+            "p90": 276000
           },
           "stockYr": {
             "p25": 290000,
             "p50": 296000,
-            "p75": 296000,
-            "p90": 297000
+            "p75": 298000,
+            "p90": 318000
           },
           "tc": {
             "p25": 537000,
-            "p50": 550000,
-            "p75": 567000,
-            "p90": 596000
+            "p50": 554000,
+            "p75": 579000,
+            "p90": 614000
           },
           "bonusAmt": {
             "p25": 0,
@@ -7428,16 +9500,20 @@
             "fetched": "2026-12-01 23:23 PT",
             "lastReviewed": "2026-11-28"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sea": 1.03
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 73,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "small sample (n=5)",
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample",
+            "deep rows (Dec 8, 2026): metro factor sea added from 23 rows (1.03)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -7471,14 +9547,54 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 5,
+            "base": {
+              "p25": 240000,
+              "p50": 250000,
+              "p75": 260000,
+              "p90": 271000
+            },
+            "stockYr": {
+              "p25": 290000,
+              "p50": 296000,
+              "p75": 296000,
+              "p90": 297000
+            },
+            "tc": {
+              "p25": 537000,
+              "p50": 550000,
+              "p75": 567000,
+              "p90": 596000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 26,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2026-04-17",
+              "2026-11-27"
+            ],
+            "rowMedians": {
+              "base": 250000,
+              "tc": 550000,
+              "stockYr": 296000
+            },
+            "tcP50VsPage": 0.015,
+            "action": "blended 50/50 (page n=5 + 26 fresh rows)"
           }
         },
         "staff": {
           "label": "L6",
-          "available": false,
-          "n": 4,
+          "available": true,
+          "n": 17,
           "flags": [
-            "too few public data points (n<5)"
+            "deep rows (Dec 8, 2026): shown from 17 dated rows (last 12 months); no Levels.fyi page percentiles exist for this level, so confidence is capped at medium",
+            "deep rows (Dec 8, 2026): low confidence: only 17 rows; only 8 rows in the last 180 days"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -7506,6 +9622,55 @@
             "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
             "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
             "confirmsPage": false
+          },
+          "base": {
+            "p25": 284000,
+            "p50": 290000,
+            "p75": 290000,
+            "p90": 304000
+          },
+          "tc": {
+            "p25": 660000,
+            "p50": 670000,
+            "p75": 790000,
+            "p90": 838000
+          },
+          "stockYr": {
+            "p25": 380000,
+            "p50": 380000,
+            "p75": 500000,
+            "p90": 544000
+          },
+          "bonusAmt": {
+            "p25": 0,
+            "p50": 0,
+            "p75": 0,
+            "p90": 0
+          },
+          "source": {
+            "url": "https://www.levels.fyi/companies/snap/salaries/software-engineer/levels/l6",
+            "fetched": "2026-12-08 PT",
+            "lastReviewed": "2026-10-22"
+          },
+          "metroFactor": {},
+          "confidence": "low",
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 17,
+            "nRows180d": 8,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-15",
+              "2026-10-22"
+            ],
+            "rowMedians": {
+              "base": 290000,
+              "tc": 670000,
+              "stockYr": 380000
+            },
+            "tcP50VsPage": null,
+            "action": "unhidden from 17 rows"
           }
         }
       }
@@ -7629,6 +9794,24 @@
               "only 2 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 6,
+            "nRows180d": 3,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-02-20",
+              "2026-10-31"
+            ],
+            "rowMedians": {
+              "base": 211000,
+              "tc": 296000,
+              "stockYr": 80000
+            },
+            "tcP50VsPage": 0.01,
+            "action": "page kept (only 3 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -7712,6 +9895,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 17,
+            "nRows180d": 7,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2025-12-14",
+              "2026-09-30"
+            ],
+            "rowMedians": {
+              "base": 250000,
+              "tc": 432000,
+              "stockYr": 176000
+            },
+            "tcP50VsPage": 0.005,
+            "action": "page kept (only 7 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -7791,6 +9992,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 10,
+            "nRows180d": 2,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-01-22",
+              "2026-10-06"
+            ],
+            "rowMedians": {
+              "base": 300000,
+              "tc": 587000,
+              "stockYr": 277000
+            },
+            "tcP50VsPage": 0.052,
+            "action": "page kept (only 2 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -7915,6 +10134,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 4,
+            "nRows180d": 2,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-28",
+              "2026-11-20"
+            ],
+            "rowMedians": {
+              "base": 176000,
+              "tc": 247000,
+              "stockYr": 60000
+            },
+            "tcP50VsPage": -0.012,
+            "action": "page kept (only 2 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -7994,6 +10231,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 13,
+            "nRows180d": 3,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-31",
+              "2026-11-18"
+            ],
+            "rowMedians": {
+              "base": 220000,
+              "tc": 376000,
+              "stockYr": 132000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (only 3 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -8072,6 +10327,24 @@
             "stockMedVsP50": -0.026,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 20,
+            "nRows180d": 8,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-23",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 257000,
+              "tc": 495000,
+              "stockYr": 188000
+            },
+            "tcP50VsPage": -0.002,
+            "action": "page kept (only 8 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -8160,7 +10433,9 @@
           "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): rows differ from page at TC p50 by +14% (n_rows=22); page kept",
+            "deep rows (Dec 8, 2026): row-implied sf factor 1.03 (n=30) differs from kept Levels.fyi metro factor 1.09"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -8196,14 +10471,33 @@
               "dated-row stock median 68000 is 36% from the page p50 50000; kept the page number for the same reason."
             ],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 49,
+            "nRows180d": 22,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-01-28",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 200000,
+              "tc": 278000,
+              "stockYr": 50000
+            },
+            "tcP50VsPage": 0.14,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
           "label": "Software Engineer 5",
-          "available": false,
-          "n": 4,
+          "available": true,
+          "n": 22,
           "flags": [
-            "too few public data points (n<5)"
+            "deep rows (Dec 8, 2026): shown from 22 dated rows (last 12 months); no Levels.fyi page percentiles exist for this level, so confidence is capped at medium",
+            "deep rows (Dec 8, 2026): low confidence: only 7 rows in the last 180 days"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -8231,6 +10525,55 @@
             "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
             "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
             "confirmsPage": false
+          },
+          "base": {
+            "p25": 218000,
+            "p50": 235000,
+            "p75": 250000,
+            "p90": 256000
+          },
+          "tc": {
+            "p25": 312000,
+            "p50": 355000,
+            "p75": 386000,
+            "p90": 463000
+          },
+          "stockYr": {
+            "p25": 40000,
+            "p50": 70000,
+            "p75": 99000,
+            "p90": 186000
+          },
+          "bonusAmt": {
+            "p25": 34000,
+            "p50": 44000,
+            "p75": 50000,
+            "p90": 50000
+          },
+          "source": {
+            "url": "https://www.levels.fyi/companies/adobe/salaries/software-engineer/levels/software-engineer-5",
+            "fetched": "2026-12-08 PT",
+            "lastReviewed": "2026-11-05"
+          },
+          "metroFactor": {},
+          "confidence": "low",
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 22,
+            "nRows180d": 7,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-16",
+              "2026-11-05"
+            ],
+            "rowMedians": {
+              "base": 235000,
+              "tc": 355000,
+              "stockYr": 70000
+            },
+            "tcP50VsPage": null,
+            "action": "unhidden from 22 rows"
           }
         },
         "staff": {
@@ -8238,7 +10581,8 @@
           "available": false,
           "n": 4,
           "flags": [
-            "too few public data points (n<5)"
+            "too few public data points (n<5)",
+            "deep rows (Dec 8, 2026): stays hidden (fewer than 5 usable rows; usable 12-month rows=0)"
           ]
         }
       }
@@ -8285,24 +10629,24 @@
         "mid": {
           "label": "IC-3",
           "available": true,
-          "n": 16,
+          "n": 42,
           "base": {
-            "p25": 145000,
-            "p50": 159000,
-            "p75": 170000,
-            "p90": 195000
+            "p25": 146000,
+            "p50": 158000,
+            "p75": 168000,
+            "p90": 185000
           },
           "stockYr": {
             "p25": 40000,
-            "p50": 50000,
-            "p75": 56000,
-            "p90": 80000
+            "p50": 51000,
+            "p75": 59000,
+            "p90": 77000
           },
           "tc": {
-            "p25": 195000,
-            "p50": 210000,
+            "p25": 198000,
+            "p50": 211000,
             "p75": 225000,
-            "p90": 252000
+            "p90": 246000
           },
           "bonusAmt": {
             "p25": 0,
@@ -8324,10 +10668,11 @@
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 277,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -8361,6 +10706,45 @@
             "stockMedVsP50": 0.05,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 16,
+            "base": {
+              "p25": 145000,
+              "p50": 159000,
+              "p75": 170000,
+              "p90": 195000
+            },
+            "stockYr": {
+              "p25": 40000,
+              "p50": 50000,
+              "p75": 56000,
+              "p90": 80000
+            },
+            "tc": {
+              "p25": 195000,
+              "p50": 210000,
+              "p75": 225000,
+              "p90": 252000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 42,
+            "nRows180d": 42,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-10-08",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 156000,
+              "tc": 212000,
+              "stockYr": 52000
+            },
+            "tcP50VsPage": 0.012,
+            "action": "blended 50/50 (page n=16 + 42 fresh rows)"
           }
         },
         "senior": {
@@ -8444,29 +10828,47 @@
               "dated-row stock median 112500 is 25% from the page p50 90000; kept the page number for the same reason."
             ],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 49,
+            "nRows180d": 49,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-07-23",
+              "2026-11-29"
+            ],
+            "rowMedians": {
+              "base": 192000,
+              "tc": 292000,
+              "stockYr": 100000
+            },
+            "tcP50VsPage": 0.002,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
           "label": "IC-5",
           "available": true,
-          "n": 7,
+          "n": 38,
           "base": {
-            "p25": 214000,
+            "p25": 208000,
             "p50": 220000,
-            "p75": 228000,
-            "p90": 305000
+            "p75": 232000,
+            "p90": 274000
           },
           "stockYr": {
-            "p25": 80000,
-            "p50": 150000,
-            "p75": 300000,
-            "p90": 380000
+            "p25": 91000,
+            "p50": 160000,
+            "p75": 250000,
+            "p90": 352000
           },
           "tc": {
-            "p25": 300000,
-            "p50": 392000,
-            "p75": 528000,
-            "p90": 600000
+            "p25": 304000,
+            "p50": 394000,
+            "p75": 484000,
+            "p90": 575000
           },
           "bonusAmt": {
             "p25": 0,
@@ -8479,16 +10881,22 @@
             "fetched": "2026-12-01 23:16 PT",
             "lastReviewed": "2026-12-01"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 0.93,
+            "sea": 1.04
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 64,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "small sample (n=7)",
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample",
+            "deep rows (Dec 8, 2026): metro factor sf added from 14 rows (0.93)",
+            "deep rows (Dec 8, 2026): metro factor sea added from 15 rows (1.04)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -8522,6 +10930,45 @@
             "stockMedVsP50": -0.047,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 7,
+            "base": {
+              "p25": 214000,
+              "p50": 220000,
+              "p75": 228000,
+              "p90": 305000
+            },
+            "stockYr": {
+              "p25": 80000,
+              "p50": 150000,
+              "p75": 300000,
+              "p90": 380000
+            },
+            "tc": {
+              "p25": 300000,
+              "p50": 392000,
+              "p75": 528000,
+              "p90": 600000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 38,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-03-10",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 220000,
+              "tc": 395000,
+              "stockYr": 165000
+            },
+            "tcP50VsPage": 0.008,
+            "action": "blended 50/50 (page n=7 + 38 fresh rows)"
           }
         }
       }
@@ -8646,29 +11093,47 @@
               "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 32,
+            "nRows180d": 16,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-13",
+              "2026-10-08"
+            ],
+            "rowMedians": {
+              "base": 160000,
+              "tc": 198000,
+              "stockYr": 25000
+            },
+            "tcP50VsPage": 0.032,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
           "label": "Senior Software Engineer",
           "available": true,
-          "n": 15,
+          "n": 46,
           "base": {
-            "p25": 181000,
-            "p50": 200000,
-            "p75": 209000,
-            "p90": 220000
+            "p25": 180000,
+            "p50": 198000,
+            "p75": 204000,
+            "p90": 217000
           },
           "stockYr": {
-            "p25": 40000,
+            "p25": 39000,
             "p50": 50000,
-            "p75": 75000,
-            "p90": 100000
+            "p75": 76000,
+            "p90": 97000
           },
           "tc": {
-            "p25": 250000,
-            "p50": 266000,
-            "p75": 303000,
-            "p90": 307000
+            "p25": 248000,
+            "p50": 263000,
+            "p75": 297000,
+            "p90": 306000
           },
           "bonusAmt": {
             "p25": 0,
@@ -8688,10 +11153,11 @@
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 89,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -8725,29 +11191,68 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 15,
+            "base": {
+              "p25": 181000,
+              "p50": 200000,
+              "p75": 209000,
+              "p90": 220000
+            },
+            "stockYr": {
+              "p25": 40000,
+              "p50": 50000,
+              "p75": 75000,
+              "p90": 100000
+            },
+            "tc": {
+              "p25": 250000,
+              "p50": 266000,
+              "p75": 303000,
+              "p90": 307000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 46,
+            "nRows180d": 46,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-06-28",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 195000,
+              "tc": 260000,
+              "stockYr": 50000
+            },
+            "tcP50VsPage": -0.023,
+            "action": "blended 50/50 (page n=15 + 46 fresh rows)"
           }
         },
         "staff": {
           "label": "Staff Software Engineer",
           "available": true,
-          "n": 11,
+          "n": 35,
           "base": {
-            "p25": 220000,
-            "p50": 236000,
-            "p75": 251000,
-            "p90": 260000
+            "p25": 215000,
+            "p50": 234000,
+            "p75": 248000,
+            "p90": 255000
           },
           "stockYr": {
             "p25": 50000,
             "p50": 80000,
             "p75": 100000,
-            "p90": 120000
+            "p90": 124000
           },
           "tc": {
-            "p25": 327000,
-            "p50": 351000,
-            "p75": 385000,
-            "p90": 401000
+            "p25": 318000,
+            "p50": 344000,
+            "p75": 382000,
+            "p90": 402000
           },
           "bonusAmt": {
             "p25": 31000,
@@ -8760,15 +11265,19 @@
             "fetched": "2026-12-01 23:17 PT",
             "lastReviewed": "2026-11-12"
           },
-          "metroFactor": {},
+          "metroFactor": {
+            "sf": 1.07
+          },
           "secondaryDates": [],
           "secondaryChecked": 0,
           "secondaryAgree": 0,
           "reports12m": 68,
-          "confidence": "low",
+          "confidence": "medium",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): raised low to medium: 20+ fresh rows agree with the thin page sample",
+            "deep rows (Dec 8, 2026): metro factor sf added from 22 rows (1.07)"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -8804,6 +11313,45 @@
               "dated-row stock median 65000 is -19% from the page p50 80000; kept the page number for the same reason."
             ],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 11,
+            "base": {
+              "p25": 220000,
+              "p50": 236000,
+              "p75": 251000,
+              "p90": 260000
+            },
+            "stockYr": {
+              "p25": 50000,
+              "p50": 80000,
+              "p75": 100000,
+              "p90": 120000
+            },
+            "tc": {
+              "p25": 327000,
+              "p50": 351000,
+              "p75": 385000,
+              "p90": 401000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 49,
+            "nRows180d": 35,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-04-15",
+              "2026-11-11"
+            ],
+            "rowMedians": {
+              "base": 228000,
+              "tc": 336000,
+              "stockYr": 80000
+            },
+            "tcP50VsPage": -0.043,
+            "action": "blended 50/50 (page n=11 + 35 fresh rows)"
           }
         }
       }
@@ -8928,6 +11476,24 @@
               "dated-row base median 188500 is 9% from the page p50 173000; kept the page number."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 40,
+            "nRows180d": 14,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-08",
+              "2026-11-29"
+            ],
+            "rowMedians": {
+              "base": 173000,
+              "tc": 234000,
+              "stockYr": 42000
+            },
+            "tcP50VsPage": 0.011,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -9010,14 +11576,33 @@
               "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 26,
+            "nRows180d": 6,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-18",
+              "2026-11-11"
+            ],
+            "rowMedians": {
+              "base": 203000,
+              "tc": 312000,
+              "stockYr": 85000
+            },
+            "tcP50VsPage": 0.007,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
           "label": "IC5",
-          "available": false,
-          "n": 4,
+          "available": true,
+          "n": 18,
           "flags": [
-            "too few public data points (n<5)"
+            "deep rows (Dec 8, 2026): shown from 18 dated rows (last 12 months); no Levels.fyi page percentiles exist for this level, so confidence is capped at medium",
+            "deep rows (Dec 8, 2026): low confidence: only 18 rows; only 7 rows in the last 180 days"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -9045,6 +11630,55 @@
             "stockNote": "collector assumed annualized stock for this company; compared like-for-like to site stockYr, but the label was not rechecked on the page",
             "note": "cell hidden (public n<5); dated rows recorded but did not un-hide it or invent percentiles",
             "confirmsPage": false
+          },
+          "base": {
+            "p25": 212000,
+            "p50": 235000,
+            "p75": 243000,
+            "p90": 254000
+          },
+          "tc": {
+            "p25": 344000,
+            "p50": 378000,
+            "p75": 392000,
+            "p90": 416000
+          },
+          "stockYr": {
+            "p25": 73000,
+            "p50": 100000,
+            "p75": 119000,
+            "p90": 143000
+          },
+          "bonusAmt": {
+            "p25": 40000,
+            "p50": 44000,
+            "p75": 50000,
+            "p90": 52000
+          },
+          "source": {
+            "url": "https://www.levels.fyi/companies/servicenow/salaries/software-engineer/levels/ic5",
+            "fetched": "2026-12-08 PT",
+            "lastReviewed": "2026-11-24"
+          },
+          "metroFactor": {},
+          "confidence": "low",
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 18,
+            "nRows180d": 7,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-25",
+              "2026-11-24"
+            ],
+            "rowMedians": {
+              "base": 235000,
+              "tc": 378000,
+              "stockYr": 100000
+            },
+            "tcP50VsPage": null,
+            "action": "unhidden from 18 rows"
           }
         }
       }
@@ -9168,6 +11802,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 15,
+            "nRows180d": 3,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-12",
+              "2026-09-21"
+            ],
+            "rowMedians": {
+              "base": 204000,
+              "tc": 326000,
+              "stockYr": 130000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (only 3 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -9246,6 +11898,24 @@
               "only 3 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 11,
+            "nRows180d": 5,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-31",
+              "2026-11-12"
+            ],
+            "rowMedians": {
+              "base": 250000,
+              "tc": 505000,
+              "stockYr": 250000
+            },
+            "tcP50VsPage": 0.01,
+            "action": "page kept (only 5 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -9325,6 +11995,24 @@
               "only 2 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 5,
+            "nRows180d": 2,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-19",
+              "2026-09-24"
+            ],
+            "rowMedians": {
+              "base": 300000,
+              "tc": 650000,
+              "stockYr": 370000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (only 2 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -9444,6 +12132,24 @@
               "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 5,
+            "nRows180d": 1,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-31",
+              "2026-08-10"
+            ],
+            "rowMedians": {
+              "base": 190000,
+              "tc": 320000,
+              "stockYr": 125000
+            },
+            "tcP50VsPage": 0.019,
+            "action": "page kept (only 1 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -9525,6 +12231,24 @@
               "only 2 of 7 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 21,
+            "nRows180d": 9,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-18",
+              "2026-10-09"
+            ],
+            "rowMedians": {
+              "base": 220000,
+              "tc": 430000,
+              "stockYr": 185000
+            },
+            "tcP50VsPage": -0.016,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
@@ -9604,6 +12328,24 @@
               "only 1 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 7,
+            "nRows180d": 4,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-31",
+              "2026-10-24"
+            ],
+            "rowMedians": {
+              "base": 270000,
+              "tc": 636000,
+              "stockYr": 300000
+            },
+            "tcP50VsPage": -0.012,
+            "action": "page kept (only 4 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -9727,6 +12469,24 @@
               "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 5,
+            "nRows180d": 4,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-01-28",
+              "2026-11-22"
+            ],
+            "rowMedians": {
+              "base": 216000,
+              "tc": 334000,
+              "stockYr": 110000
+            },
+            "tcP50VsPage": 0.044,
+            "action": "page kept (only 4 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -9805,6 +12565,24 @@
               "only 3 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 12,
+            "nRows180d": 6,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-01-26",
+              "2026-10-20"
+            ],
+            "rowMedians": {
+              "base": 245000,
+              "tc": 655000,
+              "stockYr": 405000
+            },
+            "tcP50VsPage": 0.008,
+            "action": "page kept (only 6 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -9884,6 +12662,24 @@
               "only 0 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 5,
+            "nRows180d": 0,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-03-20",
+              "2026-04-19"
+            ],
+            "rowMedians": {
+              "base": 270000,
+              "tc": 810000,
+              "stockYr": 550000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (only 0 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -10005,6 +12801,24 @@
             "stockMedVsP50": 0.007,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 26,
+            "nRows180d": 11,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-31",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 213000,
+              "tc": 289000,
+              "stockYr": 70000
+            },
+            "tcP50VsPage": -0.01,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -10086,6 +12900,24 @@
             "stockMedVsP50": 0.033,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 17,
+            "nRows180d": 7,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-22",
+              "2026-11-13"
+            ],
+            "rowMedians": {
+              "base": 264000,
+              "tc": 414000,
+              "stockYr": 150000
+            },
+            "tcP50VsPage": -0.002,
+            "action": "page kept (only 7 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -10166,6 +12998,24 @@
               "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 9,
+            "nRows180d": 6,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-03-15",
+              "2026-10-08"
+            ],
+            "rowMedians": {
+              "base": 300000,
+              "tc": 660000,
+              "stockYr": 350000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (only 6 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -10289,6 +13139,24 @@
               "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 26,
+            "nRows180d": 9,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2026-01-03",
+              "2026-10-15"
+            ],
+            "rowMedians": {
+              "base": 224000,
+              "tc": 365000,
+              "stockYr": 149000
+            },
+            "tcP50VsPage": 0.032,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -10368,6 +13236,24 @@
               "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 9,
+            "nRows180d": 3,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-12",
+              "2026-11-01"
+            ],
+            "rowMedians": {
+              "base": 256000,
+              "tc": 486000,
+              "stockYr": 378000
+            },
+            "tcP50VsPage": 0.008,
+            "action": "page kept (only 3 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -10443,6 +13329,24 @@
               "only 0 of 5 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 3,
+            "nRows180d": 0,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-03-08",
+              "2026-03-26"
+            ],
+            "rowMedians": {
+              "base": 310000,
+              "tc": 632000,
+              "stockYr": 297000
+            },
+            "tcP50VsPage": -0.0,
+            "action": "page kept (only 0 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -10566,6 +13470,24 @@
               "dated-row stock median 115750 is 23% from the page p50 94000; kept the page number for the same reason."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 39,
+            "nRows180d": 14,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-31",
+              "2026-10-30"
+            ],
+            "rowMedians": {
+              "base": 204000,
+              "tc": 325000,
+              "stockYr": 94000
+            },
+            "tcP50VsPage": 0.02,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -10643,6 +13565,24 @@
             "stockMedVsP50": 0.0,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 12,
+            "nRows180d": 6,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2026-01-09",
+              "2026-12-01"
+            ],
+            "rowMedians": {
+              "base": 250000,
+              "tc": 463000,
+              "stockYr": 200000
+            },
+            "tcP50VsPage": -0.029,
+            "action": "page kept (only 6 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -10723,6 +13663,24 @@
               "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 6,
+            "nRows180d": 2,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-18",
+              "2026-08-27"
+            ],
+            "rowMedians": {
+              "base": 290000,
+              "tc": 652000,
+              "stockYr": 312000
+            },
+            "tcP50VsPage": 0.02,
+            "action": "page kept (only 2 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -10839,28 +13797,46 @@
             "stockMedVsP50": 0.114,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 31,
+            "nRows180d": 12,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2025-12-18",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 168000,
+              "tc": 235000,
+              "stockYr": 70000
+            },
+            "tcP50VsPage": 0.089,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
           "label": "Senior Software Engineer",
           "available": true,
-          "n": 15,
+          "n": 26,
           "base": {
-            "p25": 223000,
-            "p50": 235000,
-            "p75": 255000,
-            "p90": 265000
+            "p25": 222000,
+            "p50": 234000,
+            "p75": 251000,
+            "p90": 262000
           },
           "stockYr": {
-            "p25": 175000,
-            "p50": 225000,
-            "p75": 274000,
-            "p90": 300000
+            "p25": 170000,
+            "p50": 209000,
+            "p75": 252000,
+            "p90": 296000
           },
           "tc": {
-            "p25": 420000,
-            "p50": 470000,
-            "p75": 510000,
+            "p25": 405000,
+            "p50": 455000,
+            "p75": 504000,
             "p90": 510000
           },
           "bonusAmt": {
@@ -10919,6 +13895,45 @@
             "stockMedVsP50": -0.044,
             "notes": [],
             "confirmsPage": true
+          },
+          "pageStats": {
+            "n": 15,
+            "base": {
+              "p25": 223000,
+              "p50": 235000,
+              "p75": 255000,
+              "p90": 265000
+            },
+            "stockYr": {
+              "p25": 175000,
+              "p50": 225000,
+              "p75": 274000,
+              "p90": 300000
+            },
+            "tc": {
+              "p25": 420000,
+              "p50": 470000,
+              "p75": 510000,
+              "p90": 510000
+            }
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 45,
+            "nRows180d": 26,
+            "outliersDropped": 2,
+            "rowDateRange": [
+              "2025-12-08",
+              "2026-11-23"
+            ],
+            "rowMedians": {
+              "base": 236000,
+              "tc": 410000,
+              "stockYr": 175000
+            },
+            "tcP50VsPage": -0.064,
+            "action": "blended 50/50 (page n=15 + 26 fresh rows)"
           }
         },
         "staff": {
@@ -10999,6 +14014,24 @@
               "only 3 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 7,
+            "nRows180d": 4,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-01-06",
+              "2026-11-22"
+            ],
+            "rowMedians": {
+              "base": 280000,
+              "tc": 660000,
+              "stockYr": 375000
+            },
+            "tcP50VsPage": 0.109,
+            "action": "page kept (only 4 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -11121,6 +14154,24 @@
               "only 2 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 8,
+            "nRows180d": 5,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2025-12-28",
+              "2026-10-31"
+            ],
+            "rowMedians": {
+              "base": 172000,
+              "tc": 225000,
+              "stockYr": 50000
+            },
+            "tcP50VsPage": 0.04,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -11199,6 +14250,24 @@
             "stockMedVsP50": 0.047,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 13,
+            "nRows180d": 8,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2026-02-16",
+              "2026-11-24"
+            ],
+            "rowMedians": {
+              "base": 220000,
+              "tc": 420000,
+              "stockYr": 200000
+            },
+            "tcP50VsPage": 0.01,
+            "action": "page kept (only 8 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -11279,6 +14348,24 @@
               "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 2,
+            "nRows180d": 0,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-02-28",
+              "2026-05-06"
+            ],
+            "rowMedians": {
+              "base": null,
+              "tc": null,
+              "stockYr": null
+            },
+            "tcP50VsPage": null,
+            "action": "page kept (only 0 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -11399,6 +14486,24 @@
               "only 0 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 0,
+            "nRows180d": 0,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              null,
+              null
+            ],
+            "rowMedians": {
+              "base": null,
+              "tc": null,
+              "stockYr": null
+            },
+            "tcP50VsPage": null,
+            "action": "page kept (only 0 fresh rows; need 20 to blend)"
           }
         },
         "senior": {
@@ -11480,6 +14585,24 @@
               "only 2 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 7,
+            "nRows180d": 3,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-03-24",
+              "2026-11-08"
+            ],
+            "rowMedians": {
+              "base": 260000,
+              "tc": 354000,
+              "stockYr": 84000
+            },
+            "tcP50VsPage": 0.026,
+            "action": "page kept (only 3 fresh rows; need 20 to blend)"
           }
         },
         "staff": {
@@ -11559,6 +14682,24 @@
               "only 0 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 1,
+            "nRows180d": 1,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-08-30",
+              "2026-08-30"
+            ],
+            "rowMedians": {
+              "base": null,
+              "tc": null,
+              "stockYr": null
+            },
+            "tcP50VsPage": null,
+            "action": "page kept (only 1 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -11682,6 +14823,24 @@
               "only 4 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 23,
+            "nRows180d": 9,
+            "outliersDropped": 3,
+            "rowDateRange": [
+              "2025-12-31",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 185000,
+              "tc": 222000,
+              "stockYr": 40000
+            },
+            "tcP50VsPage": 0.009,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "senior": {
@@ -11763,6 +14922,24 @@
               "only 3 of 9 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 31,
+            "nRows180d": 8,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-08",
+              "2026-12-02"
+            ],
+            "rowMedians": {
+              "base": 244000,
+              "tc": 290000,
+              "stockYr": 40000
+            },
+            "tcP50VsPage": -0.042,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         },
         "staff": {
@@ -11843,6 +15020,24 @@
               "only 1 of 10 dated rows are from Sep 2026 or later; this is a weaker recency check."
             ],
             "confirmsPage": false
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 7,
+            "nRows180d": 1,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2025-12-09",
+              "2026-11-18"
+            ],
+            "rowMedians": {
+              "base": 296000,
+              "tc": 410000,
+              "stockYr": 100000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (only 1 fresh rows; need 20 to blend)"
           }
         }
       }
@@ -11927,7 +15122,8 @@
           "confidence": "low",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): rows' stock median sits outside the page stock band, so the stock label/basis is suspect; nothing blended"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -11961,6 +15157,24 @@
             "stockMedVsP50": null,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 49,
+            "nRows180d": 49,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-08-14",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 151000,
+              "tc": 154000,
+              "stockYr": 4000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (stock basis of rows does not match page; not blended)"
           }
         },
         "senior": {
@@ -12006,7 +15220,8 @@
           "confidence": "low",
           "flags": [
             "single source (Levels.fyi); no recent Blind/Reddit offer to cross-check",
-            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)"
+            "recency confirmed with dated rows from the unlocked Levels.fyi view (Dec 2, 2026)",
+            "deep rows (Dec 8, 2026): rows' stock median sits outside the page stock band, so the stock label/basis is suspect; nothing blended"
           ],
           "unlockCheck": {
             "source": "research/levels-unlocked-staff-dec2.md",
@@ -12040,6 +15255,24 @@
             "stockMedVsP50": null,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 48,
+            "nRows180d": 48,
+            "outliersDropped": 0,
+            "rowDateRange": [
+              "2026-09-11",
+              "2026-11-25"
+            ],
+            "rowMedians": {
+              "base": 175000,
+              "tc": 180000,
+              "stockYr": null
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (stock basis of rows does not match page; not blended)"
           }
         },
         "staff": {
@@ -12120,6 +15353,24 @@
             "stockMedVsP50": null,
             "notes": [],
             "confirmsPage": true
+          },
+          "deepCheck": {
+            "source": "research/levels-deep-dec8/ (rows 11-50) + research/levels-unlocked*-dec2.md (page 1)",
+            "fetched": "2026-12-08",
+            "nRows12m": 47,
+            "nRows180d": 47,
+            "outliersDropped": 1,
+            "rowDateRange": [
+              "2026-07-03",
+              "2026-11-30"
+            ],
+            "rowMedians": {
+              "base": 204000,
+              "tc": 220000,
+              "stockYr": 20000
+            },
+            "tcP50VsPage": 0.0,
+            "action": "page kept (page n>=20; rows are mostly the same submissions)"
           }
         }
       }
